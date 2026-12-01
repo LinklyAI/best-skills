@@ -123,8 +123,8 @@ id,title,version,featured,publisher,trust
 @composio/composio-cli,composio-cli,0.1.0,false,composio,official
 @cua/driver,Cua Driver,0.11.0,false,cua,official
 @e2e/create-verification-skill,create-verification-skill,1.0.4,false,e2e,official
-@e2e/e2e,e2e,1.0.6,true,e2e,official
-@e2e/migrate-to-e2e,migrate-to-e2e,1.0.4,false,e2e,official
+@e2e/e2e,e2e,1.0.7,true,e2e,official
+@e2e/migrate-to-e2e,migrate-to-e2e,1.0.5,false,e2e,official
 @heygen-com/figma,figma,1.0.22,false,heygen-com,official
 @heygen-com/hyperframes,hyperframes,1.0.52,false,heygen-com,official
 @heygen-com/hyperframes-cli,hyperframes-cli,1.0.95,false,heygen-com,official
@@ -394,10 +394,8 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-relay-debug-runtime-integration,nemo-relay-debug-runtime-integration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-get-started,nemo-relay-get-started,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-install,nemo-relay-install,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-relay-instrument-calls,nemo-relay-instrument-calls,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-instrument-typed-wrappers,nemo-relay-instrument-typed-wrappers,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-migrate-from-flow,nemo-relay-migrate-from-flow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-relay-plugin-adaptive-tuning,nemo-relay-plugin-adaptive-tuning,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-plugin-build,nemo-relay-plugin-build,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-plugin-observability,nemo-relay-plugin-observability,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-retriever,nemo-retriever,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -658,6 +656,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ddos-native-intercept-query,Alibabacloud Ddos Native Intercept Query,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ddos-origin-exposure-detector,alibabacloud-ddos-origin-exposure-detector,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ddos-security-monitor,Alibabacloud Ddos Security Monitor,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ddoscoo-access-config-check,alibabacloud-ddoscoo-access-config-check,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ddoscoo-domain-configuration-backup,Alibabacloud Ddoscoo Domain Configuration Backup,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ddoscoo-intercept-query,Alibabacloud Ddoscoo Intercept Query,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ddoscoo-port-configuration-backup,alibabacloud-ddoscoo-port-configuration-backup,0.0.1,false,sdk-team,official
@@ -710,7 +709,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-emr-starrocks-manage,Alibabacloud Emr Starrocks Manage,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-error-troubleshoot,Alibabacloud Error Troubleshoot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-esa-pages-deploy,Alibabacloud Esa Pages Deploy,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.16,false,sdk-team,official
+@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.26,false,sdk-team,official
 @sdk-team/alibabacloud-finops-inspect,Alibabacloud Finops Inspect,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-ai-ops,alibabacloud-flink-ai-ops,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-instance-manage,alibabacloud-flink-instance-manage,0.0.3,false,sdk-team,official
@@ -736,6 +735,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-idaas-ecs-m2m-federated-credential,alibabacloud-idaas-ecs-m2m-federated-credential,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-idaas-idp-im,alibabacloud-idaas-idp-im,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-idaas-kubernetes-m2m-federated-credential,alibabacloud-idaas-kubernetes-m2m-federated-credential,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-idaas-pam-privilege-setup,alibabacloud-idaas-pam-privilege-setup,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ipsec-vpn-negotiation-doctor,alibabacloud-ipsec-vpn-negotiation-doctor,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-iqs-search,Alibabacloud Iqs Search,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-iqs-weather-query,Alibabacloud Iqs Weather Query,0.0.1,false,sdk-team,official
