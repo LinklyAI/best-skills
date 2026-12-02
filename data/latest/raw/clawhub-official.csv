@@ -377,7 +377,6 @@ id,title,version,featured,publisher,trust
 @nvidia/medtech-model-evidence-export,medtech-model-evidence-export,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/modelopt-day0-release,modelopt-day0-release,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/modelopt-quant-recipe-search,modelopt-quant-recipe-search,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-automodel-distributed-training,nemo-automodel-distributed-training,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-automodel-model-onboarding,nemo-automodel-model-onboarding,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-automodel-recipe-development,nemo-automodel-recipe-development,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-fabric-build-adapter,NVIDIA NeMo Fabric Adapter Builder,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -391,16 +390,12 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-mbridge-perf-moe-optimization-workflow,nemo-mbridge-perf-moe-optimization-workflow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-sequence-packing,nemo-mbridge-perf-sequence-packing,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-recipe-recommender,nemo-mbridge-recipe-recommender,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-relay-debug-runtime-integration,nemo-relay-debug-runtime-integration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-get-started,nemo-relay-get-started,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-install,nemo-relay-install,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-relay-instrument-typed-wrappers,nemo-relay-instrument-typed-wrappers,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-migrate-from-flow,nemo-relay-migrate-from-flow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-plugin-build,nemo-relay-plugin-build,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-relay-plugin-observability,nemo-relay-plugin-observability,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-retriever,nemo-retriever,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-retriever-mcp,nemo-retriever-mcp,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemoclaw-user-guide,nemoclaw-user-guide,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemotron-asr-finetune,nemotron-asr-finetune,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemotron-speech,nemotron-speech,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemotron-voice-agent-builder,nemotron-voice-agent-builder,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -449,7 +444,6 @@ id,title,version,featured,publisher,trust
 @nvidia/omniverse-usd-performance-tuning,USD Performance Tuning,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/ovnewton-usage,using-ovnewton,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/paidf-cosmos-predict,paidf-cosmos-predict,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/physical-ai-defect-image-generation,physical-ai-defect-image-generation,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/physical-ai-neural-reconstruction,physical-ai-neural-reconstruction,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/physical-ai-physics-selection,physical-ai-physics-selection,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/physicsnemo-shard-tensor,physicsnemo-shard-tensor,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -552,7 +546,6 @@ id,title,version,featured,publisher,trust
 @nvidia/tilegym-converting-cutile-to-julia,tilegym-converting-cutile-to-julia,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/tilegym-converting-cutile-to-triton,tilegym-converting-cutile-to-triton,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/tilegym-cutile-python,tilegym-cutile-python,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/tilegym-improve-cutile-kernel-perf,tilegym-improve-cutile-kernel-perf,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/triton-onnx-model-repository,triton-onnx-model-repository,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/triton-pytorch-model-repository,triton-pytorch-model-repository,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/trtllm-serve-config-guide,trtllm-serve-config-guide,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -566,7 +559,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.35.0,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.37.0,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -679,19 +672,24 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ebs-disk-snapshot-management,alibabacloud-ebs-disk-snapshot-management,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ebs-usage-summary,alibabacloud-ebs-usage-summary,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-account-and-service-process,alibabacloud-ecs-account-and-service-process,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-advanced-network-diagnostics,alibabacloud-ecs-advanced-network-diagnostics,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-boot-and-login-repair,alibabacloud-ecs-boot-and-login-repair,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-code-deploy,alibabacloud-ecs-code-deploy,1.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-diagnose,alibabacloud-ecs-diagnose,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-image,Alibabacloud Ecs Disaster Recovery Image,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-snapshot,Alibabacloud Ecs Disaster Recovery Snapshot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disk-io-and-data-protection,alibabacloud-ecs-disk-io-and-data-protection,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-disk-space-and-mount,alibabacloud-ecs-disk-space-and-mount,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-gpu-diagnosis,alibabacloud-ecs-gpu-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-health-inspection,Alibabacloud Ecs Health Inspection,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-install-extension,Alibabacloud Ecs Install Extension,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-linux-os-troubleshooting,alibabacloud-ecs-linux-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-memory-oom-remediation,alibabacloud-ecs-memory-oom-remediation,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-os-config-and-lifecycle,alibabacloud-ecs-os-config-and-lifecycle,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-patch-management,Alibabacloud Ecs Patch Management,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-performance-and-crash-diagnosis,alibabacloud-ecs-performance-and-crash-diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-reboot-or-crash-diagnosis,Alibabacloud Ecs Reboot Or Crash Diagnosis,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-security-audit-and-intrusion-response,alibabacloud-ecs-security-audit-and-intrusion-response,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-server-migration-on-cloud,alibabacloud-ecs-server-migration-on-cloud,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-snapshot-and-backup,alibabacloud-ecs-snapshot-and-backup,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-vpc-publicnetwork-troubleshoot,alibabacloud-ecs-vpc-publicnetwork-troubleshoot,0.0.3,false,sdk-team,official
@@ -876,6 +874,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sdk-client-initialization-for-golang,Alibabacloud Sdk Client Initialization For Golang,0.0.1-beta,false,sdk-team,official
 @sdk-team/alibabacloud-security-health-check,Alibabacloud Security Health Check,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-security-vuln-coverage-check,Alibabacloud Security Vuln Coverage Check,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-sls,alibabacloud-sls,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-agent-workflow,alibabacloud-sls-agent-workflow,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-alerting,alibabacloud-sls-alerting,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-dashboard,alibabacloud-sls-dashboard,0.0.1,false,sdk-team,official
@@ -889,7 +888,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-solution-deploy,Alibabacloud Solution Deploy,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sre-toolkit,Alibabacloud Sre Toolkit,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-starops-chat,Alibabacloud Starops Chat,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-support,alibabacloud-support,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-support,alibabacloud-support,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-sysagent,alibabacloud-sysagent,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sysom-diagnosis,alibabacloud-sysom-diagnosis,0.0.7,false,sdk-team,official
 @sdk-team/alibabacloud-tablestore-agent-storage,Alibabacloud Tablestore Agent Storage,0.0.1,false,sdk-team,official
@@ -992,6 +991,7 @@ id,title,version,featured,publisher,trust
 @steipete/video-frames,Video Frames,1.0.0,false,steipete,official
 @steipete/video-transcript-downloader,Video Transcript Downloader,1.0.0,false,steipete,official
 @steipete/weather,Weather,1.0.0,true,steipete,official
+@superdesigndev/treg,treg,0.33.2,false,superdesigndev,official
 @tinyfish/tinyfish,Tinyfish,1.0.6,false,tinyfish,official
 @vibethon/vibethon-battle,Vibethon Battle,0.1.0,false,vibethon,official
 @zai-org/glmv-pdf-to-ppt,GLM-V-PDF-to-PPT,1.0.1,false,zai-org,official
