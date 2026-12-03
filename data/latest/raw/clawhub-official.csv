@@ -559,7 +559,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.37.0,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.38.0,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -749,7 +749,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-lingjun-node-diagnose,alibabacloud-lingjun-node-diagnose,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-lingjun-node-ops,alibabacloud-lingjun-node-ops,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-live-assistant,alibabacloud-live-assistant,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-livedebug,alibabacloud-livedebug,0.0.4,false,sdk-team,official
+@sdk-team/alibabacloud-livedebug,alibabacloud-livedebug,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-liverecord-diagnosis,Alibabacloud Liverecord Diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-loongcollector-ops,alibabacloud-loongcollector-ops,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-maxcompute-cli,alibabacloud-maxcompute-cli,0.0.1,false,sdk-team,official

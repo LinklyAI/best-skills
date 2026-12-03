@@ -1622,8 +1622,15 @@ sh:markdown-converter,2026-10-13
 sh:marketing-asset-review,2026-10-26
 sh:marketplace-main-image-preflight,2026-08-21
 sh:markitdown,2026-09-22
+sh:maxhub-1688,2026-12-03
+sh:maxhub-aliexpress,2026-12-03
+sh:maxhub-amazon,2026-12-03
+sh:maxhub-jd,2026-12-03
+sh:maxhub-taobao,2026-12-03
+sh:maxhub-temu,2026-12-03
 sh:maxhub-tiktok,2026-11-18
 sh:maxhub-xhs,2026-11-17
+sh:maxhub-xianyu,2026-12-03
 sh:md-format,2026-10-13
 sh:md-to-wechat,2026-08-16
 sh:medical-health-bid-analysis-aliyun,2026-08-18
@@ -2224,6 +2231,7 @@ ss:0xhubed/agent-trading-arena/risk-management,2026-08-25
 ss:0xmulight/bsc-mint-preflight/bsc-mint-preflight,2026-11-04
 ss:0xs4n4tg/kinetograph/kinetograph,2026-10-28
 ss:0xs4n4tg/kinetograph/kinetograph-migrate,2026-10-28
+ss:0xs4n4tg/kinetograph/kinetograph-render,2026-12-03
 ss:0xs4n4tg/papercut-explainer/papercut-qa,2026-11-06
 ss:0xs4n4tg/papercut-explainer/papercut-script,2026-11-06
 ss:0xs4n4tg/papercut-explainer/papercut-setup,2026-11-06
@@ -2421,12 +2429,15 @@ ss:aboudjem/ui-ux-suite/color-audit,2026-10-04
 ss:aboudjem/ui-ux-suite/design-score,2026-10-04
 ss:aboudjem/ui-ux-suite/layout-audit,2026-10-04
 ss:aboudjem/ui-ux-suite/type-audit,2026-10-04
+ss:abtdomain/domainkits-skills/domain-cma-valuation,2026-12-03
+ss:abtdomain/domainkits-skills/keyword-trend-hunter,2026-12-03
 ss:academa-labs/manimgx/manimgx,2026-11-19
 ss:accesslint/skills/accessibility-audit,2026-11-29
 ss:accesslint/skills/accessibility-fix,2026-11-29
 ss:accesslint/skills/accessibility-inspect,2026-09-19
 ss:accesslint/skills/accessibility-scan,2026-11-29
 ss:acedatacloud/skills/fish-audio,2026-08-23
+ss:acedatacloud/skills/flux-image,2026-12-03
 ss:acedatacloud/skills/google-search-console,2026-11-02
 ss:achimala/dream-loop/dream-loop,2026-09-08
 ss:actionbook/actionbook/actionbook,2026-09-16
@@ -3356,6 +3367,7 @@ ss:alexyc9381/shark-skill/shark,2026-10-11
 ss:alfredisabug/skills/git-commit-message,2026-10-01
 ss:algovate/jimeng-cli/jimeng-cli,2026-09-23
 ss:alharkan7/agent-skills/science-scrollytelling,2026-11-04
+ss:aliangsss/aliang-knowledge-video/aliang-knowledge-video,2026-12-03
 ss:alibaba-flyai/flyai-skill/flyai,2026-08-20
 ss:alibaba/open-code-review/open-code-review,2026-08-24
 ss:alibaba/open-code-review/open-code-review-delegate,2026-08-20
@@ -3745,6 +3757,7 @@ ss:anthropics/claude-plugins-official/faq,2026-11-20
 ss:anthropics/claude-plugins-official/frontend-design,2026-08-17
 ss:anthropics/claude-plugins-official/hackathon,2026-11-07
 ss:anthropics/claude-plugins-official/hook-development,2026-08-24
+ss:anthropics/claude-plugins-official/install-cli,2026-12-03
 ss:anthropics/claude-plugins-official/m5-onboard,2026-08-24
 ss:anthropics/claude-plugins-official/math-olympiad,2026-08-24
 ss:anthropics/claude-plugins-official/maturity,2026-11-07
@@ -3762,6 +3775,7 @@ ss:anthropics/claude-plugins-official/siege,2026-10-10
 ss:anthropics/claude-plugins-official/skill-creator,2026-08-24
 ss:anthropics/claude-plugins-official/skill-development,2026-08-24
 ss:anthropics/claude-plugins-official/solo,2026-10-10
+ss:anthropics/claude-plugins-official/threat-model,2026-12-03
 ss:anthropics/claude-plugins-official/writing-hookify-rules,2026-08-24
 ss:anthropics/claude-tag-plugins/asana-api,2026-09-21
 ss:anthropics/claude-tag-plugins/config-guide,2026-09-21
@@ -4795,6 +4809,7 @@ ss:autonnel/autonnel-skills/self-hosted-funnel-launch,2026-08-16
 ss:autonnel/autonnel-skills/server-side-conversion-tracking,2026-08-16
 ss:av/remotion-bits/release,2026-11-13
 ss:av/remotion-bits/remotion-bits,2026-11-12
+ss:avatsaev/av-rust-desktop-app-builder-skill/av-rust-desktop-architecture,2026-12-03
 ss:avdlee/core-data-agent-skill/core-data-expert,2026-11-07
 ss:avdlee/swift-concurrency-agent-skill/swift-concurrency,2026-08-18
 ss:avdlee/swift-testing-agent-skill/swift-testing-expert,2026-11-24
@@ -4825,6 +4840,7 @@ ss:awesome-skills/mobile-app-design/mobile app design standards,2026-09-18
 ss:awesomeaicode/ai/coco-skip-qa,2026-08-19
 ss:aws/agent-toolkit-for-aws/agent-advisor,2026-10-13
 ss:aws/agent-toolkit-for-aws/agents-build,2026-09-02
+ss:aws/agent-toolkit-for-aws/agents-pay,2026-12-03
 ss:aws/agent-toolkit-for-aws/amazon-aurora-mysql,2026-08-29
 ss:aws/agent-toolkit-for-aws/amazon-aurora-postgresql,2026-08-18
 ss:aws/agent-toolkit-for-aws/amazon-bedrock,2026-08-29
@@ -4836,6 +4852,7 @@ ss:aws/agent-toolkit-for-aws/amazon-elasticache,2026-08-29
 ss:aws/agent-toolkit-for-aws/amazon-eventbridge-event-bus,2026-11-16
 ss:aws/agent-toolkit-for-aws/amazon-keyspaces,2026-08-29
 ss:aws/agent-toolkit-for-aws/amazon-neptune,2026-10-01
+ss:aws/agent-toolkit-for-aws/amazon-opensearch-memory,2026-12-03
 ss:aws/agent-toolkit-for-aws/amazon-opensearch-service,2026-08-29
 ss:aws/agent-toolkit-for-aws/amazon-ses,2026-08-29
 ss:aws/agent-toolkit-for-aws/amazon-workspaces-agent-access,2026-10-01
@@ -4863,6 +4880,7 @@ ss:aws/agent-toolkit-for-aws/aws-lambda-durable-functions,2026-08-29
 ss:aws/agent-toolkit-for-aws/aws-lambda-managed-instances,2026-08-29
 ss:aws/agent-toolkit-for-aws/aws-lambda-microvms,2026-08-29
 ss:aws/agent-toolkit-for-aws/aws-lambda-web-functions,2026-10-17
+ss:aws/agent-toolkit-for-aws/aws-marketplace-agentic-commerce,2026-12-03
 ss:aws/agent-toolkit-for-aws/aws-marketplace-metering,2026-10-01
 ss:aws/agent-toolkit-for-aws/aws-media-services,2026-11-16
 ss:aws/agent-toolkit-for-aws/aws-messaging-and-streaming,2026-08-29
@@ -4904,6 +4922,7 @@ ss:aws/agent-toolkit-for-aws/dms-schema-conversion,2026-08-29
 ss:aws/agent-toolkit-for-aws/enabling-lambda-vpc-internet-access,2026-08-18
 ss:aws/agent-toolkit-for-aws/exploring-data-catalog,2026-08-29
 ss:aws/agent-toolkit-for-aws/exporting-rds-to-s3,2026-08-29
+ss:aws/agent-toolkit-for-aws/finding-aws-customer-stories,2026-12-03
 ss:aws/agent-toolkit-for-aws/finding-data-lake-assets,2026-08-29
 ss:aws/agent-toolkit-for-aws/gcp-to-aws,2026-10-13
 ss:aws/agent-toolkit-for-aws/heroku-to-aws,2026-10-01
@@ -4917,6 +4936,7 @@ ss:aws/agent-toolkit-for-aws/managing-amazon-kinesis-data-streams,2026-10-01
 ss:aws/agent-toolkit-for-aws/managing-amazon-msk,2026-08-29
 ss:aws/agent-toolkit-for-aws/managing-data-asset-access,2026-11-16
 ss:aws/agent-toolkit-for-aws/managing-data-catalog,2026-11-16
+ss:aws/agent-toolkit-for-aws/migrate-to-amazon-mq-rabbitmq,2026-12-03
 ss:aws/agent-toolkit-for-aws/migrate-to-msk,2026-08-29
 ss:aws/agent-toolkit-for-aws/migrating-hive-tables-to-s3-tables,2026-11-05
 ss:aws/agent-toolkit-for-aws/migrating-to-amazon-redshift,2026-08-29
@@ -4938,6 +4958,7 @@ ss:aws/agent-toolkit-for-aws/rds-sqlserver,2026-08-29
 ss:aws/agent-toolkit-for-aws/recovery-controller-setup,2026-08-29
 ss:aws/agent-toolkit-for-aws/redshift-guide,2026-08-29
 ss:aws/agent-toolkit-for-aws/remediating-with-aws-security-agent,2026-09-26
+ss:aws/agent-toolkit-for-aws/reporting-continuum-security,2026-12-03
 ss:aws/agent-toolkit-for-aws/resilience-hub-failure-mode-assessment,2026-08-29
 ss:aws/agent-toolkit-for-aws/resilience-hub-getting-started,2026-08-29
 ss:aws/agent-toolkit-for-aws/resilience-hub-multi-account,2026-08-29
@@ -4965,6 +4986,7 @@ ss:aws/agent-toolkit-for-aws/troubleshooting-efs,2026-08-29
 ss:aws/agent-toolkit-for-aws/troubleshooting-s3-files,2026-08-29
 ss:aws/agent-toolkit-for-aws/upgrading-mwaa-environments,2026-10-01
 ss:aws/agent-toolkit-for-aws/waf,2026-08-29
+ss:aws/agent-toolkit-for-aws/writing-agentcore-policy,2026-12-03
 ss:awslabs/hcls-agent-skills/claims-billing-rules,2026-11-06
 ss:awslabs/hcls-agent-skills/translational-research,2026-11-23
 ss:axelfreeman/github-for-non-programmers/github-for-non-programmers,2026-08-28
@@ -5128,8 +5150,13 @@ ss:bankai-skills/superpowers/web-search,2026-09-17
 ss:bankai-skills/superpowers/youtube-thumbnail-design,2026-09-17
 ss:baratilab/mechanical-engineering-skills/dfm-review,2026-12-01
 ss:baratilab/mechanical-engineering-skills/engineering-calc-report,2026-12-01
+ss:baratilab/mechanical-engineering-skills/equation-discovery,2026-12-03
+ss:baratilab/mechanical-engineering-skills/lattice-inverse-design,2026-12-03
+ss:baratilab/mechanical-engineering-skills/lpbf-superres,2026-12-03
 ss:baratilab/mechanical-engineering-skills/machine-element-sizing,2026-12-01
 ss:baratilab/mechanical-engineering-skills/mechanical-teardown,2026-12-01
+ss:baratilab/mechanical-engineering-skills/stress-field-surrogate,2026-12-03
+ss:baratilab/mechanical-engineering-skills/thermal-fluids-calc,2026-12-03
 ss:baratilab/mechanical-engineering-skills/tolerance-stackup,2026-11-19
 ss:bartwaardenburg/isagentready-skills/content-semantics,2026-10-07
 ss:barty-bart/motion-graphics/explainer-default,2026-10-24
@@ -5318,6 +5345,7 @@ ss:better-auth/skills/two-factor-authentication-best-practices,2026-08-20
 ss:better-stack-ai/better-stack/btst-integration,2026-09-13
 ss:bevibing/tutor-skills/tutor,2026-11-11
 ss:bevibing/tutor-skills/tutor-setup,2026-11-11
+ss:bfollington/terma/strudel,2026-12-03
 ss:bgauryy/octocode/octocode-research,2026-10-25
 ss:bgauryy/octocode/octocode-roast,2026-10-25
 ss:bgauryy/octocode/octocode-subagent,2026-10-25
@@ -5401,8 +5429,10 @@ ss:bklit/bklit-ui/pr-open,2026-10-07
 ss:bklit/bklit-ui/turborepo,2026-10-07
 ss:bklit/bklit-ui/unit-tests,2026-10-07
 ss:bklit/bklit-ui/wiki-llms-txt,2026-10-07
+ss:black-forest-labs/skills/bfl-api,2026-12-03
 ss:black-forest-labs/skills/flux-3-cinematic-inserts,2026-09-05
 ss:black-forest-labs/skills/flux-3-keyframes-continuation,2026-09-05
+ss:black-forest-labs/skills/flux-3-product-ads,2026-12-03
 ss:black-forest-labs/skills/flux-3-video,2026-09-05
 ss:blackforge-so/skill/blackforge,2026-08-16
 ss:blacktop/dotfiles/ratatui-tui,2026-09-03
@@ -5428,6 +5458,7 @@ ss:blicktz/knowledge_base_repo/nick-theriot,2026-10-06
 ss:blisse-code/presentation-design-skill/presentation-design,2026-10-02
 ss:blixvip/skills/motion-animate,2026-11-07
 ss:blixvip/skills/motion-design,2026-11-07
+ss:blockscout/agent-skills/web3-dev,2026-12-03
 ss:blocksorg/skills/blocks-api,2026-10-06
 ss:blossom-carousel.com/blossom-carousel-svelte,2026-11-24
 ss:bluminal/emberai/opnsense,2026-11-03
@@ -6233,6 +6264,14 @@ ss:charlie947/motion-graphics-skills/reel-export,2026-10-15
 ss:charlie947/motion-graphics-skills/reference-to-motion,2026-10-15
 ss:charlie947/motion-graphics-skills/title-sequence-3d,2026-10-15
 ss:charlie947/motion-graphics-skills/vox-explainer,2026-10-15
+ss:charlie947/reel-editing-skills/big-idea-video,2026-12-03
+ss:charlie947/reel-editing-skills/every-format,2026-12-03
+ss:charlie947/reel-editing-skills/liquid-glass,2026-12-03
+ss:charlie947/reel-editing-skills/news-reaction,2026-12-03
+ss:charlie947/reel-editing-skills/spotlight,2026-12-03
+ss:charlie947/reel-editing-skills/vertigo,2026-12-03
+ss:charlie947/reel-editing-skills/video-effects,2026-12-03
+ss:charlie947/reel-editing-skills/video-intake,2026-12-03
 ss:charlie947/social-media-skills/analytics-dashboard,2026-10-20
 ss:charlie947/social-media-skills/content-matrix,2026-10-20
 ss:charlie947/social-media-skills/gemini-carousel,2026-10-20
@@ -6692,6 +6731,7 @@ ss:code-yeongyu/oh-my-openagent/security-research,2026-09-18
 ss:code-yeongyu/oh-my-openagent/tech-debt-audit,2026-09-18
 ss:code-yeongyu/oh-my-openagent/work-with-pr,2026-09-18
 ss:code.deepline.com/build-tam,2026-08-18
+ss:code.deepline.com/build-view,2026-12-03
 ss:code.deepline.com/clay-to-deepline,2026-08-18
 ss:code.deepline.com/deepline-ads-audiences,2026-08-18
 ss:code.deepline.com/deepline-analytics,2026-08-18
@@ -6721,6 +6761,7 @@ ss:coderabbitai/skills/coderabbit-secure,2026-11-25
 ss:coderabbitai/skills/coderabbit-setup,2026-11-20
 ss:codescene-oss/codescene-mcp-server/guiding-refactoring-with-code-health,2026-10-16
 ss:codesignal/diagram-design/diagram-design,2026-11-13
+ss:codespringapp/codespring-skills/cs-marketing-website,2026-12-03
 ss:codeswithroh/tastemaker/tastemaker,2026-08-25
 ss:codewithmukesh/dotnet-claude-kit/api-versioning,2026-09-02
 ss:codewithmukesh/dotnet-claude-kit/arch-check,2026-09-13
@@ -7348,6 +7389,7 @@ ss:daffy0208/ai-dev-standards/visual designer,2026-09-17
 ss:dagster-io/skills/dagster-expert,2026-08-16
 ss:dagster-io/skills/dignified-python,2026-08-16
 ss:dailybothq/deepworkplan-skill/deepworkplan,2026-11-17
+ss:dailybothq/herdr-peers/herdr-peers,2026-12-03
 ss:daimonia-ai/stc-simplified-technical-chinese/stc,2026-10-16
 ss:daleseo/bun-skills/bun-test,2026-11-13
 ss:daleseo/korean-skills/grammar-checker,2026-09-04
@@ -8322,6 +8364,7 @@ ss:dslsdzc/rev-skills/re-console,2026-11-13
 ss:dslsdzc/rev-skills/re-electron,2026-10-18
 ss:dstiliadis/security-review-skill/security-review,2026-09-19
 ss:duckdb/duckdb-skills/install-duckdb,2026-10-06
+ss:duckdb/duckdb-skills/query,2026-12-03
 ss:duckdb/duckdb-skills/s3-explore,2026-10-06
 ss:duckyman-ai/agent-skills/flutter-clean-arch,2026-10-06
 ss:ducthpoc/last30days-skill/last30days,2026-11-28
@@ -8348,6 +8391,7 @@ ss:dylantarre/animation-principles/comfort-safety,2026-11-08
 ss:dylantarre/animation-principles/continuous-infinite,2026-11-08
 ss:dylantarre/animation-principles/deliberate-1200-2000ms,2026-11-08
 ss:dylantarre/animation-principles/emotional-disconnect,2026-11-08
+ss:dylantarre/animation-principles/emotional-narrative,2026-12-03
 ss:dylantarre/animation-principles/exaggerated-clarity,2026-11-08
 ss:dylantarre/animation-principles/excitement-energy,2026-08-24
 ss:dylantarre/animation-principles/filmmaker,2026-11-08
@@ -8356,9 +8400,11 @@ ss:dylantarre/animation-principles/medium-300-500ms,2026-11-08
 ss:dylantarre/animation-principles/modals-dialogs,2026-11-08
 ss:dylantarre/animation-principles/motion-designer,2026-11-08
 ss:dylantarre/animation-principles/naturalistic-motion,2026-11-08
+ss:dylantarre/animation-principles/orchestrated-sequences,2026-12-03
 ss:dylantarre/animation-principles/power-confidence,2026-11-08
 ss:dylantarre/animation-principles/rhythm-pacing,2026-09-24
 ss:dylantarre/animation-principles/rive-animations,2026-11-08
+ss:dylantarre/animation-principles/secondary-action-mastery,2026-12-03
 ss:dylantarre/animation-principles/social-media,2026-11-08
 ss:dylantarre/animation-principles/squash-stretch-mastery,2026-11-05
 ss:dylantarre/animation-principles/staging-mastery,2026-11-08
@@ -8413,10 +8459,12 @@ ss:earthtojake/text-to-cad/urdf,2026-08-17
 ss:eas4ai/same-page/next-iteration,2026-09-01
 ss:easyeda/easyeda-api-skill/easyeda-api,2026-11-27
 ss:eat-pray-ai/yutu/youtube,2026-10-30
+ss:ebia1/ai-design-skills--elaya/landing-page-design,2026-12-03
 ss:echovic/boss-skill/backend/testing-guide,2026-11-15
 ss:eden-ecommerce/skills/audit-database-schema,2026-10-01
 ss:eden-ecommerce/skills/generate-handoff-doc,2026-10-01
 ss:edonadei/caliper/evaluate-skill,2026-10-22
+ss:edothedev/claude-video-kit/ui-motion,2026-12-03
 ss:eduardo-sl/go-agent-skills/go-binary-size,2026-12-01
 ss:educlopez/ui-craft/adapt,2026-09-13
 ss:educlopez/ui-craft/animate,2026-08-23
@@ -8777,6 +8825,7 @@ ss:emilkowalski/skills/break-ui,2026-10-03
 ss:emilkowalski/skills/choreograph,2026-11-05
 ss:emilkowalski/skills/emil-design-eng,2026-08-16
 ss:emilkowalski/skills/find-animation-opportunities,2026-08-16
+ss:emilkowalski/skills/fix-layout-shift,2026-12-03
 ss:emilkowalski/skills/gestures,2026-11-09
 ss:emilkowalski/skills/improve-animations,2026-08-16
 ss:emilkowalski/skills/learn-taste,2026-11-13
@@ -8786,6 +8835,7 @@ ss:emilkowalski/skills/prototype,2026-08-16
 ss:emilkowalski/skills/remove-animations,2026-10-29
 ss:emilkowalski/skills/review-animations,2026-08-16
 ss:emilkowalski/skills/write-swift,2026-08-22
+ss:emily2040/seedance-2.0/seedance-20,2026-12-03
 ss:emmraan/agent-skills/backend-craft,2026-11-09
 ss:encoredev/skills/encore-api,2026-08-27
 ss:encoredev/skills/encore-bucket,2026-08-27
@@ -9338,6 +9388,7 @@ ss:firebase/agent-skills/firebase-firestore-standard,2026-08-16
 ss:firebase/agent-skills/firebase-hosting-basics,2026-08-16
 ss:firebase/agent-skills/firebase-remote-config-basics,2026-08-16
 ss:firebase/agent-skills/firebase-security-rules-auditor,2026-08-16
+ss:firebase/agent-skills/firebase-ssr,2026-12-03
 ss:firebase/agent-skills/firestore-rules-creation,2026-09-11
 ss:firebase/agent-skills/xcode-project-setup,2026-08-16
 ss:firecrawl/ai-research-skills/axolotl,2026-09-18
@@ -9495,6 +9546,7 @@ ss:flaviocopes/fstack/fstack-plan,2026-08-27
 ss:flaviocopes/fstack/fstack-push,2026-08-27
 ss:flaviocopes/fstack/fstack-simplify,2026-08-27
 ss:flaviogragnolati/ai-workflow/q-core-contract,2026-10-27
+ss:flet-dev/flet/run-unit-tests,2026-12-03
 ss:floflo11/mbb-decks/mbb-decks,2026-11-19
 ss:flornkm/shadow-plugin/smooth-shadow-ring,2026-09-15
 ss:flowcerta/flowcerta-skills/flowcerta-govern,2026-10-08
@@ -9867,7 +9919,11 @@ ss:furqanistic/aura-skills/integrate-1bill,2026-08-26
 ss:furqanistic/aura-skills/integrate-jazzcash,2026-08-26
 ss:fuzzystodd/the-nexus-protocol-token-dao/use-smart-contract-platform,2026-10-30
 ss:fuzzystodd/the-nexus-protocol-token-dao/use-usdc,2026-10-30
+ss:fxckcode/tauri-skills/tauri-architecture,2026-12-03
+ss:fxckcode/tauri-skills/tauri-mobile,2026-12-03
+ss:fxckcode/tauri-skills/tauri-release,2026-12-03
 ss:fxckcode/tauri-skills/tauri-security,2026-11-25
+ss:fxckcode/tauri-skills/tauri-setup,2026-12-03
 ss:fxckcode/tauri-skills/tauri-testing,2026-11-25
 ss:fzfclee/consulting-skills/porter-five-forces,2026-11-27
 ss:g1joshi/agent-skills/intellij,2026-09-01
@@ -10940,6 +10996,7 @@ ss:google/skills/google-mobile-ads-get-started,2026-08-24
 ss:google/skills/google-mobile-ads-interstitial,2026-08-19
 ss:google/skills/google-mobile-ads-rewarded,2026-08-19
 ss:google/skills/google-mobile-ads-validate,2026-09-04
+ss:google/skills/google-publisher-tag-migrate-to-setconfig,2026-12-03
 ss:google/skills/iam-helper-for-policy-management,2026-09-10
 ss:google/skills/iam-helper-for-policy-simulator,2026-08-23
 ss:google/skills/iam-helper-for-privileged-access-management,2026-08-28
@@ -11617,6 +11674,7 @@ ss:huaweicloud/huaweicloud-skills/huawei-cloud-obs-upload,2026-08-17
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-obs-website-host,2026-08-17
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-openviking-agent-integration,2026-08-18
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-openviking-embedding-switch,2026-08-18
+ss:huaweicloud/huaweicloud-skills/huawei-cloud-publish-work-to-gallery,2026-12-03
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-sac-yolo,2026-08-19
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-skill-audit,2026-09-18
 ss:huaweicloud/huaweicloud-skills/huawei-cloud-storage-query,2026-08-17
@@ -11818,6 +11876,11 @@ ss:ibelick/ui-skills/ui-skills-root,2026-09-05
 ss:ibutters/claudecodeplugins/mobile-app-ux,2026-12-01
 ss:idaibin/skills/ask-ai,2026-08-19
 ss:idanbeck/claude-skills/gmail-skill,2026-08-17
+ss:ido6/ai-video-skills/blender-blockout-pawns,2026-12-03
+ss:ido6/ai-video-skills/cinematography,2026-12-03
+ss:ido6/ai-video-skills/idogen-video-brain,2026-12-03
+ss:ido6/ai-video-skills/seedance-25,2026-12-03
+ss:ido6/ai-video-skills/smooth-video,2026-12-03
 ss:ifuryst/open-browser-use/open-browser-use,2026-08-29
 ss:ifuryst/open-codex-computer-use/open-computer-use,2026-09-26
 ss:igbuend/grimbard/tikz,2026-10-02
@@ -12161,6 +12224,10 @@ ss:inkeep/open-knowledge-skills/open-knowledge,2026-08-18
 ss:inkeep/open-knowledge-skills/open-knowledge-discovery,2026-08-18
 ss:inkeep/open-knowledge-skills/open-knowledge-write-skill,2026-08-21
 ss:inkeep/open-knowledge-skills/research-with-sources,2026-08-29
+ss:inklate/social-skills/social-ad,2026-12-03
+ss:inklate/social-skills/social-crosspost,2026-12-03
+ss:inklate/social-skills/social-hook,2026-12-03
+ss:inklate/social-skills/social-post,2026-12-03
 ss:inngest/inngest-skills/inngest-agent-evals,2026-08-17
 ss:inngest/inngest-skills/inngest-agents,2026-08-17
 ss:inngest/inngest-skills/inngest-api,2026-08-17
@@ -12276,6 +12343,8 @@ ss:its-a-skill-issue/superpowers/twitter-automation,2026-09-08
 ss:its-a-skill-issue/superpowers/video-ad-specs,2026-09-09
 ss:its-a-skill-issue/superpowers/web-search,2026-09-09
 ss:its-a-skill-issue/superpowers/youtube-thumbnail-design,2026-09-12
+ss:itsual/agent-skills-collection/debugging-and-error-recovery,2026-12-03
+ss:itsual/agent-skills-collection/test-driven-development,2026-12-03
 ss:iuliandita/skills/debian-ubuntu,2026-10-03
 ss:ivan-magda/swift-security-skill/swift-security-expert,2026-11-07
 ss:ivanshamaev/de-agent-skills/kimball_data_modeling,2026-10-15
@@ -12674,6 +12743,11 @@ ss:jindratilk/cutagent-sdk/cutagent-cli,2026-11-12
 ss:jindratilk/cutagent-sdk/cutagent-sdk,2026-11-12
 ss:jindratilk/cutagent-sdk/cutagent-transcript-captions,2026-11-12
 ss:jinhongzou/akstock-analyzer-skills-opencode/report-builder,2026-11-11
+ss:jinrudals/greenfield-kit/greenfield-architecture,2026-12-03
+ss:jinrudals/greenfield-kit/greenfield-change,2026-12-03
+ss:jinrudals/greenfield-kit/greenfield-harness,2026-12-03
+ss:jinrudals/greenfield-kit/greenfield-loop,2026-12-03
+ss:jinrudals/greenfield-kit/using-greenfield,2026-12-03
 ss:jjat00/jjat-skills/explicador-rapido,2026-10-30
 ss:jjmartres/opencode/mermaid-diagrams,2026-11-18
 ss:jkappers/agent-skills/conventional-commit,2026-11-06
@@ -12735,6 +12809,14 @@ ss:johnwangwyx/stele/stele,2026-09-02
 ss:jonahsnider/wpilog-parser/analyze-wpilog,2026-10-16
 ss:jonathimer/devmarketing-skills/docs-as-marketing,2026-09-21
 ss:jonathimer/devmarketing-skills/free-tier-strategy,2026-09-21
+ss:jondmarien/superpowers-lean/diagnosing-superpowers,2026-12-03
+ss:jondmarien/superpowers-lean/dispatching-parallel-agents,2026-12-03
+ss:jondmarien/superpowers-lean/executing-plans,2026-12-03
+ss:jondmarien/superpowers-lean/systematic-debugging,2026-12-03
+ss:jondmarien/superpowers-lean/test-driven-development,2026-12-03
+ss:jondmarien/superpowers-lean/using-superpowers,2026-12-03
+ss:jondmarien/superpowers-lean/verification-before-completion,2026-12-03
+ss:jondmarien/superpowers-lean/writing-plans,2026-12-03
 ss:jonmchan/agent-msg-relay/agent-msg-relay,2026-10-28
 ss:joongkyoonlee/hwpx-admin-doc/hwpx-admin-doc,2026-09-14
 ss:jord-jd/jord-skills/electronics-design,2026-09-25
@@ -13166,6 +13248,7 @@ ss:kirkchen/beat/distill,2026-09-11
 ss:kirkchen/beat/explore,2026-09-11
 ss:kirkchen/beat/plan,2026-09-11
 ss:kirkchen/beat/setup,2026-09-11
+ss:kirkchen/beat/to-issue,2026-12-03
 ss:kirkchen/beat/verify,2026-09-11
 ss:kirkchen/cadence/investigate-issue,2026-09-11
 ss:kirkchen/cadence/maintenance-routine,2026-09-11
@@ -13362,6 +13445,9 @@ ss:laaielichter/reverseport/port-project,2026-11-05
 ss:laaielichter/reverseport/rea-changelog-update,2026-11-05
 ss:laaielichter/reverseport/rebuild,2026-11-05
 ss:laaielichter/reverseport/unity-to-godot,2026-11-05
+ss:labdotsa/skills/competitive-analysis,2026-12-03
+ss:labdotsa/skills/financial-modeling,2026-12-03
+ss:labdotsa/skills/pricing-research,2026-12-03
 ss:lackeyjb/playwright-skill/playwright-skill,2026-08-25
 ss:laguagu/claude-code-nextjs-skills/ai-app,2026-11-04
 ss:laguagu/claude-code-nextjs-skills/go,2026-11-04
@@ -13419,6 +13505,8 @@ ss:larashero3-dotcom/lieflat-less-ai-tone/lieflat-less-ai-tone,2026-09-13
 ss:laravel/agent-skills/deploying-to-cloud,2026-10-03
 ss:laravel/boost/deploying-to-cloud,2026-10-17
 ss:laravel/boost/laravel-best-practices,2026-09-02
+ss:laravel/go/database-and-models,2026-12-03
+ss:laravel/go/writing-laravel-go-apps,2026-12-03
 ss:larksuite/cli/lark-approval,2026-08-16
 ss:larksuite/cli/lark-apps,2026-08-16
 ss:larksuite/cli/lark-attendance,2026-08-16
@@ -13837,6 +13925,7 @@ ss:lingzhi227/agent-research-skills/survey-generation,2026-11-26
 ss:lingzhi227/agent-research-skills/table-generation,2026-11-26
 ss:linklyai/linkly-ai-skills/linkly-ai,2026-09-15
 ss:linversion/skills/when-will-tibo-reset,2026-09-30
+ss:linyaosky/svg-skill/svg-skill,2026-12-03
 ss:lirrensi/skills-hoard/artify,2026-10-02
 ss:lisbeth718/pseo-skills/gsc,2026-11-25
 ss:lisbeth718/pseo-skills/pseo-llm-visibility,2026-11-25
@@ -14111,6 +14200,9 @@ ss:m-hosseinpour/agent-skills/writing-plans,2026-11-09
 ss:m-hosseinpour/agent-skills/writing-skills,2026-11-09
 ss:m1n-n9/paper-lifecycle/rebuttal-response,2026-09-27
 ss:m1nga/grilling/grilling,2026-10-27
+ss:machina-exm/film-studio-skills/film-breakdown,2026-12-03
+ss:machina-exm/film-studio-skills/setup,2026-12-03
+ss:machina-exm/film-studio-skills/shot-prompt,2026-12-03
 ss:machina-sports/sports-skills/cfb-data,2026-11-21
 ss:machina-sports/sports-skills/cricket-data,2026-11-21
 ss:machina-sports/sports-skills/football-data,2026-09-06
@@ -14535,6 +14627,8 @@ ss:marcellocurto/skills/pr-audit,2026-10-02
 ss:marcellocurto/skills/tdd,2026-10-02
 ss:marcellocurto/skills/to-tickets,2026-10-02
 ss:marcellocurto/skills/triage,2026-10-02
+ss:marciobarrios/skills/autopilot,2026-12-03
+ss:marciobarrios/skills/vercel-watch,2026-12-03
 ss:marckohlbrugge/37signals-skills/rails-security-multitenancy,2026-10-21
 ss:marckohlbrugge/37signals-skills/rails-testing,2026-10-21
 ss:marcosmodly/marketing-skill/content-repurposer,2026-11-24
@@ -14982,6 +15076,7 @@ ss:mengto/skills/add-shader-cursor-trail,2026-12-02
 ss:mengto/skills/agency-grid-layout-minimal,2026-12-02
 ss:mengto/skills/ambient-section-particles,2026-12-02
 ss:mengto/skills/animate-3d-construction,2026-12-02
+ss:mengto/skills/animate-ink-landscapes,2026-12-03
 ss:mengto/skills/animate-procedural-birds,2026-12-02
 ss:mengto/skills/animation-on-scroll,2026-10-22
 ss:mengto/skills/animation-systems,2026-10-22
@@ -15045,6 +15140,7 @@ ss:mengto/skills/design-action-combat,2026-08-30
 ss:mengto/skills/design-first-ui-prompting,2026-08-23
 ss:mengto/skills/design-game-encounters,2026-11-06
 ss:mengto/skills/design-glass-game-hud,2026-12-02
+ss:mengto/skills/design-neoclassical-pages,2026-12-03
 ss:mengto/skills/digital-twin,2026-12-02
 ss:mengto/skills/dither-ascii-ink-hover,2026-12-02
 ss:mengto/skills/dither-background,2026-08-25
@@ -15126,6 +15222,7 @@ ss:mengto/skills/refract-liquid-glass,2026-12-02
 ss:mengto/skills/release-threeui-demo,2026-12-02
 ss:mengto/skills/relight-painted-surfaces,2026-12-02
 ss:mengto/skills/ride-particles-and-clouds,2026-12-02
+ss:mengto/skills/rig-modular-characters,2026-12-03
 ss:mengto/skills/room-short-9x16,2026-12-02
 ss:mengto/skills/scroll-fisheye-dolly-zoom,2026-12-02
 ss:mengto/skills/scroll-mesh-survey,2026-12-02
@@ -15348,6 +15445,9 @@ ss:microsoft/researchstudio/idea-quality,2026-11-07
 ss:microsoft/researchstudio/idea-spark,2026-11-07
 ss:microsoft/researchstudio/paper2blog,2026-11-07
 ss:microsoft/researchstudio/paper2poster,2026-11-07
+ss:microsoft/tokeneconomizer/config,2026-12-03
+ss:microsoft/tokeneconomizer/microskills,2026-12-03
+ss:microsoft/tokeneconomizer/repos,2026-12-03
 ss:microsoft/typescript-skills/typescript-strict,2026-11-18
 ss:microsoft/vscode/author-contributions,2026-08-20
 ss:microsoft/vscode/sessions,2026-08-27
@@ -15412,6 +15512,7 @@ ss:millionco/react-doctor/ship,2026-10-01
 ss:millionco/react-doctor/writing-guidelines,2026-10-01
 ss:millionco/skills/tailwind-token-consolidation,2026-10-21
 ss:mindfold-ai/trellis/trellis-spec-bootstrap,2026-09-01
+ss:mindrally/skills/accessibility-a11y,2026-12-03
 ss:mindrally/skills/alpine-js,2026-11-07
 ss:mindrally/skills/astro,2026-08-26
 ss:mindrally/skills/chrome-extension-development,2026-10-28
@@ -15953,6 +16054,7 @@ ss:n8n-io/skills/n8n-subworkflows-official,2026-08-17
 ss:n8n-io/skills/n8n-workflow-lifecycle-official,2026-08-17
 ss:n8n-io/skills/using-n8n-skills-official,2026-08-17
 ss:nafjan/summon/summon,2026-11-02
+ss:nagacash/character-continuity-skill/character-continuity,2026-12-03
 ss:naiersaidane/claude-mastery/branche,2026-10-16
 ss:naiersaidane/claude-mastery/design,2026-09-25
 ss:namespacelabs/agent-skills/devboxes,2026-09-19
@@ -16436,7 +16538,9 @@ ss:nexu-io/open-design/video-downloader,2026-09-09
 ss:nexu-io/open-design/web-clone,2026-10-01
 ss:nexu-io/open-design/web-design-guidelines,2026-09-11
 ss:nexu-io/opengame/opengame,2026-11-27
+ss:nexu-io/openmotion/odui-check,2026-12-03
 ss:nexu-io/openmotion/openmotion,2026-11-20
+ss:nexu-io/openmotion/openmotion-template-to-video,2026-12-03
 ss:ngmeyer/skills/rigorous-review,2026-11-07
 ss:ngmeyer/skills/session-close,2026-11-07
 ss:ngmeyer/skills/skillforge,2026-11-07
@@ -16567,6 +16671,7 @@ ss:nomadamas/k-skill/k-skill-cleaner,2026-09-08
 ss:nomadamas/k-skill/k-skill-setup,2026-08-29
 ss:nomadamas/k-skill/kakao-bar-nearby,2026-09-08
 ss:nomadamas/k-skill/kakao-map,2026-09-08
+ss:nomadamas/k-skill/kakao-sync-signup,2026-12-03
 ss:nomadamas/k-skill/kakaotalk-mac,2026-09-08
 ss:nomadamas/k-skill/kamis-food-price,2026-09-08
 ss:nomadamas/k-skill/kbl-results,2026-09-08
@@ -16826,6 +16931,7 @@ ss:ntlx/serverfs_mcp/serverfs-install,2026-11-30
 ss:ntlx/serverfs_mcp/serverfs-tunnel,2026-11-30
 ss:ntlx/serverfs_mcp/serverfs-upgrade,2026-11-30
 ss:nuelcyoung/asd-ste100/asd-ste100,2026-10-06
+ss:nulab/bee/backlog-notation,2026-12-03
 ss:nulab/bee/using-bee,2026-09-04
 ss:nutlope/hallmark/hallmark,2026-08-16
 ss:nuxt/ui/nuxt-ui,2026-08-16
@@ -17588,6 +17694,7 @@ ss:owainlewis/blueprint/plan,2026-10-25
 ss:owasp/secure-agent-playbook/code-review-security,2026-11-03
 ss:owasp/secure-agent-playbook/prd-securability-enhancement,2026-11-04
 ss:owasp/secure-agent-playbook/sca-audit,2026-09-20
+ss:owasp/secure-agent-playbook/web-security-review,2026-12-03
 ss:owl-listener/ai-design-skills/heuristic-evaluation-ai,2026-11-13
 ss:owl-listener/ai-design-skills/output-quality-rubrics,2026-11-13
 ss:owl-listener/designer-skills/a-b-test-design,2026-08-26
@@ -17728,7 +17835,21 @@ ss:pageai-pro/ralph-loop/vitest-best-practices,2026-10-27
 ss:pagewellai/pagewell-skill/pagewell,2026-09-19
 ss:paid-tw/skills/newebpay,2026-10-15
 ss:paidaxingyo666/manta/manta-cli,2026-09-02
+ss:painhardcore/pstack/bro,2026-12-03
+ss:painhardcore/pstack/correct,2026-12-03
+ss:painhardcore/pstack/create-verification-skill,2026-12-03
+ss:painhardcore/pstack/how,2026-12-03
+ss:painhardcore/pstack/ketchup-video,2026-12-03
+ss:painhardcore/pstack/maintain-formal-verification-skill,2026-12-03
+ss:painhardcore/pstack/principle-build-the-lever,2026-12-03
+ss:painhardcore/pstack/principle-exhaust-the-design-space,2026-12-03
+ss:painhardcore/pstack/principle-separate-before-serializing-shared-state,2026-12-03
+ss:painhardcore/pstack/principle-subtract-before-you-add,2026-12-03
+ss:painhardcore/pstack/principle-test-behavior-not-implementation,2026-12-03
+ss:painhardcore/pstack/tdd,2026-12-03
+ss:painhardcore/pstack/technical-writing,2026-12-03
 ss:paldom/icon-designer-skills/icon-export,2026-11-06
+ss:paldom/storytelling-animation/animation-storyboard,2026-12-03
 ss:panaversity/claude-code-skills-lab/video-generator,2026-09-01
 ss:pandoscope/skills/tdd,2026-09-19
 ss:pandoscope/skills/writing-adrs,2026-09-19
@@ -18085,6 +18206,7 @@ ss:phuryn/pm-skills/value-prop-statements,2026-09-01
 ss:phuryn/pm-skills/wwas,2026-11-07
 ss:picgo/skills/picgo-upload,2026-10-17
 ss:picsart/gen-ai-skills/video-prompt-engineer,2026-09-04
+ss:pierceboggan/coloring-book/playwright-validation,2026-12-03
 ss:pierrecomputer/pierre/trees,2026-10-17
 ss:pierrecomputer/sdk/code-storage,2026-09-19
 ss:pietz/moa-cli/moa,2026-10-06
@@ -18528,6 +18650,35 @@ ss:prowler-cloud/prowler/zod-4,2026-11-24
 ss:proxymanapp/proxyman-skill.md/proxyman-download-setup,2026-08-16
 ss:proxymanapp/proxyman-skill.md/proxyman-mcp-setup,2026-08-16
 ss:proxymanapp/proxyman-skill.md/proxyman-traffic-debugging,2026-08-16
+ss:proyecto26/blender-ai-plugin/ai-video-handoff,2026-12-03
+ss:proyecto26/blender-ai-plugin/analog-found-footage-horror,2026-12-03
+ss:proyecto26/blender-ai-plugin/anime-style,2026-12-03
+ss:proyecto26/blender-ai-plugin/blender-director,2026-12-03
+ss:proyecto26/blender-ai-plugin/cartoon-style,2026-12-03
+ss:proyecto26/blender-ai-plugin/cloth-sim,2026-12-03
+ss:proyecto26/blender-ai-plugin/cozy-wholesome-mood,2026-12-03
+ss:proyecto26/blender-ai-plugin/creature-artist,2026-12-03
+ss:proyecto26/blender-ai-plugin/dream-surreal-mood,2026-12-03
+ss:proyecto26/blender-ai-plugin/fantasy-worlds,2026-12-03
+ss:proyecto26/blender-ai-plugin/genre-action-combat,2026-12-03
+ss:proyecto26/blender-ai-plugin/genre-metroidvania-roguelike,2026-12-03
+ss:proyecto26/blender-ai-plugin/genre-rpg,2026-12-03
+ss:proyecto26/blender-ai-plugin/genre-strategy-sim,2026-12-03
+ss:proyecto26/blender-ai-plugin/hair-groom,2026-12-03
+ss:proyecto26/blender-ai-plugin/hd-2d-style,2026-12-03
+ss:proyecto26/blender-ai-plugin/lighting,2026-12-03
+ss:proyecto26/blender-ai-plugin/liminal-space-style,2026-12-03
+ss:proyecto26/blender-ai-plugin/materials,2026-12-03
+ss:proyecto26/blender-ai-plugin/neon-retrofuturism,2026-12-03
+ss:proyecto26/blender-ai-plugin/qa-review,2026-12-03
+ss:proyecto26/blender-ai-plugin/retro-16bit-style,2026-12-03
+ss:proyecto26/blender-ai-plugin/scene-assembly,2026-12-03
+ss:proyecto26/blender-ai-plugin/sci-fi-punk-worlds,2026-12-03
+ss:proyecto26/blender-ai-plugin/unreal-export,2026-12-03
+ss:proyecto26/blender-ai-plugin/usd-pipeline,2026-12-03
+ss:proyecto26/blender-ai-plugin/uv-workflow,2026-12-03
+ss:proyecto26/blender-ai-plugin/vegetation-artist,2026-12-03
+ss:proyecto26/blender-ai-plugin/visual-console-eras,2026-12-03
 ss:proyecto26/system-design-skills/back-of-the-envelope,2026-09-01
 ss:proyecto26/system-design-skills/caching,2026-09-01
 ss:proyecto26/system-design-skills/content-delivery,2026-09-01
@@ -18537,6 +18688,7 @@ ss:proyecto26/system-design-skills/resilience-failure,2026-11-04
 ss:proyecto26/system-design-skills/scaling-evolution,2026-11-04
 ss:proyecto26/system-design-skills/sharded-counters,2026-09-01
 ss:przeprogramowani/10x-cli/verify-10x-cli,2026-10-28
+ss:psylch/quark-download-skill/quark-download,2026-12-03
 ss:publora/skills/bluesky-post,2026-11-18
 ss:publora/skills/instagram-post,2026-11-18
 ss:publora/skills/telegram-post,2026-11-18
@@ -18765,14 +18917,28 @@ ss:rampstackco/claude-skills/scheduler-and-booking-design,2026-11-28
 ss:rampstackco/claude-skills/seo-content-gap-audit,2026-11-13
 ss:rampstackco/claude-skills/seo-keyword,2026-11-13
 ss:rampstackco/claude-skills/stakeholder-communication,2026-11-13
+ss:randomnest/aivideo-production-skills/audience-simulator,2026-12-03
+ss:randomnest/aivideo-production-skills/character-lock,2026-12-03
+ss:randomnest/aivideo-production-skills/character-psychology,2026-12-03
+ss:randomnest/aivideo-production-skills/cultural-check,2026-12-03
+ss:randomnest/aivideo-production-skills/dialogue-consistency-check,2026-12-03
+ss:randomnest/aivideo-production-skills/plausibility-auditor,2026-12-03
+ss:randomnest/aivideo-production-skills/prompt-packager,2026-12-03
+ss:randomnest/aivideo-production-skills/research-agent,2026-12-03
+ss:randomnest/aivideo-production-skills/voice-lock,2026-12-03
+ss:randomnest/aivideo-production-skills/world-state-tracker,2026-12-03
 ss:randomuser00/outreach-pipeline/outreach-pipeline,2026-10-17
 ss:raphaelsalaja/audio/create-sound,2026-09-21
 ss:raphaelsalaja/skill/12-principles-of-animation,2026-10-07
 ss:raphaelsalaja/skill/mastering-animate-presence,2026-10-02
 ss:raphaelsalaja/skills/bots,2026-11-05
 ss:raphaelsalaja/skills/copy,2026-11-05
+ss:raphaelsalaja/skills/invariants,2026-12-03
+ss:raphaelsalaja/skills/overlays,2026-12-03
+ss:raphaelsalaja/skills/product-shot,2026-12-03
 ss:raphaelsalaja/skills/prose,2026-11-05
 ss:raphaelsalaja/skills/reuse,2026-11-05
+ss:raphaelsalaja/skills/scope,2026-12-03
 ss:raphaelsalaja/skills/verify,2026-11-05
 ss:raphaelsalaja/userinterface-wiki/userinterface-wiki,2026-08-20
 ss:raroque/vibe-security-skill/vibe-security,2026-08-27
@@ -19035,6 +19201,7 @@ ss:revenuecat/ai-toolkit/rc-understanding-revenuecat,2026-09-15
 ss:revenuecat/ai-toolkit/rc-webhooks,2026-09-15
 ss:revenuecat/ai-toolkit/revenuecat,2026-09-15
 ss:revenuecat/ai-toolkit/revenuecat-app-valuation,2026-09-24
+ss:revenuecat/ai-toolkit/revenuecat-audiences,2026-12-03
 ss:revenuecat/ai-toolkit/revenuecat-billing,2026-09-24
 ss:revenuecat/ai-toolkit/revenuecat-charts,2026-09-15
 ss:revenuecat/ai-toolkit/revenuecat-cli,2026-09-15
@@ -19886,6 +20053,9 @@ ss:scdenney/open-science-skills/vlm-ocr,2026-11-24
 ss:scenario-labs/skills/scenario,2026-09-26
 ss:scenario-labs/skills/scenario-3d,2026-09-26
 ss:scenario-labs/skills/scenario-3d-worlds,2026-09-26
+ss:scenario-labs/skills/scenario-3dsmax-game-assets,2026-12-03
+ss:scenario-labs/skills/scenario-3dsmax-materials,2026-12-03
+ss:scenario-labs/skills/scenario-3dsmax-uv-baking,2026-12-03
 ss:scenario-labs/skills/scenario-ace-step,2026-09-26
 ss:scenario-labs/skills/scenario-ad-variants,2026-11-14
 ss:scenario-labs/skills/scenario-admin-analytics,2026-09-26
@@ -19914,6 +20084,7 @@ ss:scenario-labs/skills/scenario-chatgpt-pet-create,2026-11-14
 ss:scenario-labs/skills/scenario-chatgpt-pet-update,2026-10-12
 ss:scenario-labs/skills/scenario-comic-creator,2026-11-09
 ss:scenario-labs/skills/scenario-consistency,2026-09-26
+ss:scenario-labs/skills/scenario-delete-restore,2026-12-03
 ss:scenario-labs/skills/scenario-elevenlabs,2026-09-26
 ss:scenario-labs/skills/scenario-fan-cam,2026-09-26
 ss:scenario-labs/skills/scenario-formats,2026-09-26
@@ -20051,6 +20222,13 @@ ss:scholarly360/owasp-top10-web-skills/security-misconfiguration,2026-11-04
 ss:schpet/linear-cli/linear-cli,2026-08-17
 ss:schpet/linear-cli/release,2026-10-03
 ss:scm/cbai/experian-jira,2026-11-19
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-bloom,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-exposure-color-grading,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-parallax-occlusion-mapping,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-procedural-architecture,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-screen-space-ambient-occlusion,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-shadow-systems,2026-12-03
+ss:scottstts/threejs-awesome-graphics-agent-skills/threejs-temporal-stability,2026-12-03
 ss:scrapeatlas/social-media-agent-skills/creator-profile-teardown,2026-11-20
 ss:scrapeatlas/social-media-agent-skills/hook-library,2026-11-20
 ss:scrapeatlas/social-media-agent-skills/scrapeatlas-setup,2026-11-20
@@ -20841,6 +21019,7 @@ ss:skills-shell/superpowers/web-search,2026-09-04
 ss:skills-shell/superpowers/youtube-thumbnail-design,2026-09-06
 ss:skills.crunchyroll.tools/building-pulumi-components,2026-09-30
 ss:skills.crunchyroll.tools/creating-databricks-data-contracts,2026-09-24
+ss:skills.crunchyroll.tools/practicing-spec-driven-development,2026-12-03
 ss:skills.crunchyroll.tools/writing-technical-design-docs,2026-09-30
 ss:skills.sh/advanced-evaluation,2026-10-12
 ss:skills.sh/ai-check,2026-10-12
@@ -20896,6 +21075,7 @@ ss:skills.sh/interview-stage,2026-08-26
 ss:skills.sh/interview-system-admin,2026-08-26
 ss:skills.sh/kb-retriever,2026-10-12
 ss:skills.sh/kobra-design-eng,2026-10-25
+ss:skills.sh/langsmith-dataset,2026-12-03
 ss:skills.sh/langsmith-evaluator,2026-11-25
 ss:skills.sh/linear-ticket-implementer,2026-11-10
 ss:skills.sh/neon-postgres,2026-09-20
@@ -20911,6 +21091,7 @@ ss:skills.sh/right-size-setup,2026-11-09
 ss:skills.sh/ron-ai-film-workflow,2026-09-11
 ss:skills.sh/shared-storage-routing,2026-08-26
 ss:skills.sh/show-frontend-change,2026-11-11
+ss:skills.sh/simplify,2026-12-03
 ss:skills.sh/skill-creator,2026-08-26
 ss:skills.sh/skill-installer,2026-08-26
 ss:skills.sh/test-audit,2026-11-24
@@ -21292,6 +21473,7 @@ ss:sonilo-ai/skills/auto-dubbing,2026-08-20
 ss:sonilo-ai/skills/text-to-sfx,2026-08-20
 ss:sonilo-ai/skills/video-to-music,2026-08-16
 ss:sonilo-ai/skills/video-to-sfx,2026-08-21
+ss:sosadly/blockbench-mcp/blockbench-mcp-modeling,2026-12-03
 ss:souliane/skills/ac-django,2026-10-12
 ss:souliane/skills/ac-python,2026-10-31
 ss:souliane/skills/ac-reviewing-codebase,2026-10-12
@@ -21508,6 +21690,7 @@ ss:storybookjs/skills/write-stories,2026-12-02
 ss:storybookjs/storybook/docs-review,2026-09-20
 ss:storybookjs/storybook/stories,2026-09-20
 ss:storytold/craft-anything/craft-anything,2026-11-28
+ss:strapi/skills/strapi-mcp-capabilities,2026-12-03
 ss:streakyc/googleworkspacecli/gws-gmail,2026-11-19
 ss:streakyc/googleworkspacecli/gws-gmail-reply,2026-09-15
 ss:streakyc/googleworkspacecli/gws-gmail-reply-all,2026-09-15
@@ -22199,6 +22382,7 @@ ss:tondevrel/scientific-agent-skills/pandas-performance,2026-09-01
 ss:tondevrel/scientific-agent-skills/pytorch-deployment,2026-09-01
 ss:tondevrel/scientific-agent-skills/seaborn,2026-09-01
 ss:tonkotsuboy/x-impact-checker/x-impact-checker,2026-09-05
+ss:tony-apan/maozhishi-skills/b2b_platforms,2026-12-03
 ss:tony-apan/maozhishi-skills/laicms_site_builder,2026-12-01
 ss:tony-apan/maozhishi-skills/laifaxin_leadgen,2026-12-01
 ss:tony363/superclaude/agent-performance-engineer,2026-09-13
@@ -23332,6 +23516,7 @@ ss:whaleyxbt/claude-motion/motion-design,2026-11-15
 ss:whaleyxbt/claude-motion/review-loop,2026-11-15
 ss:whaleyxbt/claude-motion/sound-design,2026-11-07
 ss:whaleyxbt/claude-motion/web-sims,2026-11-15
+ss:whaojie797-design/video-reverse-engineering/video-reverse-engineering,2026-12-03
 ss:whawkinsiv/solo-founder-skills/accounting,2026-09-19
 ss:wheresryan22/anatomy/anatomy,2026-10-11
 ss:whetstone-dev/database-dependency-migration-visualizer/database-dependency-migration,2026-10-10
@@ -23416,6 +23601,7 @@ ss:windyd/skills/teach,2026-11-12
 ss:wiresage/routeros-skills/routeros-diagnostics-monitoring,2026-11-13
 ss:wiresage/routeros-skills/routeros-ospf,2026-11-13
 ss:wiresage/routeros-skills/routeros-scripting,2026-10-27
+ss:wishworldbetter/seedex-skills/spark,2026-12-03
 ss:wispbit-ai/skills/python-expert-best-practices-code-review,2026-10-02
 ss:wispbit-ai/skills/sqlalchemy-alembic-expert-best-practices-code-review,2026-08-18
 ss:withgraphite/agent-skills/graphite,2026-09-06
@@ -24104,6 +24290,11 @@ ss:yuping322/finskills/yield-curve-regime-detector,2026-11-11
 ss:yusukebe/ax/ax,2026-08-16
 ss:yusukebe/hono-skill/hono,2026-08-17
 ss:yuwuchen82/drawio-skill/drawio-skill,2026-10-06
+ss:zacker-tech/hormozi-skills/content-engine,2026-12-03
+ss:zacker-tech/hormozi-skills/core-four,2026-12-03
+ss:zacker-tech/hormozi-skills/dream-outcome,2026-12-03
+ss:zacker-tech/hormozi-skills/grand-slam-offer,2026-12-03
+ss:zacker-tech/hormozi-skills/hormozi-review,2026-12-03
 ss:zakariaf/flutter-skills/accessibility-as-code,2026-11-22
 ss:zakariaf/flutter-skills/custom-canvas-and-gestures,2026-11-22
 ss:zakariaf/flutter-skills/design-system-structure,2026-11-22
