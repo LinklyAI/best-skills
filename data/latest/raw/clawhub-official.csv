@@ -339,7 +339,6 @@ id,title,version,featured,publisher,trust
 @nvidia/holoscan-install-wheel,holoscan-install-wheel,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-module-lifecycle,holoscan-module-lifecycle,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-setup,holoscan-setup,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/hsb-ip-create-top,hsb-ip-create-top,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/hsb-ip-def,hsb-ip-def,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/hsb-ip-packetizer,hsb-ip-packetizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-lerobot-viz,i4h-lerobot-viz,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -559,7 +558,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.38.0,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.40.0,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -683,6 +682,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-gpu-diagnosis,alibabacloud-ecs-gpu-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-health-inspection,Alibabacloud Ecs Health Inspection,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-install-extension,Alibabacloud Ecs Install Extension,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-instance-recommend,alibabacloud-ecs-instance-recommend,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-linux-os-troubleshooting,alibabacloud-ecs-linux-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-memory-oom-remediation,alibabacloud-ecs-memory-oom-remediation,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-os-config-and-lifecycle,alibabacloud-ecs-os-config-and-lifecycle,0.0.1,false,sdk-team,official
@@ -832,7 +832,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-pai-feature-store-featuredb-usage-query,Alibabacloud Pai Feature Store Featuredb Usage Query,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-pai-node-management,Alibabacloud Pai Node Management,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-pai-quota-management,Alibabacloud Pai Quota Management,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-pai-rec-diagnosis,Alibabacloud Pai Rec Diagnosis,0.0.3,false,sdk-team,official
+@sdk-team/alibabacloud-pai-rec-diagnosis,alibabacloud-pai-rec-diagnosis,0.0.4,false,sdk-team,official
 @sdk-team/alibabacloud-pai-resource-group-management,Alibabacloud Pai Resource Group Management,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-pai-workspace-manage,Alibabacloud Pai Workspace Manage,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-parse-x,alibabacloud-parse-x,0.0.1,false,sdk-team,official
