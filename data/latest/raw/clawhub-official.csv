@@ -707,7 +707,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-emr-starrocks-manage,Alibabacloud Emr Starrocks Manage,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-error-troubleshoot,Alibabacloud Error Troubleshoot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-esa-pages-deploy,Alibabacloud Esa Pages Deploy,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.26,false,sdk-team,official
+@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.27,false,sdk-team,official
 @sdk-team/alibabacloud-finops-inspect,Alibabacloud Finops Inspect,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-ai-ops,alibabacloud-flink-ai-ops,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-instance-manage,alibabacloud-flink-instance-manage,0.0.3,false,sdk-team,official
