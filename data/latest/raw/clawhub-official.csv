@@ -339,7 +339,6 @@ id,title,version,featured,publisher,trust
 @nvidia/holoscan-install-wheel,holoscan-install-wheel,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-module-lifecycle,holoscan-module-lifecycle,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-setup,holoscan-setup,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/hsb-ip-def,hsb-ip-def,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/hsb-ip-packetizer,hsb-ip-packetizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-lerobot-viz,i4h-lerobot-viz,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-workflow,i4h-workflow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -695,6 +694,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-vpc-publicnetwork-troubleshoot,alibabacloud-ecs-vpc-publicnetwork-troubleshoot,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-windows-os-troubleshooting,alibabacloud-ecs-windows-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ehpc-instant-job-skill,Alibabacloud Ehpc Instant Job Skill,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-elasticsearch-agentic-es-guide,alibabacloud-elasticsearch-agentic-es-guide,0.0.1-beta.1,false,sdk-team,official
 @sdk-team/alibabacloud-elasticsearch-instance-diagnose,Alibabacloud Elasticsearch Instance Diagnose,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-elasticsearch-instance-manage,Alibabacloud Elasticsearch Instance Manage,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-elasticsearch-log-config-generator,Alibabacloud Elasticsearch Log Config Generator,0.0.1,false,sdk-team,official
