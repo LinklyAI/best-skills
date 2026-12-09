@@ -339,7 +339,6 @@ id,title,version,featured,publisher,trust
 @nvidia/holoscan-install-wheel,holoscan-install-wheel,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-module-lifecycle,holoscan-module-lifecycle,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/holoscan-setup,holoscan-setup,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/hsb-ip-packetizer,hsb-ip-packetizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-lerobot-viz,i4h-lerobot-viz,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-workflow,i4h-workflow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/i4h-workflow-create,i4h-workflow-create,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -444,7 +443,6 @@ id,title,version,featured,publisher,trust
 @nvidia/paidf-cosmos-predict,paidf-cosmos-predict,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/physical-ai-neural-reconstruction,physical-ai-neural-reconstruction,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/physical-ai-physics-selection,physical-ai-physics-selection,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/physicsnemo-shard-tensor,physicsnemo-shard-tensor,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/portfolio-optimization,portfolio-optimization,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/pva-build-test,PVA Build-Test,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/pva-debug,PVA Debug,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -673,11 +671,12 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-advanced-network-diagnostics,alibabacloud-ecs-advanced-network-diagnostics,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-boot-and-login-repair,alibabacloud-ecs-boot-and-login-repair,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-code-deploy,alibabacloud-ecs-code-deploy,1.0.3,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-compliance-and-filing-docs,alibabacloud-ecs-compliance-and-filing-docs,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-diagnose,alibabacloud-ecs-diagnose,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-image,Alibabacloud Ecs Disaster Recovery Image,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-snapshot,Alibabacloud Ecs Disaster Recovery Snapshot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disk-io-and-data-protection,alibabacloud-ecs-disk-io-and-data-protection,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-disk-space-and-mount,alibabacloud-ecs-disk-space-and-mount,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-disk-space-and-mount,alibabacloud-ecs-disk-space-and-mount,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-gpu-diagnosis,alibabacloud-ecs-gpu-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-health-inspection,Alibabacloud Ecs Health Inspection,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-install-extension,Alibabacloud Ecs Install Extension,0.0.2,false,sdk-team,official
@@ -718,6 +717,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-flink-workspace-ops,alibabacloud-flink-workspace-ops,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ga-easyconfig,alibabacloud-ga-easyconfig,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-governance-evaluation-report,alibabacloud-governance-evaluation-report,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-help-doc-release-insight,alibabacloud-help-doc-release-insight,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-help-doc-search,alibabacloud-help-doc-search,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-history-lock-diagnose,Alibabacloud History Lock Diagnose,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-hologres-instance-manage,Alibabacloud Hologres Instance Manage,0.0.2,false,sdk-team,official
@@ -752,7 +752,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-livedebug,alibabacloud-livedebug,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-liverecord-diagnosis,Alibabacloud Liverecord Diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-loongcollector-ops,alibabacloud-loongcollector-ops,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-maxcompute-cli,alibabacloud-maxcompute-cli,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-maxcompute-cli,alibabacloud-maxcompute-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-maxcompute-migration-service,Alibabacloud Maxcompute Migration Service,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-maxframe-video-frame-pipeline,Alibabacloud Maxframe Video Frame Pipeline,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-mcp-connector,alibabacloud-mcp-connector,1.0.0,false,sdk-team,official
@@ -866,6 +866,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sas-install-agent,Alibabacloud Sas Install Agent,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sas-log-to-oss,alibabacloud-sas-log-to-oss,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sas-malware-detection,Alibabacloud Sas Malware Detection,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-sas-multiaccount-asset-query,alibabacloud-sas-multiaccount-asset-query,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sas-multiaccount-manage,alibabacloud-sas-multiaccount-manage,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sas-openclaw-security,Alibabacloud Sas Openclaw Security,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sas-overview,alibabacloud-sas-overview,0.0.5,false,sdk-team,official
@@ -888,7 +889,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-solution-deploy,Alibabacloud Solution Deploy,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sre-toolkit,Alibabacloud Sre Toolkit,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-starops-chat,Alibabacloud Starops Chat,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-support,alibabacloud-support,0.0.3,false,sdk-team,official
+@sdk-team/alibabacloud-support,alibabacloud-support,1.9.0,false,sdk-team,official
 @sdk-team/alibabacloud-sysagent,alibabacloud-sysagent,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sysom-diagnosis,alibabacloud-sysom-diagnosis,0.0.7,false,sdk-team,official
 @sdk-team/alibabacloud-tablestore-agent-storage,Alibabacloud Tablestore Agent Storage,0.0.1,false,sdk-team,official
@@ -993,7 +994,6 @@ id,title,version,featured,publisher,trust
 @steipete/weather,Weather,1.0.0,true,steipete,official
 @superdesigndev/treg,treg,0.33.2,false,superdesigndev,official
 @tinyfish/tinyfish,Tinyfish,1.0.6,false,tinyfish,official
-@vibethon/vibethon-battle,Vibethon Battle,0.1.0,false,vibethon,official
 @zai-org/glmv-pdf-to-ppt,GLM-V-PDF-to-PPT,1.0.1,false,zai-org,official
 @zai-org/glmv-pdf-to-web,GLM-V-PDF-to-WEB,1.0.1,false,zai-org,official
 @zai-org/glmv-prd-to-app,glmv-prd-to-app,1.0.1,false,zai-org,official
