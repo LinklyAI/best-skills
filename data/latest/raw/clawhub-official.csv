@@ -667,7 +667,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ebs-disk-metric-analyzer,Alibabacloud Ebs Disk Metric Analyzer,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ebs-disk-snapshot-management,alibabacloud-ebs-disk-snapshot-management,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ebs-usage-summary,alibabacloud-ebs-usage-summary,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-account-and-service-process,alibabacloud-ecs-account-and-service-process,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-account-and-service-process,alibabacloud-ecs-account-and-service-process,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-advanced-network-diagnostics,alibabacloud-ecs-advanced-network-diagnostics,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-boot-and-login-repair,alibabacloud-ecs-boot-and-login-repair,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-code-deploy,alibabacloud-ecs-code-deploy,1.0.3,false,sdk-team,official
@@ -685,11 +685,11 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-memory-oom-remediation,alibabacloud-ecs-memory-oom-remediation,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-os-config-and-lifecycle,alibabacloud-ecs-os-config-and-lifecycle,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-patch-management,Alibabacloud Ecs Patch Management,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-performance-and-crash-diagnosis,alibabacloud-ecs-performance-and-crash-diagnosis,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-performance-and-crash-diagnosis,alibabacloud-ecs-performance-and-crash-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-reboot-or-crash-diagnosis,Alibabacloud Ecs Reboot Or Crash Diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-security-audit-and-intrusion-response,alibabacloud-ecs-security-audit-and-intrusion-response,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-server-migration-on-cloud,alibabacloud-ecs-server-migration-on-cloud,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-snapshot-and-backup,alibabacloud-ecs-snapshot-and-backup,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-snapshot-and-backup,alibabacloud-ecs-snapshot-and-backup,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-vpc-publicnetwork-troubleshoot,alibabacloud-ecs-vpc-publicnetwork-troubleshoot,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-windows-os-troubleshooting,alibabacloud-ecs-windows-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ehpc-instant-job-skill,Alibabacloud Ehpc Instant Job Skill,0.0.1,false,sdk-team,official
@@ -706,7 +706,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-emr-starrocks-manage,Alibabacloud Emr Starrocks Manage,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-error-troubleshoot,Alibabacloud Error Troubleshoot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-esa-pages-deploy,Alibabacloud Esa Pages Deploy,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.27,false,sdk-team,official
+@sdk-team/alibabacloud-find-skills,alibabacloud-find-skills,0.0.29,false,sdk-team,official
 @sdk-team/alibabacloud-finops-inspect,Alibabacloud Finops Inspect,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-ai-ops,alibabacloud-flink-ai-ops,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-flink-instance-manage,alibabacloud-flink-instance-manage,0.0.3,false,sdk-team,official
