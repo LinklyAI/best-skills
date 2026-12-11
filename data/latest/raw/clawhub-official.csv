@@ -380,7 +380,6 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-fabric-integrate,nemo-fabric-integrate,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-gym-reward-profiling,NeMo Gym Reward Profiling,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-activation-recompute,nemo-mbridge-perf-activation-recompute,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-mbridge-perf-expert-parallel-overlap,nemo-mbridge-perf-expert-parallel-overlap,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-megatron-fsdp,nemo-mbridge-perf-megatron-fsdp,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-moe-comm-overlap,nemo-mbridge-perf-moe-comm-overlap,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-moe-hardware-configs,nemo-mbridge-perf-moe-hardware-configs,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -555,7 +554,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.40.0,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.41.1,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -747,7 +746,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-lingjun-cluster-manage,alibabacloud-lingjun-cluster-manage,0.0.1-beta.1,false,sdk-team,official
 @sdk-team/alibabacloud-lingjun-cluster-scaling,alibabacloud-lingjun-cluster-scaling,0.0.1-beta.3,false,sdk-team,official
 @sdk-team/alibabacloud-lingjun-node-diagnose,alibabacloud-lingjun-node-diagnose,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-lingjun-node-ops,alibabacloud-lingjun-node-ops,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-lingjun-node-ops,alibabacloud-lingjun-node-ops,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-live-assistant,alibabacloud-live-assistant,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-livedebug,alibabacloud-livedebug,0.0.5,false,sdk-team,official
 @sdk-team/alibabacloud-liverecord-diagnosis,Alibabacloud Liverecord Diagnosis,0.0.1,false,sdk-team,official
@@ -885,10 +884,11 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sls-query,Alibabacloud Sls Query,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-sdk-guidance,Alibabacloud Sls Sdk Guidance,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-smartag-pilot,Alibabacloud Smartag Pilot,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-smc-migration,alibabacloud-smc-migration,1.1.143,false,sdk-team,official
 @sdk-team/alibabacloud-sms-send-short-message,alibabacloud-sms-send-short-message,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-solution-deploy,Alibabacloud Solution Deploy,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sre-toolkit,Alibabacloud Sre Toolkit,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-starops-chat,Alibabacloud Starops Chat,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-starops-chat,alibabacloud-starops-chat,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-support,alibabacloud-support,1.9.0,false,sdk-team,official
 @sdk-team/alibabacloud-sysagent,alibabacloud-sysagent,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-sysom-diagnosis,alibabacloud-sysom-diagnosis,0.0.7,false,sdk-team,official
