@@ -381,7 +381,6 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-gym-reward-profiling,NeMo Gym Reward Profiling,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-activation-recompute,nemo-mbridge-perf-activation-recompute,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-megatron-fsdp,nemo-mbridge-perf-megatron-fsdp,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-mbridge-perf-moe-comm-overlap,nemo-mbridge-perf-moe-comm-overlap,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-moe-hardware-configs,nemo-mbridge-perf-moe-hardware-configs,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-moe-optimization-workflow,nemo-mbridge-perf-moe-optimization-workflow,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-sequence-packing,nemo-mbridge-perf-sequence-packing,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -554,7 +553,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.41.1,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.41.2,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -913,6 +912,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-waf-cname-config-export,Alibabacloud Waf Cname Config Export,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-waf-config-backup,Alibabacloud Waf Config Backup,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-waf-domain-cert-status-check,alibabacloud-waf-domain-cert-status-check,0.0.1,false,sdk-team,official
+@sdk-team/alibabacloud-waf-ip-manual-block-query,alibabacloud-waf-ip-manual-block-query,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-waf-lua-extension-dev,alibabacloud-waf-lua-extension-dev,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-waf-openapi-error-diagnosis,alibabacloud-waf-openapi-error-diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-waf-protectionconfig-backup,Alibabacloud Waf Protectionconfig Backup,0.0.1,false,sdk-team,official

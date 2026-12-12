@@ -1,64 +1,64 @@
 skill_key,query,hn_hits_7d,hn_raw_7d,bsky_hits_7d,bsky_raw_7d,gh_mentions_7d,x_mentions_7d,x_truncated,x_pages,x_engagement_7d,llm_filtered,x_raw_7d,x_filtered,judge_model
-find-skills,"""find-skills""",0,0,3,3,243,50,false,4,1237,true,65,true,typesafe/jev-1.13
-self-improving-agent,"""self-improving-agent""",0,0,3,3,2,42,false,3,2137,true,58,true,typesafe/jev-1.13
-agent-browser,"""agent-browser""",2,3,16,19,41,83,true,5,286,true,100,true,typesafe/jev-1.13
+find-skills,"""find-skills""",0,0,3,3,249,42,false,3,696,true,56,true,typesafe/jev-1.13
+self-improving-agent,"""self-improving-agent""",0,0,4,4,2,42,false,3,2047,true,58,true,typesafe/jev-1.13
+agent-browser,"""agent-browser""",3,4,18,21,47,79,true,5,396,true,100,true,typesafe/jev-1.13
 skill-vetter,"""skill-vetter""",0,0,0,0,1,1,false,1,9,false,1,true,typesafe/jev-1.13
-design-mobile-apps,"""design-mobile-apps""",0,0,0,0,0,3,false,1,42,false,3,true,typesafe/jev-1.13
-self-improving,"""self-improving""",2,10,52,119,6,27,true,2,200,true,40,true,typesafe/jev-1.13
-hyperframes-cli,"""hyperframes-cli""",0,0,0,0,5,3,false,1,3,false,4,true,typesafe/jev-1.13
-github,"""github"" skill",0,197,11,133,2784,0,true,5,0,true,100,true,typesafe/jev-1.13
-hyperframes,"""hyperframes"" skill",0,0,0,0,29,12,true,1,150,false,20,true,typesafe/jev-1.13
-ontology,"""ontology"" skill",1,3,1,5,25,37,true,5,627,true,100,true,typesafe/jev-1.13
-media-use,"""media-use""",0,0,0,164,1,3,false,1,8,true,12,true,typesafe/jev-1.13
-gog,"""gog"" skill",0,0,0,0,3,4,false,1,1,false,15,true,typesafe/jev-1.13
+design-mobile-apps,"""design-mobile-apps""",0,0,0,0,0,3,false,1,43,false,3,true,typesafe/jev-1.13
+self-improving,"""self-improving""",2,11,12,152,6,64,true,5,800,true,100,true,typesafe/jev-1.13
+hyperframes-cli,"""hyperframes-cli""",0,0,0,0,6,3,false,1,3,false,4,true,typesafe/jev-1.13
+github,"""github"" skill",0,210,0,128,3048,1,true,5,0,true,100,true,typesafe/jev-1.13
+hyperframes,"""hyperframes"" skill",0,2,0,0,37,71,true,5,2164,true,100,true,typesafe/jev-1.13
+ontology,"""ontology"" skill",1,3,3,3,20,46,true,5,806,true,96,true,typesafe/jev-1.13
+media-use,"""media-use""",0,0,0,181,1,6,false,1,23,true,13,true,typesafe/jev-1.13
+gog,"""gog"" skill",0,0,0,0,0,9,false,1,10,false,17,true,typesafe/jev-1.13
 reddit-automation,"""reddit-automation""",0,0,0,0,0,1,false,1,0,false,3,true,typesafe/jev-1.13
-skillscan,"""skillscan"" skill",0,0,0,0,1,0,false,1,0,false,0,false,
-grill-me,"""grill-me""",0,2,19,32,44,64,true,5,2264,true,100,true,typesafe/jev-1.13
-proactive-agent,"""proactive-agent""",1,1,14,14,2,74,false,5,722,true,81,true,typesafe/jev-1.13
+skillscan,"""skillscan"" skill",0,0,0,0,3,0,false,1,0,false,0,false,
+grill-me,"""grill-me""",0,2,17,32,47,56,true,5,1537,true,100,true,typesafe/jev-1.13
+proactive-agent,"""proactive-agent""",1,1,19,21,2,81,true,5,125,true,100,true,typesafe/jev-1.13
 hyperframes-registry,"""hyperframes-registry""",0,0,0,0,1,1,false,1,0,false,5,true,typesafe/jev-1.13
-weather,"""weather"" skill",1,10,0,5,16,3,true,3,4,true,60,true,typesafe/jev-1.13
-grill-with-docs,"""grill-with-docs""",0,0,5,5,11,,false,,,true,,false,typesafe/jev-1.13
+weather,"""weather"" skill",1,11,0,5,23,14,true,5,39,true,100,true,typesafe/jev-1.13
+grill-with-docs,"""grill-with-docs""",0,0,7,7,11,22,false,2,163,true,28,true,typesafe/jev-1.13
 multi-search-engine,"""multi-search-engine""",0,0,0,0,0,0,false,1,0,false,0,false,
-improve-codebase-architecture,"""improve-codebase-architecture""",0,0,2,2,6,13,false,1,716,true,15,true,typesafe/jev-1.13
+improve-codebase-architecture,"""improve-codebase-architecture""",0,0,2,2,4,10,false,1,639,true,12,true,typesafe/jev-1.13
 agent-browser-clawdbot,"""agent-browser-clawdbot""",0,0,0,0,0,0,false,1,0,false,0,false,
-tdd,"""tdd"" skill",0,3,3,3,101,42,true,5,83,true,100,true,typesafe/jev-1.13
-humanizer,"""humanizer"" skill",1,1,3,3,45,51,true,5,1044,true,100,true,typesafe/jev-1.13
-grilling,"""grilling"" skill",1,1,0,0,72,30,false,4,954,true,77,true,typesafe/jev-1.13
+tdd,"""tdd"" skill",0,3,3,3,101,41,true,5,73,true,100,true,typesafe/jev-1.13
+humanizer,"""humanizer"" skill",1,1,6,6,46,57,true,5,1116,true,100,true,typesafe/jev-1.13
+grilling,"""grilling"" skill",1,1,0,0,75,27,false,4,849,true,74,true,typesafe/jev-1.13
 admapix,"""admapix"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
-setup-matt-pocock-skills,"""setup-matt-pocock-skills""",0,0,1,1,14,18,false,1,125,true,18,true,typesafe/jev-1.13
-nano-pdf,"""nano-pdf""",0,0,0,0,0,0,false,1,0,false,2,true,typesafe/jev-1.13
-handoff,"""handoff"" skill",0,3,5,5,294,18,true,5,3,true,100,true,typesafe/jev-1.13
-obsidian,"""obsidian"" skill",0,5,0,2,56,23,true,5,534,true,100,true,typesafe/jev-1.13
-frontend-design,"""frontend-design""",0,2,5,9,102,57,true,5,1072,true,100,true,typesafe/jev-1.13
+setup-matt-pocock-skills,"""setup-matt-pocock-skills""",0,0,0,0,11,17,false,1,54,false,18,true,typesafe/jev-1.13
+nano-pdf,"""nano-pdf""",0,0,0,0,0,0,false,1,0,false,4,true,typesafe/jev-1.13
+frontend-design,"""frontend-design""",4,4,6,11,115,49,true,5,846,true,100,true,typesafe/jev-1.13
+obsidian,"""obsidian"" skill",0,2,0,1,57,18,true,5,102,true,100,true,typesafe/jev-1.13
+handoff,"""handoff"" skill",0,2,5,6,299,61,true,5,78,true,100,true,typesafe/jev-1.13
 openclaw-tavily-search,"""openclaw-tavily-search""",0,0,0,0,0,0,false,1,0,false,0,false,
-prototype,"""prototype"" skill",0,20,0,6,90,2,true,5,0,true,100,true,typesafe/jev-1.13
-nano-banana-pro,"""nano-banana-pro""",3,3,9,16,1,45,true,5,7403,true,100,true,typesafe/jev-1.13
-ui-taste,"""ui-taste""",0,1,0,0,17,1,false,1,103,true,4,true,typesafe/jev-1.13
-notion,"""notion"" skill",0,17,0,3,39,3,true,5,1,true,100,true,typesafe/jev-1.13
-triage,"""triage"" skill",0,5,2,8,288,30,true,5,441,true,100,true,typesafe/jev-1.13
-skill-creator,"""skill-creator""",0,0,4,4,200,70,true,5,2193,true,100,true,typesafe/jev-1.13
-ai-video-generation,"""ai-video-generation""",0,0,6,47,1,5,false,4,7,true,70,true,typesafe/jev-1.13
+prototype,"""prototype"" skill",0,21,0,6,81,3,true,5,3,true,100,true,typesafe/jev-1.13
+nano-banana-pro,"""nano-banana-pro""",3,3,13,18,1,51,true,5,10671,true,99,true,typesafe/jev-1.13
+ui-taste,"""ui-taste""",0,1,0,0,15,2,false,1,0,true,5,true,typesafe/jev-1.13
+notion,"""notion"" skill",0,13,0,6,55,34,true,5,153,true,100,true,typesafe/jev-1.13
+triage,"""triage"" skill",0,1,2,7,300,22,true,5,66,true,100,true,typesafe/jev-1.13
+skill-creator,"""skill-creator""",0,0,4,4,200,73,true,5,1613,true,100,true,typesafe/jev-1.13
+ai-video-generation,"""ai-video-generation""",0,0,6,44,1,4,false,4,17,true,77,true,typesafe/jev-1.13
 pollyreach,"""pollyreach"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
-ai-image-generation,"""ai-image-generation""",7,10,28,92,2,5,false,3,2,true,56,true,typesafe/jev-1.13
-auto-updater,"""auto-updater""",0,0,0,2,2,1,false,1,0,true,3,true,typesafe/jev-1.13
+ai-image-generation,"""ai-image-generation""",6,9,64,94,2,3,false,4,11,true,61,true,typesafe/jev-1.13
+auto-updater,"""auto-updater""",0,0,0,3,2,1,false,1,0,true,4,true,typesafe/jev-1.13
 twitter-automation,"""twitter-automation""",0,0,0,0,0,0,false,1,0,false,0,false,
-word-docx,"""word-docx""",0,1,0,12,0,0,false,1,0,true,12,true,typesafe/jev-1.13
-ai-avatar-video,"""ai-avatar-video""",0,0,2,24,0,6,false,1,98,true,9,true,typesafe/jev-1.13
+word-docx,"""word-docx""",0,1,0,14,0,0,false,1,0,true,13,true,typesafe/jev-1.13
+ai-avatar-video,"""ai-avatar-video""",0,0,2,24,0,7,false,1,143,true,12,true,typesafe/jev-1.13
 baidu-search,"""baidu-search""",0,0,0,0,0,0,false,1,0,false,0,false,
-domain-modeling,"""domain-modeling""",0,0,0,0,19,1,false,1,537,false,5,true,typesafe/jev-1.13
-evolver,"""evolver"" skill",0,0,0,0,0,2,false,1,34,false,5,true,typesafe/jev-1.13
-codebase-design,"""codebase-design""",0,0,0,0,11,1,false,1,5,false,8,true,typesafe/jev-1.13
+domain-modeling,"""domain-modeling""",0,0,0,2,19,1,false,1,536,true,5,true,typesafe/jev-1.13
+evolver,"""evolver"" skill",0,0,0,0,0,2,false,1,0,false,5,true,typesafe/jev-1.13
+codebase-design,"""codebase-design""",0,0,0,0,6,0,false,1,0,false,8,true,typesafe/jev-1.13
 sonoscli,"""sonoscli"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
 remotion-best-practices,"""remotion-best-practices""",0,0,0,0,3,,false,,,false,,false,
 openai-whisper,"""openai-whisper""",0,1,1,2,1,,false,,,true,,false,typesafe/jev-1.13
-teach,"""teach"" skill",0,22,7,80,245,,false,,,true,,false,typesafe/jev-1.13
+teach,"""teach"" skill",0,25,0,79,265,,false,,,true,,false,typesafe/jev-1.13
 clawcall-dev,"""clawcall-dev""",0,0,0,0,0,,false,,,false,,false,
-diagnosing-bugs,"""diagnosing-bugs""",0,0,0,0,19,,false,,,false,,false,
-api-gateway,"""api-gateway""",0,1,0,110,24,,false,,,true,,false,typesafe/jev-1.13
+diagnosing-bugs,"""diagnosing-bugs""",0,0,0,0,15,,false,,,false,,false,
+api-gateway,"""api-gateway""",0,2,0,111,14,,false,,,true,,false,typesafe/jev-1.13
 hyperframes-animation,"""hyperframes-animation""",0,0,0,0,0,,false,,,false,,false,
-excel-xlsx,"""excel-xlsx""",0,0,0,19,0,,false,,,true,,false,typesafe/jev-1.13
-code-review,"""code-review""",9,47,214,342,297,,false,,,true,,false,typesafe/jev-1.13
-automation-workflows,"""automation-workflows""",0,2,0,25,1,,false,,,true,,false,typesafe/jev-1.13
+excel-xlsx,"""excel-xlsx""",0,0,0,17,0,,false,,,true,,false,typesafe/jev-1.13
+code-review,"""code-review""",5,41,169,352,311,,false,,,true,,false,typesafe/jev-1.13
+automation-workflows,"""automation-workflows""",0,3,0,28,2,,false,,,true,,false,typesafe/jev-1.13
 lark-doc,"""lark-doc""",0,0,0,0,0,,false,,,false,,false,
 prismfy-search,"""prismfy-search""",0,0,0,0,0,,false,,,false,,false,
 lark-shared,"""lark-shared""",0,0,0,0,0,,false,,,false,,false,
@@ -66,36 +66,36 @@ feishu-evolver-wrapper,"""feishu-evolver-wrapper""",0,0,0,0,0,,false,,,false,,fa
 lark-drive,"""lark-drive""",0,0,0,0,0,,false,,,false,,false,
 xdrop,"""xdrop"" skill",0,0,0,0,0,,false,,,false,,false,
 lark-base,"""lark-base""",0,0,0,0,0,,false,,,false,,false,
-browser-use,"""browser-use""",5,7,33,42,10,,false,,,true,,false,typesafe/jev-1.13
+browser-use,"""browser-use""",4,6,34,39,13,,false,,,true,,false,typesafe/jev-1.13
 lark-sheets,"""lark-sheets""",0,0,0,0,0,,false,,,false,,false,
 agent-phone-call,"""agent-phone-call""",0,0,0,0,0,,false,,,false,,false,
 lark-im,"""lark-im""",0,0,0,0,0,,false,,,false,,false,
-free-ride,"""free-ride""",0,4,0,192,0,,false,,,true,,false,typesafe/jev-1.13
+free-ride,"""free-ride""",0,4,0,198,0,,false,,,true,,false,typesafe/jev-1.13
 lark-wiki,"""lark-wiki""",0,0,0,0,0,,false,,,false,,false,
-mcporter,"""mcporter"" skill",0,0,0,0,0,,false,,,false,,false,
+mcporter,"""mcporter"" skill",0,0,0,0,2,,false,,,false,,false,
 lark-calendar,"""lark-calendar""",0,0,0,0,0,,false,,,false,,false,
 elite-longterm-memory,"""elite-longterm-memory""",0,0,0,0,0,,false,,,false,,false,
 lark-approval,"""lark-approval""",0,0,0,0,0,,false,,,false,,false,
-find-skills-skill,"""find-skills-skill""",0,0,0,0,242,,false,,,false,,false,
-desktop-control,"""desktop-control""",0,0,1,3,2,,false,,,true,,false,typesafe/jev-1.13
+find-skills-skill,"""find-skills-skill""",0,0,0,0,248,,false,,,false,,false,
 lark-contact,"""lark-contact""",0,0,0,0,0,,false,,,false,,false,
-brave-search,"""brave-search""",0,1,7,128,6,,false,,,true,,false,typesafe/jev-1.13
+desktop-control,"""desktop-control""",1,1,1,3,0,,false,,,true,,false,typesafe/jev-1.13
 lark-task,"""lark-task""",0,0,0,0,0,,false,,,false,,false,
-video-frames,"""video-frames""",0,3,0,22,1,,false,,,true,,false,typesafe/jev-1.13
-stock-analysis,"""stock-analysis""",0,0,0,399,7,,false,,,true,,false,typesafe/jev-1.13
+brave-search,"""brave-search""",0,1,8,135,6,,false,,,true,,false,typesafe/jev-1.13
 lark-slides,"""lark-slides""",0,0,0,0,0,,false,,,false,,false,
-powerpoint-pptx,"""powerpoint-pptx""",0,0,0,3,0,,false,,,true,,false,typesafe/jev-1.13
+video-frames,"""video-frames""",0,3,0,25,1,,false,,,true,,false,typesafe/jev-1.13
 lark-mail,"""lark-mail""",0,0,0,0,0,,false,,,false,,false,
-youtube-watcher,"""youtube-watcher""",0,0,0,1,0,,false,,,true,,false,typesafe/jev-1.13
+stock-analysis,"""stock-analysis""",0,0,0,405,7,,false,,,true,,false,typesafe/jev-1.13
 lark-whiteboard,"""lark-whiteboard""",0,0,0,0,0,,false,,,false,,false,
-slack,"""slack"" skill",0,6,0,1,34,,false,,,true,,false,typesafe/jev-1.13
-himalaya,"""himalaya"" skill",0,0,0,0,1,,false,,,false,,false,
+powerpoint-pptx,"""powerpoint-pptx""",0,0,0,4,0,,false,,,true,,false,typesafe/jev-1.13
 lark-event,"""lark-event""",0,0,0,0,0,,false,,,false,,false,
-pdf,"""pdf"" skill",0,24,1,34,113,,false,,,true,,false,typesafe/jev-1.13
-news-summary,"""news-summary""",0,1,0,97,0,,false,,,true,,false,typesafe/jev-1.13
+youtube-watcher,"""youtube-watcher""",0,0,0,0,0,,false,,,false,,false,
 lark-openapi-explorer,"""lark-openapi-explorer""",0,0,0,0,0,,false,,,false,,false,
-imap-smtp-email,"""imap-smtp-email""",0,0,0,0,0,,false,,,false,,false,
+slack,"""slack"" skill",0,9,0,0,38,,false,,,true,,false,typesafe/jev-1.13
 lark-attendance,"""lark-attendance""",0,0,0,0,0,,false,,,false,,false,
-markdown-converter,"""markdown-converter""",0,0,0,5,2,,false,,,true,,false,typesafe/jev-1.13
-vercel-react-best-practices,"""vercel-react-best-practices""",0,0,0,0,6,,false,,,false,,false,
-xiucheng-self-improving-agent,"""xiucheng-self-improving-agent""",0,0,0,0,0,,false,,,false,,false,
+himalaya,"""himalaya"" skill",0,0,0,0,1,,false,,,false,,false,
+lark-skill-maker,"""lark-skill-maker""",0,0,0,0,0,,false,,,false,,false,
+pdf,"""pdf"" skill",0,30,1,31,116,,false,,,true,,false,typesafe/jev-1.13
+lark-workflow-meeting-summary,"""lark-workflow-meeting-summary""",0,0,0,0,0,,false,,,false,,false,
+news-summary,"""news-summary""",0,1,0,103,0,,false,,,true,,false,typesafe/jev-1.13
+vercel-react-best-practices,"""vercel-react-best-practices""",0,0,0,0,4,,false,,,false,,false,
+imap-smtp-email,"""imap-smtp-email""",0,0,0,0,0,,false,,,false,,false,
