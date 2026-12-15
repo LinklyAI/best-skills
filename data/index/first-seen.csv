@@ -297,6 +297,7 @@ ch:discord-voice,2026-08-16
 ch:dlazy-image-amazon-product-image-suite,2026-12-14
 ch:dlazy-image-marketing-brochure,2026-12-12
 ch:dlazy-image-storyboard,2026-12-08
+ch:dlazy-jimeng-i2v-first,2026-12-15
 ch:docker,2026-08-16
 ch:docker-compose,2026-08-16
 ch:docker-essentials,2026-08-16
@@ -1768,11 +1769,15 @@ sh:patent-disclosure-i,2026-10-27
 sh:patent-disclosure-skill,2026-08-16
 sh:patent-drafting-cn,2026-08-16
 sh:patent-fto-analysis,2026-12-13
+sh:patent-infringement-leads,2026-12-15
+sh:patent-invalidity-search,2026-12-15
 sh:patent-novelty-i,2026-10-27
 sh:patent-oa-response-cn,2026-09-27
 sh:patent-portfolio-planning,2026-11-06
+sh:patent-prefiling-assessment,2026-12-15
 sh:patent-search-i,2026-10-26
 sh:patent-skill-guide,2026-11-26
+sh:patent-thesis-assistant,2026-12-15
 sh:patent-writing-i,2026-10-27
 sh:patentmax-control-center,2026-12-13
 sh:patentmax-patent-os,2026-12-13
@@ -2266,6 +2271,7 @@ sh:xique-tender-pay,2026-10-09
 sh:xuanzang-skill,2026-08-16
 sh:xueshulunwenyushenchaloudongsaomiao,2026-09-05
 sh:ydxc0511,2026-09-06
+sh:yjkj-self-improving-agent,2026-12-15
 sh:youtube-maxhub,2026-11-16
 sh:yq-ppt-master,2026-10-05
 sh:yt-dlp-download-skill,2026-10-03
@@ -5541,6 +5547,7 @@ ss:bgauryy/octocode/octocode-subagent,2026-10-25
 ss:bh-m87/folo-reader-skill/folo-reader,2026-09-15
 ss:bhagyamudgal/skills/project-discovery,2026-12-04
 ss:bhanunamikaze/agentic-seo-skill/seo,2026-10-28
+ss:biasia/ui-journey-review/ui-journey-review,2026-12-15
 ss:bible-canvas.app/synoptic-canvas,2026-11-20
 ss:bigpengsays/bigpeng-hot-gzh/bigpeng-hot-gzh,2026-11-23
 ss:bilalgursen/liquid-glass/liquid-glass,2026-12-08
@@ -8452,6 +8459,7 @@ ss:dontbesilent2025/dbskill/dbs-wechat-html,2026-08-16
 ss:dontbesilent2025/dbskill/dbs-xhs-title,2026-08-16
 ss:doomerlabs/doomer/doomer-review,2026-11-11
 ss:doomerlabs/skills/doomer-review,2026-11-12
+ss:doorlessai/stickman-video-director/directing-stickman-videos,2026-12-15
 ss:doraemonkeys/claude-code-debug-mode/debug-mode,2026-10-07
 ss:dotfn/dotfn-stack/dotfn-method,2026-11-07
 ss:dotfn/dotfn-stack/dotfn-taste,2026-11-07
@@ -9510,6 +9518,7 @@ ss:fabricioctelles/skills/auth-md,2026-08-26
 ss:fabricioctelles/skills/loop-architect,2026-08-26
 ss:fabricioctelles/skills/okf-open-knowledge-format,2026-08-20
 ss:fabricioctelles/skills/skill-evaluation,2026-08-26
+ss:fabricioveronez/harness-publico/brainstorm,2026-12-15
 ss:fabricioveronez/harness-publico/docker-practices,2026-11-17
 ss:fabriqaai/ffmpeg-analyse-video-skill/ffmpeg-analyse-video,2026-09-19
 ss:factorialco/factorial-api-sdks/factorial-api-sdks,2026-10-07
@@ -10383,7 +10392,9 @@ ss:gamedev-skills/awesome-gamedev-agent-skills/game-ai,2026-09-04
 ss:gamedev-skills/awesome-gamedev-agent-skills/game-docs,2026-11-12
 ss:gamedev-skills/awesome-gamedev-agent-skills/game-feel,2026-08-25
 ss:gamedev-skills/awesome-gamedev-agent-skills/game-jam,2026-09-12
+ss:gamedev-skills/awesome-gamedev-agent-skills/game-loop,2026-12-15
 ss:gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux,2026-09-04
+ss:gamedev-skills/awesome-gamedev-agent-skills/game-visuals,2026-12-15
 ss:gamedev-skills/awesome-gamedev-agent-skills/godot-2d-movement,2026-09-06
 ss:gamedev-skills/awesome-gamedev-agent-skills/godot-3d-essentials,2026-09-06
 ss:gamedev-skills/awesome-gamedev-agent-skills/godot-animation,2026-09-10
@@ -10449,6 +10460,7 @@ ss:gamedev-skills/awesome-gamedev-agent-skills/unreal-enhanced-input,2026-09-04
 ss:gamedev-skills/awesome-gamedev-agent-skills/unreal-niagara,2026-09-04
 ss:gamedev-skills/awesome-gamedev-agent-skills/unreal-packaging,2026-09-04
 ss:gamedev-skills/awesome-gamedev-agent-skills/visual-novel,2026-09-04
+ss:gamedev-skills/awesome-gamedev-agent-skills/web-game-playtest,2026-12-15
 ss:gangfun/gang-launchpad/gang,2026-10-28
 ss:ganyuanran/aegis/receiving-code-review,2026-09-24
 ss:ganyuanran/aegis/recording-architecture-decisions,2026-09-24
@@ -11950,6 +11962,7 @@ ss:heygen-com/hyperframes-community-skills/prod-by-claude,2026-11-14
 ss:heygen-com/hyperframes-community-skills/session-story,2026-11-14
 ss:heygen-com/hyperframes-community-skills/vox-explainer,2026-11-14
 ss:heygen-com/hyperframes-community-skills/x-posting-license,2026-11-14
+ss:heygen-com/hyperframes/agent-wrapped,2026-12-15
 ss:heygen-com/hyperframes/animejs,2026-08-16
 ss:heygen-com/hyperframes/canopy-part-title,2026-09-20
 ss:heygen-com/hyperframes/captions-overlay,2026-08-16
@@ -15172,6 +15185,7 @@ ss:majidmanzarpour/threejs-game-skills/threejs-image-generator,2026-08-19
 ss:majidmanzarpour/threejs-game-skills/threejs-qa-release,2026-08-26
 ss:majornorth/fonts-skill/fonts,2026-11-23
 ss:makarkee/de-ai-writing/de-ai-writing,2026-12-14
+ss:makemyclip/editor/editor,2026-12-15
 ss:makenotion/skills/notion-apps,2026-10-28
 ss:makenotion/skills/notion-cli,2026-08-16
 ss:makethisbetter/skills/makethisbetter,2026-08-19
@@ -16566,6 +16580,7 @@ ss:moh4696/cinematic-skill/cinematic-film,2026-11-10
 ss:moh4696/inkworks-skill/inkworks,2026-12-12
 ss:moh4696/open-3d-skills/alpha-cutout,2026-11-07
 ss:moh4696/open-3d-skills/cursor-rig,2026-11-07
+ss:moh4696/open-3d-skills/exploded-view,2026-12-15
 ss:moh4696/open-3d-skills/scroll-film,2026-11-07
 ss:moh4696/open-3d-skills/site-check,2026-11-15
 ss:moh4696/open-3d-skills/threejs-scene,2026-11-07
@@ -17550,6 +17565,7 @@ ss:nickmaglowsch/claude-setup/grill-with-docs,2026-09-19
 ss:nickmaglowsch/claude-setup/init-claude-setup,2026-09-19
 ss:nickmaglowsch/claude-setup/refactor,2026-09-19
 ss:nickmaglowsch/claude-setup/refactor-lite,2026-09-19
+ss:nickmoignard/aws-quicksight/aws-quicksight,2026-12-15
 ss:nicohodt/claude-code-ui-ux-skill/ui-ux-pro-max,2026-10-17
 ss:nidhinjs/prompt-master/prompt-master,2026-08-25
 ss:niebloomj/skills/gpt-image-2,2026-11-27
@@ -18986,9 +19002,12 @@ ss:paulnsorensen/easy-cheese/wheypoint,2026-09-20
 ss:paulnsorensen/git-gouda/actions-pinning,2026-11-06
 ss:paulnsorensen/git-gouda/agents-md,2026-11-06
 ss:paulnsorensen/git-gouda/bot-dependency-automerge,2026-12-07
+ss:paulnsorensen/git-gouda/branch-cleanup,2026-12-15
 ss:paulnsorensen/git-gouda/config-review-bot,2026-11-06
 ss:paulnsorensen/git-gouda/labels-as-code,2026-11-06
+ss:paulnsorensen/git-gouda/release,2026-12-15
 ss:paulnsorensen/git-gouda/repo-attributes,2026-11-06
+ss:paulnsorensen/skillz-that-grillz/skillz,2026-12-15
 ss:paulnsorensen/sliced-bread-architecture/slice-and-spine-review,2026-09-20
 ss:paulnsorensen/sliced-bread-architecture/sliced-bread-review,2026-09-20
 ss:paulrberg/agent-skills/large-file-refactor,2026-12-14
@@ -23304,6 +23323,7 @@ ss:tabooharmony/roblox-brain/roblox-collaboration-mode,2026-10-24
 ss:tabooharmony/roblox-brain/roblox-data,2026-09-01
 ss:tabooharmony/roblox-brain/roblox-debugging,2026-12-12
 ss:tabooharmony/roblox-brain/roblox-game-design,2026-10-22
+ss:tabooharmony/roblox-brain/roblox-growth,2026-12-15
 ss:tabooharmony/roblox-brain/roblox-growth-design,2026-08-19
 ss:tabooharmony/roblox-brain/roblox-gui,2026-10-24
 ss:tabooharmony/roblox-brain/roblox-input,2026-10-22
@@ -23557,6 +23577,7 @@ ss:thedivergentai/gd-agentic-skills/godot-debugging-profiling,2026-10-08
 ss:thedivergentai/gd-agentic-skills/godot-export-builds,2026-08-27
 ss:thedivergentai/gd-agentic-skills/godot-master,2026-08-21
 ss:thedivergentai/gd-agentic-skills/godot-monte-carlo-balancer,2026-08-27
+ss:thedotmack/claude-mem/2026,2026-12-15
 ss:thedotmack/claude-mem/agent cost report,2026-10-08
 ss:thedotmack/claude-mem/agent-cost-report,2026-12-02
 ss:thedotmack/claude-mem/babysit,2026-08-30
@@ -23566,6 +23587,7 @@ ss:thedotmack/claude-mem/build-and-release,2026-11-12
 ss:thedotmack/claude-mem/ccs-align,2026-10-08
 ss:thedotmack/claude-mem/childhood,2026-12-02
 ss:thedotmack/claude-mem/cloud-sync,2026-08-25
+ss:thedotmack/claude-mem/codex-setup,2026-12-15
 ss:thedotmack/claude-mem/community-sweep,2026-12-02
 ss:thedotmack/claude-mem/design-is,2026-08-21
 ss:thedotmack/claude-mem/do,2026-08-21
@@ -25600,6 +25622,8 @@ ss:yaojingang/yao-geo-skills/yao-geo-xiaohongshu,2026-10-04
 ss:yash-kavaiya/research-scholar-agent-skills/citation-verifier,2026-11-22
 ss:yasircs4/anti-vibecoded-ui/anti-vibecoded-ui,2026-12-13
 ss:yasserstudio/codeigniter-skills/codeigniter,2026-11-12
+ss:yasuhiroki/iypymtiycaa/programming,2026-12-15
+ss:yasuhiroki/iypymtiycaa/wezterm,2026-12-15
 ss:yaxeen/storytelling-skills/email-hooks,2026-09-21
 ss:yaxeen/storytelling-skills/wireframe-writer,2026-09-21
 ss:yeachan-heo/oh-my-claudecode/agent-doc-discipline,2026-10-12

@@ -381,7 +381,6 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-gym-reward-profiling,NeMo Gym Reward Profiling,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-activation-recompute,nemo-mbridge-perf-activation-recompute,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-megatron-fsdp,nemo-mbridge-perf-megatron-fsdp,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-mbridge-perf-moe-hardware-configs,nemo-mbridge-perf-moe-hardware-configs,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-sequence-packing,nemo-mbridge-perf-sequence-packing,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-recipe-recommender,nemo-mbridge-recipe-recommender,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-get-started,nemo-relay-get-started,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -683,6 +682,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-os-config-and-lifecycle,alibabacloud-ecs-os-config-and-lifecycle,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-patch-management,Alibabacloud Ecs Patch Management,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-performance-and-crash-diagnosis,alibabacloud-ecs-performance-and-crash-diagnosis,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-pricing-compare,alibabacloud-ecs-pricing-compare,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-reboot-or-crash-diagnosis,Alibabacloud Ecs Reboot Or Crash Diagnosis,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-security-audit-and-intrusion-response,alibabacloud-ecs-security-audit-and-intrusion-response,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-server-migration-on-cloud,alibabacloud-ecs-server-migration-on-cloud,0.0.1,false,sdk-team,official
@@ -993,7 +993,7 @@ id,title,version,featured,publisher,trust
 @steipete/weather,Weather,1.0.0,true,steipete,official
 @superdesigndev/treg,treg,0.33.2,false,superdesigndev,official
 @tinyfish/tinyfish,Tinyfish,1.0.6,false,tinyfish,official
-@warden-protocol/warden,warden,1.2.0,false,warden-protocol,official
+@warden-protocol/warden,warden,1.2.2,false,warden-protocol,official
 @zai-org/glmv-pdf-to-ppt,GLM-V-PDF-to-PPT,1.0.1,false,zai-org,official
 @zai-org/glmv-pdf-to-web,GLM-V-PDF-to-WEB,1.0.1,false,zai-org,official
 @zai-org/glmv-prd-to-app,glmv-prd-to-app,1.0.1,false,zai-org,official

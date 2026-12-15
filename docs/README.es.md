@@ -41,25 +41,25 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 <!-- RANKINGS:START -->
 
-> Última actualización: **2026-12-14** (UTC) · Vista previa del Top 10 de cada lista; el Top 100 completo está en los CSV.
+> Última actualización: **2026-12-15** (UTC) · Vista previa del Top 10 de cada lista; el Top 100 completo está en los CSV.
 
 <details open>
 <summary><b>🏆 Mejores 100 (puntuación de valor de instalación)</b></summary>
 
 | # | Skill | Proveedor | WIS | Cobertura |
 | --- | --- | --- | --- | --- |
-| 1 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 81.3 | C |
-| 2 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 79.2 | C |
+| 1 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 81 | C |
+| 2 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 78.3 | C |
 | 3 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | [vercel-labs](https://www.skills.sh/vercel-labs) | 77.1 | C |
-| 4 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +12 | [remotion-dev](https://www.skills.sh/remotion-dev) | 67.7 | C |
-| 5 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | [mattpocock](https://www.skills.sh/mattpocock) | 66.3 | C |
-| 6 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | [vercel-labs](https://www.skills.sh/vercel-labs) | 65.6 | C |
-| 7 | [nano-banana-pro](https://clawhub.ai/steipete/skills/nano-banana-pro) | [steipete](https://clawhub.ai/steipete) | 65 | B |
-| 8 | [vercel-react-best-practices](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | [vercel-labs](https://www.skills.sh/vercel-labs) | 64.4 | C |
-| 9 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) +12 | [mattpocock](https://www.skills.sh/mattpocock) | 63.9 | C |
-| 10 | [microsoft-foundry](https://www.skills.sh/microsoft/azure-skills/microsoft-foundry) +27 | [microsoft](https://www.skills.sh/microsoft) | 63.9 | C |
+| 4 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | [mattpocock](https://www.skills.sh/mattpocock) | 69.5 | C |
+| 5 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +12 | [remotion-dev](https://www.skills.sh/remotion-dev) | 67 | C |
+| 6 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | [vercel-labs](https://www.skills.sh/vercel-labs) | 65.1 | C |
+| 7 | [microsoft-foundry](https://www.skills.sh/microsoft/azure-skills/microsoft-foundry) +26 | [microsoft](https://www.skills.sh/microsoft) | 65.1 | C |
+| 8 | [nano-banana-pro](https://clawhub.ai/steipete/skills/nano-banana-pro) | [steipete](https://clawhub.ai/steipete) | 64.9 | B |
+| 9 | self-improving | 成都智创未来教育管理合伙企业（有限合伙） | 63.8 | C |
+| 10 | [vercel-react-best-practices](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | [vercel-labs](https://www.skills.sh/vercel-labs) | 63.7 | C |
 
-➡️ Lista completa: [best-100.csv](../data/2026-12-14/rankings/best-100.csv)
+➡️ Lista completa: [best-100.csv](../data/2026-12-15/rankings/best-100.csv)
 
 </details>
 
@@ -68,18 +68,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Skill | skills.sh | ClawHub | SkillHub China |
 | --- | --- | --- | --- | --- |
-| 1 | dev-god | — | — | 16,337,097 |
-| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,800,350 | — | — |
-| 3 | dev-expert | — | — | 12,381,498 |
-| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,026,904 | — | — |
-| 5 | multi-search-engine | — | — | 11,670,466 |
-| 6 | dev-expert-pro | — | — | 11,650,330 |
-| 7 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 1,999,185 | — | — |
-| 8 | software-expert | — | — | 9,586,776 |
-| 9 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 1,928,080 | — | — |
-| 10 | aigccerts | — | — | 9,045,709 |
+| 1 | dev-god | — | — | 20,412,463 |
+| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,814,965 | — | — |
+| 3 | dev-expert | — | — | 12,470,047 |
+| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,049,990 | — | — |
+| 5 | dev-expert-pro | — | — | 12,179,118 |
+| 6 | multi-search-engine | — | — | 11,690,516 |
+| 7 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 2,020,755 | — | — |
+| 8 | software-expert | — | — | 9,589,620 |
+| 9 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 1,940,432 | — | — |
+| 10 | aigccerts | — | — | 9,141,537 |
 
-➡️ Lista completa: [top-installs.csv](../data/2026-12-14/rankings/top-installs.csv)
+➡️ Lista completa: [top-installs.csv](../data/2026-12-15/rankings/top-installs.csv)
 
 </details>
 
@@ -88,18 +88,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Skill | Instalaciones | Δ% semanal |
 | --- | --- | --- | --- |
-| 1 | [ai-video-generation](https://www.skills.sh/beltsh/superpowers/ai-video-generation) +3 | 759,129 | 0.3 |
-| 2 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 1,999,185 | 3.5 |
-| 3 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,800,350 | -3.8 |
-| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,026,904 | 0.6 |
-| 5 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 1,928,080 | -6.7 |
-| 6 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | 1,077,974 | 2.3 |
-| 7 | [agent-browser](https://www.skills.sh/beltsh/superpowers/agent-browser) | 143,047 | -0.4 |
-| 8 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | 1,711,285 | -3.2 |
-| 9 | [anti-prose-slop](https://www.skills.sh/proseify.xyz/anti-prose-slop) | 170,969 | -1.2 |
-| 10 | [cloud-sandbox](https://www.skills.sh/whytryharder/superpowers/cloud-sandbox) | — | — |
+| 1 | [ai-video-generation](https://www.skills.sh/beltsh/superpowers/ai-video-generation) +3 | 786,592 | 0 |
+| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,049,990 | 12.6 |
+| 3 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 2,020,755 | 1.6 |
+| 4 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,814,965 | -6.8 |
+| 5 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +3 | 1,940,432 | -5.9 |
+| 6 | [reverse-any-video](https://www.skills.sh/heygen-com/hyperframes/reverse-any-video) +1 | 443,240 | -7.2 |
+| 7 | [microsoft-foundry](https://www.skills.sh/microsoft/azure-skills/microsoft-foundry) +26 | 904,043 | 94.6 |
+| 8 | [azure-appservice-deploy](https://www.skills.sh/microsoft/azure-skills/azure-appservice-deploy) | — | — |
+| 9 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | 1,086,476 | -7.6 |
+| 10 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | 1,717,177 | 1.4 |
 
-➡️ Lista completa: [trending-7d.csv](../data/2026-12-14/rankings/trending-7d.csv)
+➡️ Lista completa: [trending-7d.csv](../data/2026-12-15/rankings/trending-7d.csv)
 
 </details>
 
@@ -108,18 +108,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Skill | X | HN | Bluesky | GitHub |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 67+ | 2 | 15 | 47 |
-| 2 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 48+ | 4 | 6 | 99 |
-| 3 | [nano-banana-pro](https://clawhub.ai/steipete/skills/nano-banana-pro) | 54+ | 3 | 11 | 1 |
-| 4 | [skill-creator](https://www.skills.sh/anthropics/skills/skill-creator) | 76+ | 0 | 2 | 175 |
-| 5 | self-improving | 69+ | 1 | 0 | 7 |
-| 6 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | — | 1 | 166 | 343 |
-| 7 | [ai-image-generation](https://www.skills.sh/101-skills/superpowers/ai-image-generation) | 3 | 5 | 64 | 3 |
-| 8 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) | 60+ | 0 | 19 | 42 |
-| 9 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 58 | 0 | 1 | 232 |
-| 10 | proactive-agent | 90+ | 0 | 28 | 1 |
+| 1 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) | 77+ | 1 | 17 | 42 |
+| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 70+ | 2 | 15 | 47 |
+| 3 | self-improving | 70+ | 2 | 59 | 7 |
+| 4 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 46+ | 3 | 6 | 93 |
+| 5 | [nano-banana-pro](https://clawhub.ai/steipete/skills/nano-banana-pro) | 55+ | 3 | 15 | 1 |
+| 6 | [ai-image-generation](https://www.skills.sh/101-skills/superpowers/ai-image-generation) | 6 | 5 | 78 | 3 |
+| 7 | [skill-creator](https://www.skills.sh/anthropics/skills/skill-creator) | 78+ | 0 | 2 | 177 |
+| 8 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | — | 10 | 214 | 294 |
+| 9 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 62 | 0 | 1 | 238 |
+| 10 | proactive-agent | 90+ | 0 | 32 | 1 |
 
-➡️ Lista completa: [social-buzz.csv](../data/2026-12-14/rankings/social-buzz.csv)
+➡️ Lista completa: [social-buzz.csv](../data/2026-12-15/rankings/social-buzz.csv)
 
 </details>
 
@@ -128,18 +128,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Skill | Actualización | Versiones |
 | --- | --- | --- | --- |
-| 1 | ai-insurance-advisor | 2026-12-13 | 371 |
-| 2 | insurance-advisor-china | 2026-12-13 | 352 |
-| 3 | ai-era-career-planner | 2026-12-13 | 330 |
-| 4 | career-planner-china | 2026-12-13 | 321 |
-| 5 | xrowgmbh-self-improvement | 2026-12-13 | 260 |
-| 6 | [chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | 2026-12-13 | 203 |
-| 7 | shieldcortex | 2026-12-12 | 217 |
-| 8 | cellcog | 2026-12-13 | 55 |
-| 9 | [planning-with-files](https://clawhub.ai/othmanadi/skills/planning-with-files) | 2026-12-12 | 38 |
-| 10 | video-generation-cellcog | 2026-12-13 | 21 |
+| 1 | ai-insurance-advisor | 2026-12-14 | 374 |
+| 2 | insurance-advisor-china | 2026-12-14 | 355 |
+| 3 | ai-era-career-planner | 2026-12-14 | 332 |
+| 4 | career-planner-china | 2026-12-14 | 323 |
+| 5 | shieldcortex | 2026-12-14 | 218 |
+| 6 | xrowgmbh-self-improvement | 2026-12-13 | 260 |
+| 7 | [chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | 2026-12-13 | 203 |
+| 8 | easyeda-api | 2026-12-14 | 37 |
+| 9 | cellcog | 2026-12-13 | 55 |
+| 10 | [planning-with-files](https://clawhub.ai/othmanadi/skills/planning-with-files) | 2026-12-12 | 38 |
 
-➡️ Lista completa: [most-active.csv](../data/2026-12-14/rankings/most-active.csv)
+➡️ Lista completa: [most-active.csv](../data/2026-12-15/rankings/most-active.csv)
 
 </details>
 
@@ -159,7 +159,7 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 | 9 | ima-skills | 腾讯科技（深圳）有限公司 | skillhub |
 | 10 | [obsidian](https://clawhub.ai/steipete/skills/obsidian) | [steipete](https://clawhub.ai/steipete) | clawhub |
 
-➡️ Lista completa: [official-100.csv](../data/2026-12-14/rankings/official-100.csv)
+➡️ Lista completa: [official-100.csv](../data/2026-12-15/rankings/official-100.csv)
 
 </details>
 
@@ -174,12 +174,12 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 | 4 | [skills.sh](https://www.skills.sh) | [anthropics](https://www.skills.sh/anthropics) | 605 | 1,942,412 |
 | 5 | [skills.sh](https://www.skills.sh) | [firebase](https://www.skills.sh/firebase) | 55 | 685,617 |
 | 6 | [skills.sh](https://www.skills.sh) | [firecrawl](https://www.skills.sh/firecrawl) | 286 | 482,310 |
-| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1412 | 449,732 |
+| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1412 | 450,069 |
 | 8 | [skills.sh](https://www.skills.sh) | [remotion-dev](https://www.skills.sh/remotion-dev) | 19 | 305,359 |
 | 9 | [skills.sh](https://www.skills.sh) | [flutter](https://www.skills.sh/flutter) | 88 | 286,211 |
 | 10 | [skills.sh](https://www.skills.sh) | [expo](https://www.skills.sh/expo) | 18 | 283,306 |
 
-➡️ Lista completa: [official-vendors.csv](../data/2026-12-14/rankings/official-vendors.csv)
+➡️ Lista completa: [official-vendors.csv](../data/2026-12-15/rankings/official-vendors.csv)
 
 </details>
 
@@ -188,18 +188,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Repositorio | Stars | Último push |
 | --- | --- | --- | --- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 346,320 | 2026-12-13 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 337,330 | 2026-12-12 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 211,937 | 2026-12-13 |
-| 4 | [anthropics/skills](https://github.com/anthropics/skills) | 207,763 | 2026-12-04 |
-| 5 | [stablyai/orca](https://github.com/stablyai/orca) | 179,679 | 2026-12-14 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 163,337 | 2026-12-13 |
-| 7 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,174 | 2026-12-13 |
-| 8 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 130,543 | 2026-12-10 |
-| 9 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 128,974 | 2026-12-14 |
-| 10 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 126,580 | 2026-12-08 |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 499,554 | 2026-12-15 |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | 347,198 | 2026-12-14 |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | 337,878 | 2026-12-12 |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,940 | 2026-12-14 |
+| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 213,176 | 2026-12-14 |
+| 6 | [anthropics/skills](https://github.com/anthropics/skills) | 208,097 | 2026-12-04 |
+| 7 | [stablyai/orca](https://github.com/stablyai/orca) | 182,927 | 2026-12-15 |
+| 8 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | 175,196 | 2026-12-14 |
+| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 163,769 | 2026-12-14 |
+| 10 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,291 | 2026-12-15 |
 
-➡️ Lista completa: [top-repos.csv](../data/2026-12-14/rankings/top-repos.csv)
+➡️ Lista completa: [top-repos.csv](../data/2026-12-15/rankings/top-repos.csv)
 
 </details>
 
@@ -208,18 +208,18 @@ Cada registro de Skills solo ve su propio ecosistema. skills.sh cuenta las insta
 
 | # | Skill | Antigüedad (días) | Popularidad |
 | --- | --- | --- | --- |
-| 1 | software-expert | 16 | 0.995 |
-| 2 | training-material-generator-userhgp | 24 | 0.993 |
-| 3 | cic | 28 | 0.989 |
-| 4 | tiandao-tianji-business-search | 14 | 0.976 |
-| 5 | weixin-docs | 7 | 0.916 |
-| 6 | tender-award-query-analysis-service | 21 | 0.888 |
-| 7 | all-industry-tender-award-opportunities | 21 | 0.887 |
-| 8 | nationwide-tender-award-query-analysis | 21 | 0.886 |
-| 9 | shibo-ai-precise-lead-discovery | 21 | 0.883 |
-| 10 | shibo-nationwide-lead-discovery | 21 | 0.882 |
+| 1 | software-expert | 17 | 0.995 |
+| 2 | training-material-generator-userhgp | 25 | 0.993 |
+| 3 | cic | 29 | 0.989 |
+| 4 | tiandao-tianji-business-search | 15 | 0.976 |
+| 5 | weixin-docs | 8 | 0.915 |
+| 6 | tender-award-query-analysis-service | 22 | 0.889 |
+| 7 | all-industry-tender-award-opportunities | 22 | 0.888 |
+| 8 | nationwide-tender-award-query-analysis | 22 | 0.887 |
+| 9 | shibo-ai-precise-lead-discovery | 22 | 0.884 |
+| 10 | shibo-nationwide-lead-discovery | 22 | 0.883 |
 
-➡️ Lista completa: [rising-stars.csv](../data/2026-12-14/rankings/rising-stars.csv)
+➡️ Lista completa: [rising-stars.csv](../data/2026-12-15/rankings/rising-stars.csv)
 
 </details>
 
