@@ -251,7 +251,6 @@ id,title,version,featured,publisher,trust
 @nvidia/cudnn-install,cudnn-install,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/cuml,cuml,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/cuopt-multi-objective-exploration,cuopt-multi-objective-exploration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/dali-dynamic-mode,DALI Dynamic Mode,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/data-designer,data-designer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/deepstream-dev,deepstream-dev,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/deepstream-import-vision-model,DeepStream Import Vision Model,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -551,7 +550,7 @@ id,title,version,featured,publisher,trust
 @nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/warp-eval,warp-eval,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@opensea/opensea-marketplace,OpenSea Skill,2.41.2,false,opensea,official
+@opensea/opensea-marketplace,OpenSea Skill,2.42.38,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official
@@ -647,6 +646,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ddoscoo-port-configuration-backup,alibabacloud-ddoscoo-port-configuration-backup,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-developer-docs,alibabacloud-developer-docs,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-devops,alibabacloud-devops,0.0.3,false,sdk-team,official
+@sdk-team/alibabacloud-directmail,alibabacloud-directmail,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-dlf-manage,Alibabacloud Dlf Manage,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-dms-data-agent-platform-setup,Alibabacloud Dms Data Agent Platform Setup,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-dms-skill,Alibabacloud Dms Skill,0.0.2,false,sdk-team,official
@@ -668,7 +668,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-boot-and-login-repair,alibabacloud-ecs-boot-and-login-repair,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-code-deploy,alibabacloud-ecs-code-deploy,1.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-compliance-and-filing-docs,alibabacloud-ecs-compliance-and-filing-docs,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-diagnose,alibabacloud-ecs-diagnose,0.0.5,false,sdk-team,official
+@sdk-team/alibabacloud-ecs-diagnose,alibabacloud-ecs-diagnose,0.0.6-beta.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-image,Alibabacloud Ecs Disaster Recovery Image,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-snapshot,Alibabacloud Ecs Disaster Recovery Snapshot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disk-io-and-data-protection,alibabacloud-ecs-disk-io-and-data-protection,0.0.1,false,sdk-team,official
