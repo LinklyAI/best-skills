@@ -15,6 +15,7 @@ ch:accli,2026-08-16
 ch:active-campaign,2026-10-09
 ch:acuity-scheduling,2026-08-16
 ch:adaptive-reasoning,2026-08-16
+ch:adaptlypost,2026-12-17
 ch:adhd-daily-planner,2026-08-16
 ch:admapix,2026-08-16
 ch:agency-agents,2026-08-16
@@ -1090,6 +1091,7 @@ ch:zoho-people,2026-08-16
 ch:zoho-recruit,2026-08-16
 sh:110,2026-09-09
 sh:114514,2026-09-30
+sh:123,2026-12-17
 sh:1688-alibaba-data-fetcher,2026-08-16
 sh:1688-diagnosis,2026-08-16
 sh:1688shanghuo,2026-08-16
@@ -1149,7 +1151,19 @@ sh:ai-video-restyler,2026-11-03
 sh:ai-writing,2026-10-01
 sh:ai-writing1,2026-10-28
 sh:aidu-distill,2026-10-20
+sh:aigc-agt-01-01,2026-12-17
+sh:aigc-agt-01-02,2026-12-17
+sh:aigc-agt-01-03,2026-12-17
+sh:aigc-agt-01-04,2026-12-17
+sh:aigc-agt-01-05,2026-12-17
+sh:aigc-agt-01-06,2026-12-17
+sh:aigc-agt-01-07,2026-12-17
+sh:aigc-agt-01-08,2026-12-17
+sh:aigc-agt-01-09,2026-12-17
+sh:aigc-vcr-05-01,2026-12-17
 sh:aigccerts,2026-10-18
+sh:aigccertspro,2026-12-17
+sh:aigcvid01,2026-12-17
 sh:aihot,2026-08-16
 sh:aijiance,2026-08-16
 sh:aistockresearcher,2026-08-16
@@ -1373,6 +1387,7 @@ sh:dy-profile,2026-10-30
 sh:dy-profile-me,2026-12-16
 sh:dy-search,2026-10-30
 sh:dy-sub-comments,2026-11-16
+sh:dy-sub-comments-me,2026-12-17
 sh:dyhk,2026-12-06
 sh:dying-disk-recorvey,2026-09-26
 sh:dyzb,2026-12-05
@@ -2496,6 +2511,8 @@ ss:89jobrien/steve/technical-research,2026-10-08
 ss:a-rastin/skills/proposal-intro,2026-11-19
 ss:a-rastin/skills/proposal-objectives,2026-11-19
 ss:a-tokyo/agent-skills/app-ai-guardrails,2026-10-23
+ss:a-tokyo/agent-skills/production-grade,2026-12-17
+ss:a-tokyo/agent-skills/tribunal,2026-12-17
 ss:a1exk-dev/agent-context/implement-spec,2026-12-02
 ss:a2aproject/a2a-cli/a2a-cli,2026-11-18
 ss:a2ui-project/a2ui/a2ui,2026-11-12
@@ -2622,6 +2639,7 @@ ss:actionbook/rust-skills/m14-mental-model,2026-09-16
 ss:actionbook/rust-skills/m15-anti-pattern,2026-09-16
 ss:actionbook/rust-skills/meta-cognition-parallel,2026-09-16
 ss:actionbook/rust-skills/rust-call-graph,2026-09-16
+ss:actionbook/rust-skills/rust-code-navigator,2026-12-17
 ss:actionbook/rust-skills/rust-daily,2026-09-16
 ss:actionbook/rust-skills/rust-deps-visualizer,2026-09-16
 ss:actionbook/rust-skills/rust-learner,2026-09-16
@@ -3959,10 +3977,12 @@ ss:anthropics/claude-plugins-community/tres-tx-story,2026-09-21
 ss:anthropics/claude-plugins-community/tres-upload-tx-header-validation,2026-09-21
 ss:anthropics/claude-plugins-official/access,2026-08-24
 ss:anthropics/claude-plugins-official/agent-development,2026-08-24
+ss:anthropics/claude-plugins-official/attack-surface-analysis,2026-12-17
 ss:anthropics/claude-plugins-official/build-mcp-app,2026-08-24
 ss:anthropics/claude-plugins-official/build-mcp-server,2026-08-24
 ss:anthropics/claude-plugins-official/build-mcpb,2026-08-24
 ss:anthropics/claude-plugins-official/cardputer-buddy,2026-08-24
+ss:anthropics/claude-plugins-official/ci-review,2026-12-17
 ss:anthropics/claude-plugins-official/claude-automation-recommender,2026-08-24
 ss:anthropics/claude-plugins-official/claude-md-improver,2026-08-24
 ss:anthropics/claude-plugins-official/claude-security,2026-08-24
@@ -3973,6 +3993,7 @@ ss:anthropics/claude-plugins-official/faq,2026-11-20
 ss:anthropics/claude-plugins-official/frontend-design,2026-08-17
 ss:anthropics/claude-plugins-official/hackathon,2026-11-07
 ss:anthropics/claude-plugins-official/hook-development,2026-08-24
+ss:anthropics/claude-plugins-official/hosted,2026-12-17
 ss:anthropics/claude-plugins-official/install-cli,2026-12-03
 ss:anthropics/claude-plugins-official/m5-onboard,2026-08-24
 ss:anthropics/claude-plugins-official/math-olympiad,2026-08-24
@@ -4512,9 +4533,11 @@ ss:apmantza/pi-lens/pi-lens-lsp-navigation,2026-09-13
 ss:apmantza/pi-lens/pi-lens-write-ast-grep-rule,2026-09-13
 ss:apmantza/pi-lens/pi-lens-write-tree-sitter-rule,2026-09-13
 ss:apollographql/skills/apollo-client,2026-08-18
+ss:apollographql/skills/apollo-federation,2026-12-17
 ss:apollographql/skills/apollo-ios,2026-11-03
 ss:apollographql/skills/apollo-mcp-server,2026-11-03
 ss:apollographql/skills/apollo-server,2026-09-13
+ss:apollographql/skills/graphos-factory,2026-12-17
 ss:apollographql/skills/graphql-operations,2026-09-13
 ss:apollographql/skills/graphql-schema,2026-09-13
 ss:apollographql/skills/rover,2026-08-19
@@ -6936,6 +6959,8 @@ ss:clawhub.ai/mikrotik-api,2026-10-06
 ss:clawhub.ai/nihaixia,2026-08-26
 ss:clawhub.ai/self-improving,2026-10-30
 ss:clawhub.ai/skillscan,2026-11-12
+ss:clay-run/clay-skill-creator/build-enrichment-rulebook,2026-12-17
+ss:clay-run/clay-skill-creator/generate-personalized-gift,2026-12-17
 ss:clay-run/clay-skill-creator/territory-planning,2026-10-28
 ss:clemannd/skills/ui-variant-prototype,2026-09-19
 ss:clerk.com/clerk,2026-10-23
@@ -8903,6 +8928,7 @@ ss:dzhng/skills/screenshot-critique,2026-10-17
 ss:e0ipso/strikethroo/st-code-review,2026-10-02
 ss:e0ipso/strikethroo/st-execute-task,2026-09-27
 ss:e0ipso/strikethroo/st-full-workflow,2026-10-02
+ss:e2e-inc/e2e/create-verification-skill,2026-12-17
 ss:e2e-inc/e2e/e2e,2026-12-16
 ss:eachlabs/skills/game-asset-generation,2026-08-16
 ss:eachlabs/skills/menu-design-generation,2026-10-05
@@ -11006,6 +11032,7 @@ ss:github/awesome-copilot/anti-ui-slop,2026-09-23
 ss:github/awesome-copilot/apple-appstore-reviewer,2026-09-22
 ss:github/awesome-copilot/arch-linux-triage,2026-09-20
 ss:github/awesome-copilot/automate-this,2026-09-21
+ss:github/awesome-copilot/autoresearch,2026-12-17
 ss:github/awesome-copilot/aws-cdk-python-setup,2026-09-01
 ss:github/awesome-copilot/aws-cost-optimize,2026-09-26
 ss:github/awesome-copilot/azure-architecture-autopilot,2026-09-01
@@ -11928,6 +11955,7 @@ ss:hairyf/skills/tailwindcss,2026-10-26
 ss:hairyf/skills/unjs,2026-10-08
 ss:haktansaglam/blender-game-style-skills/game-style-clay,2026-12-11
 ss:halloffamer11/skills/fresh-context,2026-12-06
+ss:halloffamer11/skills/toolsmith,2026-12-17
 ss:halt-catch-fire/mutiny/agent-browser,2026-09-22
 ss:halt-catch-fire/mutiny/agent-tools,2026-09-22
 ss:halt-catch-fire/mutiny/ai-avatar-video,2026-09-22
@@ -12049,7 +12077,9 @@ ss:hassancs91/claude-youtube-editor/make-tsx,2026-11-07
 ss:hassancs91/claude-youtube-editor/suggest-sfx,2026-11-07
 ss:hassancs91/claude-youtube-editor/youtube-packaging,2026-11-07
 ss:hassancs91/claude-youtube-editor/youtube-thumbnail,2026-11-07
+ss:haydenbleasel/blume/blume,2026-12-17
 ss:haydenbleasel/blume/blume-migrate,2026-10-03
+ss:haydenbleasel/blume/blume-update-docs,2026-12-17
 ss:haydenbleasel/ultracite/ultracite,2026-08-17
 ss:headroomlabs-ai/headroom/headroom,2026-12-04
 ss:hebertpaziam/skills/typescript-standards,2026-09-05
@@ -14646,6 +14676,7 @@ ss:leonchaox/qinyan-academic-skills/uniprot-database,2026-10-17
 ss:leonchaox/qinyan-academic-skills/uspto-database,2026-10-17
 ss:leonchaox/qinyan-academic-skills/vaex,2026-10-17
 ss:leonxlnx/cinetic/cinetic,2026-10-11
+ss:leonxlnx/cinetic/cinetic-studio,2026-12-17
 ss:leonxlnx/cook/cook,2026-11-13
 ss:leonxlnx/copy-taste/copy-taste,2026-12-08
 ss:leonxlnx/earshot/earshot,2026-10-27
@@ -17149,6 +17180,7 @@ ss:mystenlabs/skills/sui-object-model,2026-10-26
 ss:mz1999/mazhen-skills/twitter-cli,2026-08-19
 ss:n0an/observability-agent-skill/observability,2026-11-07
 ss:n0an/widgets-agent-skill/widgets,2026-11-07
+ss:n8n-io/n8n/n8n:create-pr,2026-12-17
 ss:n8n-io/skills/n8n-agents-official,2026-08-17
 ss:n8n-io/skills/n8n-ai-nodes-official,2026-11-07
 ss:n8n-io/skills/n8n-binary-and-data-official,2026-09-25
@@ -17468,6 +17500,12 @@ ss:neondatabase/agent-skills/neon-postgres-egress-optimizer,2026-09-01
 ss:neondatabase/agent-skills/neon-realtime,2026-10-16
 ss:neondatabase/postgres-skills/postgres-best-practices,2026-11-25
 ss:neondatabase/postgres-skills/skill-creator,2026-10-12
+ss:nestjs/agent-skills/nestjs,2026-12-17
+ss:nestjs/agent-skills/nestjs-auth,2026-12-17
+ss:nestjs/agent-skills/nestjs-data,2026-12-17
+ss:nestjs/agent-skills/nestjs-feature,2026-12-17
+ss:nestjs/agent-skills/nestjs-production,2026-12-17
+ss:nestjs/agent-skills/nestjs-testing,2026-12-17
 ss:netdata/skills/troubleshoot-haproxy,2026-11-02
 ss:netease/skills/ncm-cli-setup,2026-09-23
 ss:netease/skills/netease-music-assistant,2026-09-23
@@ -18386,6 +18424,7 @@ ss:okx/onchainos-skills/okx-dex-market,2026-08-16
 ss:okx/onchainos-skills/okx-growth-competition,2026-08-24
 ss:okx/onchainos-skills/okx-guide,2026-08-16
 ss:okx/onchainos-skills/okx-mcp-services,2026-11-19
+ss:olafbobryk/skills/vocabulary-board,2026-12-17
 ss:olbboy/motion-site-builder/improve-motion,2026-10-04
 ss:olbboy/motion-site-builder/review-motion,2026-10-04
 ss:olcubo/cubox-cli/cubox,2026-09-20
@@ -20414,6 +20453,7 @@ ss:redhuntlabs/wizard/writing-an-email,2026-12-13
 ss:redhuntlabs/wizard/writing-an-implementation-plan,2026-12-13
 ss:redis/agent-skills/add-agent-memory,2026-12-07
 ss:redis/agent-skills/iris-development,2026-10-24
+ss:redis/agent-skills/redis-clustering,2026-12-17
 ss:redis/agent-skills/redis-connections,2026-09-03
 ss:redis/agent-skills/redis-core,2026-08-22
 ss:redis/agent-skills/redis-observability,2026-09-12
@@ -22812,6 +22852,7 @@ ss:smartworldarafath/rea_skill/understand-dashboard,2026-11-09
 ss:smartworldarafath/rea_skill/understand-knowledge,2026-11-09
 ss:smartworldarafath/rea_skill/video-editing,2026-11-09
 ss:smartworldarafath/rea_skill/x-api,2026-11-12
+ss:smintfy/skills/isometric-technical-drawing,2026-12-17
 ss:smithery.ai/animejs,2026-10-07
 ss:smithery.ai/blog-writer,2026-09-13
 ss:smithery.ai/create-prd,2026-09-27
@@ -23187,6 +23228,7 @@ ss:stablyai/agent-slack/agent-slack,2026-10-09
 ss:stablyai/orca/computer-use,2026-08-16
 ss:stablyai/orca/linear-tickets,2026-08-16
 ss:stablyai/orca/orca-cli,2026-08-16
+ss:stablyai/orca/orca-computer-use,2026-12-17
 ss:stablyai/orca/orca-emulator,2026-09-02
 ss:stablyai/orca/orca-emulator-android,2026-08-16
 ss:stablyai/orca/orca-linear,2026-08-21
@@ -23310,6 +23352,7 @@ ss:stripe/ai/stripe-apps,2026-09-01
 ss:stripe/ai/stripe-best-practices,2026-08-16
 ss:stripe/ai/stripe-directory,2026-09-01
 ss:stripe/ai/stripe-docs,2026-09-01
+ss:stripe/ai/stripe-pay,2026-12-17
 ss:stripe/ai/stripe-projects,2026-08-16
 ss:stripe/ai/upgrade-stripe,2026-08-16
 ss:stripe/link-cli/create-payment-credential,2026-08-18
@@ -24871,6 +24914,25 @@ ss:veris-ai/plugins/setup,2026-10-06
 ss:veris-ai/plugins/veris-reference,2026-10-06
 ss:veris-ai/veris-skills/agent-integration,2026-10-06
 ss:veritrans/midtrans-agent-skills/integrate-midtrans-payments,2026-10-02
+ss:vhsoto/rails-pro-skills/rails-agents-md-template,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-api-design,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-auth-authorization,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-background-jobs,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-caching-strategy,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-code-review,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-gem-upgrades,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-hotwire-turbo,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-kamal-deploy,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-legacy-hop-upgrade,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-legacy-upgrade-assessment,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-n-plus-one-performance,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-production-debugging,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-refactor-fat-model,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-ruby-llm-integration,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-safe-migrations,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-security-audit,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-testing-tdd,2026-12-17
+ss:vhsoto/rails-pro-skills/rails-upgrade-dual-boot,2026-12-17
 ss:vibe-motion/skills/3d-chladni-render,2026-12-14
 ss:vibe-motion/skills/colorize,2026-11-28
 ss:vibe-motion/skills/disney-animation-rule-skill,2026-11-18
@@ -25924,6 +25986,9 @@ ss:yasuhiroki/iypymtiycaa/programming,2026-12-15
 ss:yasuhiroki/iypymtiycaa/wezterm,2026-12-15
 ss:yaxeen/storytelling-skills/email-hooks,2026-09-21
 ss:yaxeen/storytelling-skills/wireframe-writer,2026-09-21
+ss:yb2460/harness-anything/cli-anything-photoshop,2026-12-17
+ss:yb2460/harness-anything/cli-anything-wps,2026-12-17
+ss:yb2460/harness-anything/cli-anything-zotero,2026-12-17
 ss:yeachan-heo/oh-my-claudecode/agent-doc-discipline,2026-10-12
 ss:yeachan-heo/oh-my-claudecode/architecture-survey,2026-10-12
 ss:yeachan-heo/oh-my-claudecode/ask,2026-10-12
