@@ -2,7 +2,8 @@ id,title,version,featured,publisher,trust
 @alipay/alipay-aipay,支付宝 AI 付接入,1.7.0,false,alipay,official
 @alipay/alipay-authenticate-wallet,alipay-authenticate-wallet,1.0.11-beta.1,false,alipay,official
 @alipay/alipay-payment-skill,alipay-payment-skill,0.0.1,false,alipay,official
-@aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-ack-agent,alibabacloud-ack-agent,0.1.0,false,aliyun,official
+@aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
 @ant-intl/antom-integration,antom-integration,1.0.0,false,ant-intl,official
 @ant-intl/skill-alipayplus-ai-integration,skill-alipayplus-integration,1.0.1,false,ant-intl,official
 @antgroup/zeecu-device-skill,zeecu-device-skill,1.0.2,false,antgroup,official
@@ -669,7 +670,7 @@ id,title,version,featured,publisher,trust
 @openclaw/release-validation,OpenClaw Release Validation,0.1.7,false,openclaw,official
 @openclaw/slacrawl,Slacrawl,1.0.1,false,openclaw,official
 @opensea/opensea-marketplace,OpenSea Skill,2.42.38,false,opensea,official
-@shopify/shop,shop,1.3.0,false,shopify,official
+@shopify/shop,shop,1.4.0,false,shopify,official
 @spotify/save-to-spotify,save-to-spotify,0.2.1,false,spotify,official
 @steipete/1password,1password,1.0.1,false,steipete,official
 @steipete/apple-notes,Apple Notes,1.0.0,false,steipete,official
