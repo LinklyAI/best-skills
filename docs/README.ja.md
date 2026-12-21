@@ -41,25 +41,25 @@
 
 <!-- RANKINGS:START -->
 
-> 最終更新：**2026-12-20**（UTC）· 各リストの Top 10 を表示——完全な Top 100 は CSV を参照してください。
+> 最終更新：**2026-12-21**（UTC）· 各リストの Top 10 を表示——完全な Top 100 は CSV を参照してください。
 
 <details open>
 <summary><b>🏆 Best 100（導入価値スコア）</b></summary>
 
 | # | Skill | ベンダー | WIS | カバレッジ |
 | --- | --- | --- | --- | --- |
-| 1 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 62.5 | C |
-| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 59.1 | C |
-| 3 | [github](https://clawhub.ai/steipete/skills/github) | [steipete](https://clawhub.ai/steipete) | 58.5 | B |
-| 4 | [weather](https://clawhub.ai/steipete/skills/weather) | [steipete](https://clawhub.ai/steipete) | 57.9 | B |
-| 5 | planning-with-files | — | 57 | C |
-| 6 | self-improving | 成都智创未来教育管理合伙企业（有限合伙） | 56.8 | C |
-| 7 | proactive-agent | — | 56.6 | C |
-| 8 | [gog](https://clawhub.ai/steipete/skills/gog) | [steipete](https://clawhub.ai/steipete) | 56.3 | B |
-| 9 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | [vercel-labs](https://www.skills.sh/vercel-labs) | 55.8 | C |
-| 10 | [obsidian](https://clawhub.ai/steipete/skills/obsidian) | [steipete](https://clawhub.ai/steipete) | 55.5 | C |
+| 1 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 62.9 | C |
+| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | [vercel-labs](https://www.skills.sh/vercel-labs) | 62.7 | C |
+| 3 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 58.9 | C |
+| 4 | [github](https://clawhub.ai/steipete/skills/github) | [steipete](https://clawhub.ai/steipete) | 58.5 | B |
+| 5 | [weather](https://clawhub.ai/steipete/skills/weather) | [steipete](https://clawhub.ai/steipete) | 57.9 | B |
+| 6 | self-improving | 成都智创未来教育管理合伙企业（有限合伙） | 57 | C |
+| 7 | planning-with-files | — | 56.8 | C |
+| 8 | [gog](https://clawhub.ai/steipete/skills/gog) | [steipete](https://clawhub.ai/steipete) | 56.2 | B |
+| 9 | [obsidian](https://clawhub.ai/steipete/skills/obsidian) | [steipete](https://clawhub.ai/steipete) | 55.5 | C |
+| 10 | tencent-docs | 腾讯科技（深圳）有限公司 | 55 | C |
 
-➡️ 完全版：[best-100.csv](../data/2026-12-20/rankings/best-100.csv)
+➡️ 完全版：[best-100.csv](../data/2026-12-21/rankings/best-100.csv)
 
 </details>
 
@@ -68,18 +68,18 @@
 
 | # | Skill | skills.sh | ClawHub | SkillHub 中国 |
 | --- | --- | --- | --- | --- |
-| 1 | tencent-docs | — | — | 3,195,290 |
-| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,878,121 | — | — |
-| 3 | cic | — | — | 2,856,790 |
-| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,153,636 | — | — |
-| 5 | parenting-expert | — | — | 2,737,205 |
-| 6 | lingyi-wx-video-decomposer-plus | — | — | 2,506,652 |
-| 7 | [self-improving-agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | — | 499,967 | 1,984,709 |
-| 8 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 2,115,377 | — | — |
-| 9 | beatra | — | — | 2,308,474 |
-| 10 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 1,990,202 | — | — |
+| 1 | tencent-docs | — | — | 3,213,110 |
+| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,888,333 | — | — |
+| 3 | cic | — | — | 2,908,873 |
+| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,167,137 | — | — |
+| 5 | parenting-expert | — | — | 2,740,137 |
+| 6 | lingyi-wx-video-decomposer-plus | — | — | 2,514,848 |
+| 7 | [self-improving-agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | — | 500,101 | 1,992,629 |
+| 8 | [design-mobile-apps](https://www.skills.sh/designed-by-ai/skills/design-mobile-apps) | 2,118,095 | — | — |
+| 9 | beatra | — | — | 2,325,473 |
+| 10 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 1,998,710 | — | — |
 
-➡️ 完全版：[top-installs.csv](../data/2026-12-20/rankings/top-installs.csv)
+➡️ 完全版：[top-installs.csv](../data/2026-12-21/rankings/top-installs.csv)
 
 </details>
 
@@ -88,18 +88,18 @@
 
 | # | Skill | インストール数 | 週間 Δ% |
 | --- | --- | --- | --- |
-| 1 | [react-best-practices](https://www.skills.sh/vercel-react-kit.surge.sh/react-best-practices) | 101,420 | — |
-| 2 | [vercel-react-best-practices](https://www.skills.sh/vercel-react-kit.surge.sh/vercel-react-best-practices) | 98,740 | — |
-| 3 | [nextjs-app-router-patterns](https://www.skills.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns) | 96,879 | — |
-| 4 | [nextjs](https://www.skills.sh/vercel-react-kit.surge.sh/nextjs) | — | — |
-| 5 | [react](https://www.skills.sh/vercel-react-kit.surge.sh/react) | — | — |
-| 6 | [web-design-guidelines](https://www.skills.sh/vercel-react-kit.surge.sh/web-design-guidelines) | — | — |
-| 7 | [frontend-design](https://www.skills.sh/vercel-react-kit.surge.sh/frontend-design) | — | — |
-| 8 | [ui-ux-pro-max](https://www.skills.sh/vercel-react-kit.surge.sh/ui-ux-pro-max) | — | — |
-| 9 | [find-skills](https://www.skills.sh/vercel-react-kit.surge.sh/find-skills) | — | — |
-| 10 | [angular](https://www.skills.sh/vercel-react-kit.surge.sh/angular) | — | — |
+| 1 | [vercel-react-best-practices](https://www.skills.sh/vercel-react-kit.surge.sh/vercel-react-best-practices) | 200,419 | — |
+| 2 | [react](https://www.skills.sh/vercel-react-kit.surge.sh/react) | 182,803 | — |
+| 3 | [nextjs](https://www.skills.sh/vercel-react-kit.surge.sh/nextjs) | 182,800 | — |
+| 4 | [react-best-practices](https://www.skills.sh/vercel-react-kit.surge.sh/react-best-practices) | 203,095 | — |
+| 5 | [frontend-design](https://www.skills.sh/vercel-react-kit.surge.sh/frontend-design) | 182,260 | — |
+| 6 | [web-design-guidelines](https://www.skills.sh/vercel-react-kit.surge.sh/web-design-guidelines) +1 | 182,292 | — |
+| 7 | [find-skills](https://www.skills.sh/vercel-react-kit.surge.sh/find-skills) | 181,718 | — |
+| 8 | [vercel-composition-patterns](https://www.skills.sh/vercel-react-kit.surge.sh/vercel-composition-patterns) | 181,716 | — |
+| 9 | [nextjs-app-router-patterns](https://www.skills.sh/vercel-react-kit.surge.sh/nextjs-app-router-patterns) | 198,552 | — |
+| 10 | [vue](https://www.skills.sh/vercel-react-kit.surge.sh/vue) | 181,713 | — |
 
-➡️ 完全版：[trending-7d.csv](../data/2026-12-20/rankings/trending-7d.csv)
+➡️ 完全版：[trending-7d.csv](../data/2026-12-21/rankings/trending-7d.csv)
 
 </details>
 
@@ -108,18 +108,18 @@
 
 | # | Skill | X | HN | Bluesky | GitHub |
 | --- | --- | --- | --- | --- | --- |
-| 1 | proactive-agent | 29 | 1 | 27 | 1 |
-| 2 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 19+ | 0 | 8 | 83 |
-| 3 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | — | 43 | 199 | 276 |
-| 4 | [browser-use](https://www.skills.sh/browser-use/browser-use/browser-use) | — | 4 | 11 | 13 |
-| 5 | desktop-control | — | 1 | 25 | 5 |
-| 6 | [ui-taste](https://www.skills.sh/uizze.sh/ui-taste) | 3 | 0 | 0 | 10 |
-| 7 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) | 0 | 2 | 16 | 52 |
-| 8 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 0 | 3 | 5 | 46 |
-| 9 | self-improving | 0 | 1 | 16 | 7 |
-| 10 | [automation-workflows](https://clawhub.ai/jk-0001/skills/automation-workflows) | — | 1 | 0 | 2 |
+| 1 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 59+ | 0 | 9 | 90 |
+| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 12+ | 0 | 4 | 239 |
+| 3 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | — | 35 | 127 | 259 |
+| 4 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) | 17 | 0 | 2 | 7 |
+| 5 | [browser-use](https://clawhub.ai/shawnpana/skills/browser-use) | — | 3 | 11 | 15 |
+| 6 | [ai-image-generation](https://www.skills.sh/101-skills/superpowers/ai-image-generation) | 14 | 0 | 39 | 1 |
+| 7 | desktop-control | — | 1 | 33 | 7 |
+| 8 | [setup-matt-pocock-skills](https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills) | 16 | 0 | 0 | 21 |
+| 9 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) | 0 | 2 | 14 | 48 |
+| 10 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 0 | 2 | 6 | 42 |
 
-➡️ 完全版：[social-buzz.csv](../data/2026-12-20/rankings/social-buzz.csv)
+➡️ 完全版：[social-buzz.csv](../data/2026-12-21/rankings/social-buzz.csv)
 
 </details>
 
@@ -128,18 +128,18 @@
 
 | # | Skill | 更新日 | バージョン数 |
 | --- | --- | --- | --- |
-| 1 | ai-insurance-advisor | 2026-12-19 | 388 |
-| 2 | insurance-advisor-china | 2026-12-19 | 370 |
-| 3 | ai-era-career-planner | 2026-12-19 | 338 |
-| 4 | career-planner-china | 2026-12-19 | 329 |
-| 5 | [chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | 2026-12-19 | 208 |
+| 1 | ai-insurance-advisor | 2026-12-20 | 391 |
+| 2 | insurance-advisor-china | 2026-12-20 | 372 |
+| 3 | ai-era-career-planner | 2026-12-20 | 340 |
+| 4 | career-planner-china | 2026-12-20 | 331 |
+| 5 | [chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | 2026-12-20 | 210 |
 | 6 | xrowgmbh-self-improvement | 2026-12-18 | 270 |
 | 7 | shieldcortex | 2026-12-18 | 219 |
 | 8 | planning-with-files | 2026-12-19 | 42 |
 | 9 | [getnote](https://clawhub.ai/iswalle/skills/getnote) | 2026-12-16 | 62 |
 | 10 | easyeda-api | 2026-12-14 | 37 |
 
-➡️ 完全版：[most-active.csv](../data/2026-12-20/rankings/most-active.csv)
+➡️ 完全版：[most-active.csv](../data/2026-12-21/rankings/most-active.csv)
 
 </details>
 
@@ -159,7 +159,7 @@
 | 9 | lingyi-wx-viral-script-generator | 零一裂变（深圳）科技有限公司 | skillhub |
 | 10 | [obsidian](https://clawhub.ai/steipete/skills/obsidian) | [steipete](https://clawhub.ai/steipete) | clawhub |
 
-➡️ 完全版：[official-100.csv](../data/2026-12-20/rankings/official-100.csv)
+➡️ 完全版：[official-100.csv](../data/2026-12-21/rankings/official-100.csv)
 
 </details>
 
@@ -174,12 +174,12 @@
 | 4 | [skills.sh](https://www.skills.sh) | [anthropics](https://www.skills.sh/anthropics) | 605 | 1,942,412 |
 | 5 | [skills.sh](https://www.skills.sh) | [firebase](https://www.skills.sh/firebase) | 55 | 685,617 |
 | 6 | [skills.sh](https://www.skills.sh) | [firecrawl](https://www.skills.sh/firecrawl) | 286 | 482,310 |
-| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1431 | 451,331 |
+| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1432 | 451,558 |
 | 8 | [skills.sh](https://www.skills.sh) | [remotion-dev](https://www.skills.sh/remotion-dev) | 19 | 305,359 |
 | 9 | [skills.sh](https://www.skills.sh) | [flutter](https://www.skills.sh/flutter) | 88 | 286,211 |
 | 10 | [skills.sh](https://www.skills.sh) | [expo](https://www.skills.sh/expo) | 18 | 283,306 |
 
-➡️ 完全版：[official-vendors.csv](../data/2026-12-20/rankings/official-vendors.csv)
+➡️ 完全版：[official-vendors.csv](../data/2026-12-21/rankings/official-vendors.csv)
 
 </details>
 
@@ -188,18 +188,18 @@
 
 | # | リポジトリ | Stars | 最終プッシュ |
 | --- | --- | --- | --- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 353,062 | 2026-12-19 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 340,898 | 2026-12-18 |
-| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 216,642 | 2026-12-14 |
-| 4 | [anthropics/skills](https://github.com/anthropics/skills) | 209,897 | 2026-12-17 |
-| 5 | [stablyai/orca](https://github.com/stablyai/orca) | 196,710 | 2026-12-20 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,723 | 2026-12-19 |
-| 7 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,776 | 2026-12-19 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 131,369 | 2026-12-19 |
-| 9 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131,054 | 2026-12-19 |
-| 10 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128,546 | 2026-12-19 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 353,850 | 2026-12-19 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 341,328 | 2026-12-18 |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 217,196 | 2026-12-14 |
+| 4 | [anthropics/skills](https://github.com/anthropics/skills) | 210,245 | 2026-12-17 |
+| 5 | [stablyai/orca](https://github.com/stablyai/orca) | 198,882 | 2026-12-21 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 166,068 | 2026-12-20 |
+| 7 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 159,899 | 2026-12-19 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 131,696 | 2026-12-21 |
+| 9 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 131,128 | 2026-12-19 |
+| 10 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128,910 | 2026-12-20 |
 
-➡️ 完全版：[top-repos.csv](../data/2026-12-20/rankings/top-repos.csv)
+➡️ 完全版：[top-repos.csv](../data/2026-12-21/rankings/top-repos.csv)
 
 </details>
 
@@ -208,18 +208,18 @@
 
 | # | Skill | 経過日数 | 人気度 |
 | --- | --- | --- | --- |
-| 1 | tiandao-tianji-business-search | 20 | 0.979 |
-| 2 | dev-god | 7 | 0.976 |
-| 3 | aigccertspro | 4 | 0.97 |
-| 4 | aigcvid01 | 4 | 0.966 |
-| 5 | aigc-vcr-05-01 | 4 | 0.965 |
-| 6 | aigc-agt-01-01 | 4 | 0.963 |
-| 7 | aigc-agt-01-02 | 4 | 0.962 |
-| 8 | aigc-agt-01-03 | 4 | 0.959 |
-| 9 | aigc-agt-01-04 | 4 | 0.953 |
-| 10 | aigc-agt-01-05 | 4 | 0.948 |
+| 1 | tiandao-tianji-business-search | 21 | 0.979 |
+| 2 | dev-god | 8 | 0.976 |
+| 3 | aigccertspro | 5 | 0.97 |
+| 4 | aigcvid01 | 5 | 0.966 |
+| 5 | aigc-vcr-05-01 | 5 | 0.965 |
+| 6 | aigc-agt-01-01 | 5 | 0.963 |
+| 7 | aigc-agt-01-02 | 5 | 0.962 |
+| 8 | aigc-agt-01-03 | 5 | 0.958 |
+| 9 | aigc-agt-01-04 | 5 | 0.952 |
+| 10 | aigc-agt-01-05 | 5 | 0.948 |
 
-➡️ 完全版：[rising-stars.csv](../data/2026-12-20/rankings/rising-stars.csv)
+➡️ 完全版：[rising-stars.csv](../data/2026-12-21/rankings/rising-stars.csv)
 
 </details>
 
