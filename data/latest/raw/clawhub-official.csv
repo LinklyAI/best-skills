@@ -2,7 +2,7 @@ id,title,version,featured,publisher,trust
 @alipay/alipay-aipay,支付宝 AI 付接入,1.7.0,false,alipay,official
 @alipay/alipay-authenticate-wallet,alipay-authenticate-wallet,1.0.11-beta.1,false,alipay,official
 @alipay/alipay-payment-skill,alipay-payment-skill,0.0.1,false,alipay,official
-@aliyun/alibabacloud-ack-agent,alibabacloud-ack-agent,0.1.0,false,aliyun,official
+@aliyun/alibabacloud-ack-agent,alibabacloud-ack-agent,0.1.1,false,aliyun,official
 @aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
 @aliyun/alibabacloud-ecs-app-deploy-and-site-build,alibabacloud-ecs-app-deploy-and-site-build,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-ehpc-cli-onboarding,alibabacloud-ehpc-cli-onboarding,0.0.1-beta.1,false,aliyun,official
@@ -872,7 +872,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sdk-client-initialization-for-golang,Alibabacloud Sdk Client Initialization For Golang,0.0.1-beta,false,sdk-team,official
 @sdk-team/alibabacloud-security-health-check,Alibabacloud Security Health Check,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-security-vuln-coverage-check,Alibabacloud Security Vuln Coverage Check,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-sls,alibabacloud-sls,0.0.2,false,sdk-team,official
+@sdk-team/alibabacloud-sls,alibabacloud-sls,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-sls-agent-workflow,alibabacloud-sls-agent-workflow,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-alerting,alibabacloud-sls-alerting,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-dashboard,alibabacloud-sls-dashboard,0.0.1,false,sdk-team,official
