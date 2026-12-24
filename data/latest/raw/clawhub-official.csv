@@ -872,7 +872,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sdk-client-initialization-for-golang,Alibabacloud Sdk Client Initialization For Golang,0.0.1-beta,false,sdk-team,official
 @sdk-team/alibabacloud-security-health-check,Alibabacloud Security Health Check,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-security-vuln-coverage-check,Alibabacloud Security Vuln Coverage Check,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-sls,alibabacloud-sls,0.0.3,false,sdk-team,official
+@sdk-team/alibabacloud-sls,alibabacloud-sls,0.0.4,false,sdk-team,official
 @sdk-team/alibabacloud-sls-agent-workflow,alibabacloud-sls-agent-workflow,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-alerting,alibabacloud-sls-alerting,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-dashboard,alibabacloud-sls-dashboard,0.0.1,false,sdk-team,official

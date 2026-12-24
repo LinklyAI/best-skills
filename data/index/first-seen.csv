@@ -302,9 +302,12 @@ ch:dlazy-image-marketing-brochure,2026-12-12
 ch:dlazy-image-social-carousel,2026-12-16
 ch:dlazy-image-social-media,2026-12-18
 ch:dlazy-image-storyboard,2026-12-08
+ch:dlazy-imageseg,2026-12-24
 ch:dlazy-jimeng-i2v-first,2026-12-15
+ch:dlazy-jimeng-i2v-first-tail,2026-12-24
 ch:dlazy-jimeng-t2i,2026-12-20
 ch:dlazy-kling-v3,2026-12-18
+ch:dlazy-superres,2026-12-24
 ch:dlazy-text-spoken-script,2026-12-16
 ch:dlazy-video-generate,2026-12-18
 ch:dlazy-viduq2-t2i,2026-12-20
@@ -1431,6 +1434,7 @@ sh:excel-auto-zh,2026-08-16
 sh:excel-chart,2026-08-28
 sh:excel-data-wizard,2026-09-06
 sh:excel-formula,2026-08-16
+sh:excel-formula-assistant,2026-12-24
 sh:excel-formula-generator,2026-08-16
 sh:excel-sync-bitable,2026-08-16
 sh:excel-weekly-dashboard,2026-08-29
@@ -1655,6 +1659,7 @@ sh:legal-hybrid-skill,2026-08-16
 sh:lesson-plan-image-showapi,2026-09-20
 sh:liaoning-bid-analysis-shibo-aliyun,2026-08-18
 sh:libai,2026-08-16
+sh:libai-skill,2026-12-24
 sh:lingyi-article-generation-plus,2026-09-10
 sh:lingyi-article-sticker-viral-generator,2026-08-20
 sh:lingyi-channels-ad-roi,2026-09-16
