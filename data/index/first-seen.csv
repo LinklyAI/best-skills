@@ -2022,12 +2022,14 @@ sh:shibo-monthly-award-industry-top,2026-12-08
 sh:shibo-national-ai-bid-search,2026-08-27
 sh:shibo-nationwide-lead-discovery,2026-11-24
 sh:shibo-partner-mining-radar,2026-12-18
+sh:shibo-provincial-tender-monthly-report,2026-12-25
 sh:shibo-purchase-intent-radar,2026-12-09
 sh:shibo-quarterly-tender-review,2026-12-08
 sh:shibo-smart-bid-search,2026-08-27
 sh:shibo-tender-agency-activity-ranking,2026-12-12
 sh:shibo-tender-agency-profile-report,2026-12-11
 sh:shibo-tender-weekly-brief,2026-12-19
+sh:shibo-winning-company-profile,2026-12-25
 sh:shidai-contract-award-search,2026-10-24
 sh:shidai-tender-information,2026-10-24
 sh:shidai-tender-information-search,2026-10-28
@@ -2198,6 +2200,7 @@ sh:ui-design-guide,2026-08-16
 sh:ui-new,2026-08-16
 sh:unclecheng-reduce-ai-perception,2026-08-16
 sh:unclecheng-reduce-ai-perception-v2,2026-08-16
+sh:universal-file-converter,2026-12-25
 sh:used-car-walkaround,2026-11-22
 sh:valuation-analysis,2026-08-16
 sh:vap-media,2026-08-16
