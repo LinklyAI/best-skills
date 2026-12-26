@@ -296,6 +296,7 @@ ch:diagram-generator,2026-08-16
 ch:discord,2026-08-16
 ch:discord-chat,2026-08-16
 ch:discord-voice,2026-08-16
+ch:dlazy-doubao-tts,2026-12-26
 ch:dlazy-image-amazon-product-image-suite,2026-12-14
 ch:dlazy-image-generate,2026-12-16
 ch:dlazy-image-marketing-brochure,2026-12-12
@@ -303,10 +304,12 @@ ch:dlazy-image-social-carousel,2026-12-16
 ch:dlazy-image-social-media,2026-12-18
 ch:dlazy-image-storyboard,2026-12-08
 ch:dlazy-imageseg,2026-12-24
+ch:dlazy-jimeng-dream-actor,2026-12-26
 ch:dlazy-jimeng-i2v-first,2026-12-15
 ch:dlazy-jimeng-i2v-first-tail,2026-12-24
 ch:dlazy-jimeng-t2i,2026-12-20
 ch:dlazy-kling-v3,2026-12-18
+ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
 ch:dlazy-text-spoken-script,2026-12-16
 ch:dlazy-video-generate,2026-12-18
@@ -1538,6 +1541,7 @@ sh:hebei-bid-analysis-shibo-aliyun,2026-08-18
 sh:heilongjiang-bid-analysis-shibo,2026-08-16
 sh:henan-bid-analysis-shibo,2026-08-16
 sh:henan-bid-analysis-shibo-aliyun,2026-08-18
+sh:hermes-skill,2026-12-26
 sh:hetongfengxianshencha,2026-09-06
 sh:hg-hot,2026-11-17
 sh:hg-hot-me,2026-12-16
@@ -1912,6 +1916,7 @@ sh:product-video-studio,2026-08-22
 sh:professional-logo-generation-showapi,2026-09-25
 sh:project-explanation,2026-10-01
 sh:prompt-alchemist,2026-11-09
+sh:prompt-engineering-assistant,2026-12-26
 sh:prompt-engineering-expert,2026-11-02
 sh:psych-council,2026-09-07
 sh:public-document-layout-master,2026-09-04
@@ -2370,6 +2375,7 @@ sh:yt-dlp-download-skill,2026-10-03
 sh:yt-dlp-downloader,2026-08-16
 sh:yunnan-bid-analysis-shibo,2026-08-18
 sh:yunnan-bid-analysis-shibo-aliyun,2026-08-18
+sh:yuqing,2026-12-26
 sh:z-wps-cloud-docs,2026-11-07
 sh:zh-answer,2026-11-13
 sh:zh-article-search,2026-11-13
