@@ -37,6 +37,11 @@
 - **比較できない数値は合算しない**——プラットフォーム横断の数値は並べて表示し、各プラットフォーム内のパーセンタイル複合値で順位付け（[方法論](methodology.md)を参照）
 - **キーワード件数ではなく [jev](https://openrouter.ai/typesafe/jev-1.13) が判定**——TypeSafe の判定モデルが、各 SNS 投稿が本当にそのスキルについてのものか、掲載が実際に使える保守中のスキルか、どのカテゴリに属するかを判定。プレースホルダー・非推奨・有害な掲載はランキングから除外し、判定確率はすべて公開（[方法論](methodology.md#judgements-jev)を参照）
 
+## インストールの前と後に
+
+- **デザイン系のスキルを探していますか？** [AI デザインスキル集](https://github.com/LinklyAI/awesome-ai-design-skills/blob/main/docs/README.ja.md)も公開しています。[ライブデモ](https://ai-design-skills.linklyai.page/ja)があるので、インストールする前に何が作れるかを確かめられます。
+- **AI が作ったものを誰かに見せたいときは？** 「Pages に公開して」と頼むだけで、[Linkly Pages](https://pages.linkly.ai/ja?utm_source=github&utm_medium=readme&utm_campaign=best-skills) が誰でも開けるリンクを発行します。上のデモサイトもこれで公開しています。
+
 ## ランキング
 
 <!-- RANKINGS:START -->

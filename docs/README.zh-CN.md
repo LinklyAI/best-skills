@@ -37,6 +37,11 @@
 - **绝不混加不可比数据**——跨平台数据并排展示，并按各平台内部的百分位综合得分排名（参见[方法论](methodology.md)）
 - **由 [jev](https://openrouter.ai/typesafe/jev-1.13) 判定，而非关键词计数**——TypeSafe 的判别模型逐条判断社交帖子是否真在谈论该 Skill、条目是否为真实且仍在维护的 Skill、以及所属类别；占位、已弃用和有害的条目不进入排行榜，所有判定概率均公开（参见[方法论](methodology.md#judgements-jev)）
 
+## 安装之前，安装之后
+
+- **想找设计类技能？** 我们还整理了一份 [AI 设计技能清单](https://github.com/LinklyAI/awesome-ai-design-skills/blob/main/docs/README.zh-CN.md)，每个技能都有[在线演示](https://ai-design-skills.linklyai.page/zh-cn)，装之前就能看到它能做出什么。
+- **想把 AI 做的东西给别人看？** 跟它说「发布到 Pages」，[Linkly Pages](https://pages.linkly.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=best-skills) 会给你一个谁都能打开的链接。上面的演示网站就是用它发布的。
+
 ## 排行榜
 
 <!-- RANKINGS:START -->

@@ -53,6 +53,11 @@ Read https://linkly.ai/skills/llms.txt
 npx skills add https://github.com/LinklyAI/best-skills --skill best-skills
 ```
 
+## Before and after you install
+
+- **Looking for a design skill?** We also keep [Awesome AI Design Skills](https://github.com/LinklyAI/awesome-ai-design-skills), a shortlist with [live demos](https://ai-design-skills.linklyai.page/), so you can see what a skill makes before you install it.
+- **Want to show someone what your agent made?** Tell it to "publish this to Pages" and [Linkly Pages](https://pages.linkly.ai/?utm_source=github&utm_medium=readme&utm_campaign=best-skills) gives you a link anyone can open. The demo site above is published with it.
+
 ## Rankings
 
 <!-- RANKINGS:START -->
@@ -296,7 +301,5 @@ Built something with it? [@BlueeonY](https://x.com/BlueeonY) would love to see i
 ---
 
 Built by [@BlueeonY](https://x.com/BlueeonY) at [Linkly AI](https://linkly.ai) — an AI-powered local knowledge base with agent skills support.
-
-We also make [Linkly Pages](https://pages.linkly.ai/?utm_source=github&utm_medium=readme&utm_campaign=best-skills), which publishes what an agent makes as a web page with a link to share.
 
 Found this useful? A ⭐ helps more people find it.

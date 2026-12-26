@@ -37,6 +37,11 @@ Jedes Skills-Verzeichnis sieht nur sein eigenes Ökosystem. skills.sh zählt Ins
 - **Nicht vergleichbare Werte werden nie addiert** – plattformübergreifende Zahlen werden nebeneinander gezeigt und anhand eines zusammengesetzten Perzentilwerts innerhalb jeder Plattform eingeordnet (siehe [Methodik](methodology.md))
 - **Von [jev](https://openrouter.ai/typesafe/jev-1.13) beurteilt statt nach Stichwörtern gezählt** – das Entscheidungsmodell von TypeSafe prüft, ob ein Social-Media-Beitrag wirklich vom Skill handelt, ob ein Eintrag ein echter, gepflegter Skill ist und zu welcher Kategorie er gehört; Platzhalter, veraltete und schädliche Einträge kommen nicht in die Rankings, und alle Wahrscheinlichkeiten werden veröffentlicht (siehe [Methodik](methodology.md#judgements-jev))
 
+## Vor und nach der Installation
+
+- **Auf der Suche nach einem Design-Skill?** Wir pflegen auch [Awesome AI Design Skills](https://github.com/LinklyAI/awesome-ai-design-skills), eine kuratierte Liste mit [Live-Demos](https://ai-design-skills.linklyai.page/). So siehst du vor der Installation, was ein Skill erzeugt.
+- **Du willst jemandem zeigen, was dein Agent gebaut hat?** Sag ihm „veröffentliche das auf Pages“, und [Linkly Pages](https://pages.linkly.ai/?utm_source=github&utm_medium=readme&utm_campaign=best-skills) gibt dir einen Link, den jeder öffnen kann. Die Demo-Seite oben ist damit veröffentlicht.
+
 ## Ranglisten
 
 <!-- RANKINGS:START -->

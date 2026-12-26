@@ -37,6 +37,11 @@
 - **비교할 수 없는 수치를 합산하지 않음** — 플랫폼 간 수치는 나란히 표시하고, 플랫폼 내부 백분위 종합 점수로 순위를 매깁니다([방법론](methodology.md) 참조)
 - **키워드 집계가 아닌 [jev](https://openrouter.ai/typesafe/jev-1.13) 판정** — TypeSafe의 판정 모델이 각 소셜 게시물이 실제로 해당 스킬에 관한 것인지, 등록 항목이 실제로 유지되는 스킬인지, 어떤 카테고리에 속하는지를 판단합니다. 자리표시자·지원 중단·유해 항목은 순위에서 제외되며 모든 확률값은 공개됩니다([방법론](methodology.md#judgements-jev) 참조)
 
+## 설치하기 전에, 설치한 후에
+
+- **디자인 스킬을 찾고 있나요?** 엄선한 목록 [Awesome AI Design Skills](https://github.com/LinklyAI/awesome-ai-design-skills)도 운영하고 있습니다. [라이브 데모](https://ai-design-skills.linklyai.page/)가 있어 설치하기 전에 무엇을 만들 수 있는지 볼 수 있습니다.
+- **에이전트가 만든 결과물을 누군가에게 보여주고 싶나요?** "Pages에 게시해 줘"라고 말하면 [Linkly Pages](https://pages.linkly.ai/?utm_source=github&utm_medium=readme&utm_campaign=best-skills)가 누구나 열 수 있는 링크를 만들어 줍니다. 위의 데모 사이트도 이것으로 게시했습니다.
+
 ## 순위
 
 <!-- RANKINGS:START -->
