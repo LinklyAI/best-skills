@@ -297,4 +297,6 @@ Built something with it? [@BlueeonY](https://x.com/BlueeonY) would love to see i
 
 Built by [@BlueeonY](https://x.com/BlueeonY) at [Linkly AI](https://linkly.ai) — an AI-powered local knowledge base with agent skills support.
 
+We also make [Linkly Pages](https://pages.linkly.ai/?utm_source=github&utm_medium=readme&utm_campaign=best-skills), which publishes what an agent makes as a web page with a link to share.
+
 Found this useful? A ⭐ helps more people find it.
