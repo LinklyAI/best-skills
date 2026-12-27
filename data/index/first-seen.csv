@@ -1383,6 +1383,7 @@ sh:douyin-data,2026-11-07
 sh:douyin-extract-copywriter,2026-08-31
 sh:douyin-high-comment-generator,2026-08-23
 sh:douyin-pro,2026-08-16
+sh:douyin-search-api,2026-12-27
 sh:douyin-search-keyword,2026-08-16
 sh:douyin-sensitive-check,2026-08-16
 sh:douyin-ugc-ad-creator,2026-11-05
@@ -2014,10 +2015,12 @@ sh:shibo-auto-bid-analysis,2026-08-27
 sh:shibo-award-company-top-ranking,2026-12-08
 sh:shibo-bid-project-matcher,2026-12-05
 sh:shibo-bid-rag-dataset,2026-08-27
+sh:shibo-bid-win-rate-analysis,2026-12-27
 sh:shibo-bidder-forecast,2026-12-07
 sh:shibo-buyer-procurement-profile,2026-12-09
 sh:shibo-competitor-tracking-report,2026-12-12
 sh:shibo-daily-tender-briefing,2026-12-08
+sh:shibo-dark-horse-enterprise-ranking,2026-12-27
 sh:shibo-enterprise-award-overview,2026-12-07
 sh:shibo-hospital-procurement-report,2026-12-19
 sh:shibo-it-procurement-report,2026-12-19
