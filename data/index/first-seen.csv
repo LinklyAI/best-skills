@@ -251,6 +251,7 @@ ch:cron,2026-08-16
 ch:cron-mastery,2026-08-16
 ch:cron-scheduler,2026-08-16
 ch:cron-scheduling,2026-08-16
+ch:croo,2026-12-28
 ch:crypto-funding-alert,2026-08-16
 ch:crypto-gold-monitor,2026-08-16
 ch:crypto-market-data,2026-08-16
@@ -308,6 +309,7 @@ ch:dlazy-jimeng-dream-actor,2026-12-26
 ch:dlazy-jimeng-i2v-first,2026-12-15
 ch:dlazy-jimeng-i2v-first-tail,2026-12-24
 ch:dlazy-jimeng-t2i,2026-12-20
+ch:dlazy-kling-image-o1,2026-12-28
 ch:dlazy-kling-v3,2026-12-18
 ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
@@ -2013,6 +2015,7 @@ sh:shibo-ai-opportunity-search,2026-08-27
 sh:shibo-ai-precise-lead-discovery,2026-11-24
 sh:shibo-auto-bid-analysis,2026-08-27
 sh:shibo-award-company-top-ranking,2026-12-08
+sh:shibo-bid-price-band-analysis,2026-12-28
 sh:shibo-bid-project-matcher,2026-12-05
 sh:shibo-bid-rag-dataset,2026-08-27
 sh:shibo-bid-win-rate-analysis,2026-12-27
@@ -2063,6 +2066,7 @@ sh:sichuan-bid-analysis-shibo,2026-08-18
 sh:sichuan-bid-analysis-shibo-aliyun,2026-08-18
 sh:skill-creater,2026-10-27
 sh:skill-creator,2026-10-14
+sh:skill-creator-2,2026-12-28
 sh:skill-creator-agent,2026-10-24
 sh:skill-creator-king,2026-08-27
 sh:skill-douyin,2026-10-22
@@ -2303,6 +2307,7 @@ sh:wecom-unified,2026-08-16
 sh:wedding-invitation-generation-showapi,2026-09-14
 sh:weibo,2026-11-17
 sh:weibo-engine,2026-12-02
+sh:weibo-post-comments,2026-12-28
 sh:weixin-article-writer,2026-08-16
 sh:weixin-docs,2026-12-08
 sh:weixingongzhonghaochuangzuo,2026-09-09
@@ -2373,6 +2378,7 @@ sh:xueshulunwenyushenchaloudongsaomiao,2026-09-05
 sh:ydxc0511,2026-09-06
 sh:yjkj-self-improving-agent,2026-12-15
 sh:youtube-maxhub,2026-11-16
+sh:youtube-videos-search,2026-12-28
 sh:yq-ppt-master,2026-10-05
 sh:yt-dlp-download-skill,2026-10-03
 sh:yt-dlp-downloader,2026-08-16
