@@ -297,6 +297,7 @@ ch:diagram-generator,2026-08-16
 ch:discord,2026-08-16
 ch:discord-chat,2026-08-16
 ch:discord-voice,2026-08-16
+ch:dlazy-banana-pro,2026-12-29
 ch:dlazy-doubao-tts,2026-12-26
 ch:dlazy-image-amazon-product-image-suite,2026-12-14
 ch:dlazy-image-generate,2026-12-16
@@ -311,10 +312,12 @@ ch:dlazy-jimeng-i2v-first-tail,2026-12-24
 ch:dlazy-jimeng-t2i,2026-12-20
 ch:dlazy-kling-image-o1,2026-12-28
 ch:dlazy-kling-v3,2026-12-18
+ch:dlazy-pixverse-c1,2026-12-29
 ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
 ch:dlazy-text-spoken-script,2026-12-16
 ch:dlazy-video-generate,2026-12-18
+ch:dlazy-vidu-audio-clone,2026-12-29
 ch:dlazy-viduq2-t2i,2026-12-20
 ch:docker,2026-08-16
 ch:docker-compose,2026-08-16
@@ -1373,6 +1376,7 @@ sh:dknownai-guard,2026-10-23
 sh:doc-consistency-checker,2026-08-16
 sh:doc-converter,2026-08-16
 sh:doc-snapshot,2026-09-12
+sh:doc2deck-ppt,2026-12-29
 sh:document-pdf,2026-08-23
 sh:document-review,2026-10-08
 sh:docx,2026-08-28
@@ -1529,8 +1533,10 @@ sh:guizang-ppt-skill,2026-08-16
 sh:guizang-ppt-skill-png,2026-09-12
 sh:guizhou-bid-analysis-shibo,2026-08-18
 sh:guizhou-bid-analysis-shibo-aliyun,2026-08-18
+sh:gwchen16,2026-12-29
 sh:gzh-copywriter,2026-08-16
 sh:gzh-explosive-content-detector,2026-08-16
+sh:gzh-viral-cover,2026-12-29
 sh:haigang-ai-customer-acquisition,2026-11-15
 sh:haigang-ai-digital-human,2026-11-15
 sh:haigang-ai-sentiment-monitoring,2026-11-15
@@ -1930,6 +1936,7 @@ sh:public-pitfall-guide,2026-12-11
 sh:public-wise-parent-guide,2026-10-17
 sh:publish-preflight-studio,2026-08-24
 sh:pubmed-verifier,2026-10-09
+sh:pugongying-mother-baby,2026-12-29
 sh:python-all-helper,2026-11-04
 sh:qa-req2testcase-generator,2026-10-03
 sh:qclaw-skill-creator-pro,2026-10-22
@@ -2070,6 +2077,7 @@ sh:skill-creator-2,2026-12-28
 sh:skill-creator-agent,2026-10-24
 sh:skill-creator-king,2026-08-27
 sh:skill-douyin,2026-10-22
+sh:skill-free-op7418-humanizer-zh,2026-12-29
 sh:skill-improver,2026-09-28
 sh:skill-integrity-auditor,2026-08-16
 sh:skill-security-scan,2026-08-22
@@ -2176,6 +2184,7 @@ sh:test2213,2026-10-07
 sh:testcase-generator,2026-10-06
 sh:thesis-tutor,2026-08-16
 sh:thesis-writing-companion,2026-08-26
+sh:thesis-writing-gb2025,2026-12-29
 sh:ths-advanced-analysis,2026-08-16
 sh:ths-financial-data,2026-08-16
 sh:ths-stock-analysis,2026-10-28
@@ -2277,6 +2286,7 @@ sh:wechat-channel-finder,2026-11-18
 sh:wechat-channel-metrics,2026-11-19
 sh:wechat-channel-video-insight,2026-11-20
 sh:wechat-channels-cover-maker,2026-08-21
+sh:wechat-channels-posts,2026-12-29
 sh:wechat-channels-product-video,2026-08-21
 sh:wechat-cli,2026-09-10
 sh:wechat-cover-maker,2026-08-20
@@ -2355,6 +2365,7 @@ sh:xia345-ai-daily-subscription,2026-10-29
 sh:xiao-hong-shu-harvest,2026-12-01
 sh:xiaobaogongai-contract-drafting,2026-09-25
 sh:xiaobaogongai-law,2026-09-24
+sh:xiaohongshu-search-tool-pro,2026-12-29
 sh:xiaohs-api,2026-12-08
 sh:xiaohs-caption,2026-12-07
 sh:xiaohs-comments,2026-10-30
@@ -2401,6 +2412,7 @@ sh:zhidudu-oa-response,2026-11-29
 sh:zhidudu-patent-competition,2026-11-29
 sh:zhidudu-patent-novelty,2026-11-20
 sh:zhidudu-technical-disclosure,2026-11-30
+sh:zhihu-articles-search,2026-12-29
 sh:zhiliao-official-tender-assistant,2026-09-07
 sh:zhiming-comprehensive,2026-10-31
 sh:zhongcao-beauty-note-maker,2026-08-24

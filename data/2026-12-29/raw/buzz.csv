@@ -1,0 +1,101 @@
+skill_key,query,hn_hits_7d,hn_raw_7d,bsky_hits_7d,bsky_raw_7d,gh_mentions_7d,x_mentions_7d,x_truncated,x_pages,x_engagement_7d,llm_filtered,x_raw_7d,x_filtered,judge_model
+find-skills,"""find-skills""",0,3,3,4,310,81,true,5,1915,true,100,true,typesafe/jev-1.13
+self-improving-agent,"""self-improving-agent""",0,0,3,3,1,41,false,3,1032,true,52,true,typesafe/jev-1.13
+agent-browser,"""agent-browser""",1,1,4,8,37,31,false,3,887,true,40,true,typesafe/jev-1.13
+skill-vetter,"""skill-vetter""",0,0,0,0,1,0,false,1,0,false,0,false,
+hyperframes-cli,"""hyperframes-cli""",0,0,0,0,2,0,false,1,0,false,0,false,
+self-improving,"""self-improving""",1,13,102,245,5,0,false,1,0,true,0,false,typesafe/jev-1.13
+hyperframes,"""hyperframes"" skill",0,0,1,2,19,0,false,1,0,true,0,false,typesafe/jev-1.13
+github,"""github"" skill",0,215,0,156,3195,0,true,5,0,true,100,true,typesafe/jev-1.13
+media-use,"""media-use""",0,1,0,96,2,2,false,1,6,true,11,true,typesafe/jev-1.13
+ontology,"""ontology"" skill",0,0,0,0,23,15,false,3,26,false,39,true,typesafe/jev-1.13
+grill-me,"""grill-me""",1,1,13,19,43,0,false,1,0,true,0,false,typesafe/jev-1.13
+gog,"""gog"" skill",0,1,0,0,0,0,false,1,0,true,0,false,typesafe/jev-1.13
+hyperframes-registry,"""hyperframes-registry""",0,0,0,0,0,0,false,1,0,false,0,false,
+skillscan,"""skillscan"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
+grill-with-docs,"""grill-with-docs""",0,0,4,5,9,0,false,1,0,true,0,false,typesafe/jev-1.13
+proactive-agent,"""proactive-agent""",1,1,2,3,0,0,false,1,0,true,0,false,typesafe/jev-1.13
+improve-codebase-architecture,"""improve-codebase-architecture""",0,0,0,0,6,1,false,1,0,false,12,true,typesafe/jev-1.13
+weather,"""weather"" skill",0,9,0,8,15,1,true,5,0,true,100,true,typesafe/jev-1.13
+tdd,"""tdd"" skill",0,3,1,1,42,33,true,5,37,true,100,true,typesafe/jev-1.13
+multi-search-engine,"""multi-search-engine""",0,0,0,0,0,0,false,1,0,false,0,false,
+grilling,"""grilling"" skill",0,1,3,4,52,0,false,1,0,true,0,false,typesafe/jev-1.13
+agent-browser-clawdbot,"""agent-browser-clawdbot""",0,0,0,0,0,0,false,1,0,false,0,false,
+frontend-design,"""frontend-design""",0,2,6,6,78,0,false,1,0,true,0,false,typesafe/jev-1.13
+humanizer,"""humanizer"" skill",0,1,2,2,45,0,false,1,0,true,0,false,typesafe/jev-1.13
+setup-matt-pocock-skills,"""setup-matt-pocock-skills""",0,0,0,0,17,0,false,1,0,false,0,false,
+admapix,"""admapix"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
+handoff,"""handoff"" skill",0,2,2,5,258,49,true,5,43,true,100,true,typesafe/jev-1.13
+nano-pdf,"""nano-pdf""",0,0,0,0,0,0,false,1,0,false,0,false,
+prototype,"""prototype"" skill",0,15,1,4,77,1,false,5,0,true,80,true,typesafe/jev-1.13
+obsidian,"""obsidian"" skill",0,7,0,4,35,0,false,1,0,true,0,false,typesafe/jev-1.13
+triage,"""triage"" skill",1,3,0,4,236,0,false,1,0,true,0,false,typesafe/jev-1.13
+openclaw-tavily-search,"""openclaw-tavily-search""",0,0,0,0,0,0,false,1,0,false,0,false,
+remotion-best-practices,"""remotion-best-practices""",0,0,0,0,2,0,false,1,0,false,0,false,
+nano-banana-pro,"""nano-banana-pro""",0,0,14,14,0,0,false,1,0,true,0,false,typesafe/jev-1.13
+domain-modeling,"""domain-modeling""",0,1,1,3,16,0,false,1,0,true,0,false,typesafe/jev-1.13
+notion,"""notion"" skill",0,16,0,5,39,3,true,5,3,true,100,true,typesafe/jev-1.13
+codebase-design,"""codebase-design""",0,0,0,0,5,1,false,1,0,false,2,true,typesafe/jev-1.13
+skill-creator,"""skill-creator""",0,0,2,2,164,60,false,5,679,true,80,true,typesafe/jev-1.13
+teach,"""teach"" skill",0,23,4,89,332,0,false,1,0,true,0,false,typesafe/jev-1.13
+auto-updater,"""auto-updater""",0,1,0,10,2,0,false,1,0,true,0,false,typesafe/jev-1.13
+diagnosing-bugs,"""diagnosing-bugs""",0,0,1,1,12,0,false,1,0,true,0,false,typesafe/jev-1.13
+pollyreach,"""pollyreach"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
+code-review,"""code-review""",13,99,115,358,214,0,false,1,0,true,0,false,typesafe/jev-1.13
+word-docx,"""word-docx""",0,0,0,15,2,0,false,1,0,true,0,false,typesafe/jev-1.13
+web-design-guidelines,"""web-design-guidelines""",0,0,0,0,12,27,false,3,856,false,40,true,typesafe/jev-1.13
+clawcall-dev,"""clawcall-dev""",0,0,0,0,0,0,false,1,0,false,0,false,
+vercel-react-best-practices,"""vercel-react-best-practices""",0,0,7,7,7,80,true,5,456,true,100,true,typesafe/jev-1.13
+xdrop,"""xdrop"" skill",0,0,0,0,0,0,false,1,0,false,0,false,
+hyperframes-animation,"""hyperframes-animation""",0,0,0,0,0,0,false,1,0,false,0,false,
+baidu-search,"""baidu-search""",0,0,0,0,0,0,false,1,0,false,0,false,
+implement,"""implement"" skill",2,52,0,8,336,,false,,,true,,false,typesafe/jev-1.13
+openai-whisper,"""openai-whisper""",0,0,5,8,2,,false,,,true,,false,typesafe/jev-1.13
+ask-matt,"""ask-matt""",0,0,0,2,4,,false,,,true,,false,typesafe/jev-1.13
+sonoscli,"""sonoscli"" skill",0,0,0,0,0,,false,,,false,,false,
+to-spec,"""to-spec""",1,6,0,37,79,,false,,,true,,false,typesafe/jev-1.13
+evolver,"""evolver"" skill",0,0,0,0,2,,false,,,false,,false,
+microsoft-foundry,"""microsoft-foundry""",0,0,54,65,3,,false,,,true,,false,typesafe/jev-1.13
+api-gateway,"""api-gateway""",0,3,0,85,3,,false,,,true,,false,typesafe/jev-1.13
+to-tickets,"""to-tickets""",0,1,0,22,20,,false,,,true,,false,typesafe/jev-1.13
+excel-xlsx,"""excel-xlsx""",0,0,0,14,0,,false,,,true,,false,typesafe/jev-1.13
+wayfinder,"""wayfinder"" skill",0,0,0,0,15,,false,,,false,,false,
+automation-workflows,"""automation-workflows""",0,0,0,15,0,,false,,,true,,false,typesafe/jev-1.13
+azure-diagnostics,"""azure-diagnostics""",0,0,0,0,0,,false,,,false,,false,
+prismfy-search,"""prismfy-search""",0,0,0,0,0,,false,,,false,,false,
+azure-prepare,"""azure-prepare""",0,0,0,0,0,,false,,,false,,false,
+feishu-evolver-wrapper,"""feishu-evolver-wrapper""",0,0,0,0,0,,false,,,false,,false,
+research,"""research"" skill",21,157,7,86,572,,false,,,true,,false,typesafe/jev-1.13
+browser-use,"""browser-use""",1,1,22,28,12,,false,,,true,,false,typesafe/jev-1.13
+azure-ai,"""azure-ai""",0,2,21,41,1,,false,,,true,,false,typesafe/jev-1.13
+agent-phone-call,"""agent-phone-call""",0,0,0,1,1,,false,,,true,,false,typesafe/jev-1.13
+azure-deploy,"""azure-deploy""",0,0,0,0,6,,false,,,false,,false,
+free-ride,"""free-ride""",0,3,0,182,0,,false,,,true,,false,typesafe/jev-1.13
+azure-validate,"""azure-validate""",0,0,0,0,1,,false,,,false,,false,
+mcporter,"""mcporter"" skill",0,0,0,0,0,,false,,,false,,false,
+azure-storage,"""azure-storage""",0,0,0,14,1,,false,,,true,,false,typesafe/jev-1.13
+elite-longterm-memory,"""elite-longterm-memory""",0,0,0,0,0,,false,,,false,,false,
+azure-compliance,"""azure-compliance""",0,0,0,0,0,,false,,,false,,false,
+find-skills-skill,"""find-skills-skill""",0,0,0,0,308,,false,,,false,,false,
+appinsights-instrumentation,"""appinsights-instrumentation""",0,0,0,0,0,,false,,,false,,false,
+desktop-control,"""desktop-control""",0,0,3,6,3,,false,,,true,,false,typesafe/jev-1.13
+azure-resource-lookup,"""azure-resource-lookup""",0,0,0,0,0,,false,,,false,,false,
+brave-search,"""brave-search""",0,0,1,11,2,,false,,,true,,false,typesafe/jev-1.13
+entra-app-registration,"""entra-app-registration""",0,0,0,0,0,,false,,,false,,false,
+video-frames,"""video-frames""",0,0,0,18,0,,false,,,true,,false,typesafe/jev-1.13
+azure-resource-visualizer,"""azure-resource-visualizer""",0,0,0,0,0,,false,,,false,,false,
+stock-analysis,"""stock-analysis""",0,0,0,252,0,,false,,,true,,false,typesafe/jev-1.13
+azure-kusto,"""azure-kusto""",0,0,0,0,0,,false,,,false,,false,
+powerpoint-pptx,"""powerpoint-pptx""",0,0,0,3,1,,false,,,true,,false,typesafe/jev-1.13
+azure-aigateway,"""azure-aigateway""",0,0,0,0,0,,false,,,false,,false,
+youtube-watcher,"""youtube-watcher""",0,0,0,2,0,,false,,,true,,false,typesafe/jev-1.13
+hyperframes-core,"""hyperframes-core""",0,0,0,0,0,,false,,,false,,false,
+slack,"""slack"" skill",0,6,0,4,26,,false,,,true,,false,typesafe/jev-1.13
+design-taste-frontend,"""design-taste-frontend""",0,0,0,0,9,,false,,,false,,false,
+pdf,"""pdf"" skill",0,9,0,36,103,,false,,,true,,false,typesafe/jev-1.13
+azure-messaging,"""azure-messaging""",0,0,0,0,0,,false,,,false,,false,
+himalaya,"""himalaya"" skill",0,0,0,0,1,,false,,,false,,false,
+hyperframes-creative,"""hyperframes-creative""",0,0,0,0,0,,false,,,false,,false,
+news-summary,"""news-summary""",0,0,0,122,0,,false,,,true,,false,typesafe/jev-1.13
+azure-compute,"""azure-compute""",0,0,0,2,0,,false,,,true,,false,typesafe/jev-1.13
+imap-smtp-email,"""imap-smtp-email""",0,0,0,0,0,,false,,,false,,false,

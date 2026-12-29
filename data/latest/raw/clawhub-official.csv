@@ -6,6 +6,7 @@ id,title,version,featured,publisher,trust
 @aliyun/alibabacloud-das-tools,alibabacloud-das-tools,0.1.0,false,aliyun,official
 @aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
 @aliyun/alibabacloud-ecs-app-deploy-and-site-build,alibabacloud-ecs-app-deploy-and-site-build,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-ecs-diagnose-and-repair,alibabacloud-ecs-diagnose-and-repair,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-edr-alert-trace-openapi,alibabacloud-edr-alert-trace-openapi,0.1.1,false,aliyun,official
 @aliyun/alibabacloud-ehpc-cli-onboarding,alibabacloud-ehpc-cli-onboarding,0.0.1-beta.1,false,aliyun,official
 @aliyun/alibabacloud-starops,alibabacloud-starops,0.0.1,false,aliyun,official
@@ -549,7 +550,6 @@ id,title,version,featured,publisher,trust
 @nvidia/vss-query-analytics,vss-query-analytics,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-search-archive,vss-search-archive,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-summarize-video,vss-summarize-video,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @opensea/opensea-marketplace,OpenSea Skill,2.42.39,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
