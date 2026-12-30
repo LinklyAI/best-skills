@@ -313,11 +313,13 @@ ch:dlazy-jimeng-t2i,2026-12-20
 ch:dlazy-kling-image-o1,2026-12-28
 ch:dlazy-kling-v3,2026-12-18
 ch:dlazy-pixverse-c1,2026-12-29
+ch:dlazy-seedream-5-0-lite,2026-12-30
 ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
 ch:dlazy-text-spoken-script,2026-12-16
 ch:dlazy-video-generate,2026-12-18
 ch:dlazy-vidu-audio-clone,2026-12-29
+ch:dlazy-viduq2-i2v,2026-12-30
 ch:dlazy-viduq2-t2i,2026-12-20
 ch:docker,2026-08-16
 ch:docker-compose,2026-08-16
@@ -2077,6 +2079,7 @@ sh:skill-creator-2,2026-12-28
 sh:skill-creator-agent,2026-10-24
 sh:skill-creator-king,2026-08-27
 sh:skill-douyin,2026-10-22
+sh:skill-free-obra-superpowers,2026-12-30
 sh:skill-free-op7418-humanizer-zh,2026-12-29
 sh:skill-improver,2026-09-28
 sh:skill-integrity-auditor,2026-08-16
@@ -2269,7 +2272,9 @@ sh:web-hot,2026-11-10
 sh:web-search,2026-10-01
 sh:web-tools-guide,2026-08-16
 sh:wechat,2026-11-17
+sh:wechat-account-articles,2026-12-30
 sh:wechat-ai-publisher,2026-08-16
+sh:wechat-article-detail,2026-12-30
 sh:wechat-article-extractor-skill,2026-08-16
 sh:wechat-article-pro,2026-08-16
 sh:wechat-article-pro-plus,2026-10-19
@@ -2280,6 +2285,7 @@ sh:wechat-article-typeset,2026-08-16
 sh:wechat-article-visual-pack,2026-10-30
 sh:wechat-article-visual-story,2026-10-18
 sh:wechat-article-writer,2026-10-29
+sh:wechat-articles-search,2026-12-30
 sh:wechat-channel-ad-audit,2026-11-25
 sh:wechat-channel-author-feed,2026-11-20
 sh:wechat-channel-finder,2026-11-18
@@ -2389,6 +2395,7 @@ sh:xueshulunwenyushenchaloudongsaomiao,2026-09-05
 sh:ydxc0511,2026-09-06
 sh:yjkj-self-improving-agent,2026-12-15
 sh:youtube-maxhub,2026-11-16
+sh:youtube-video-detail,2026-12-30
 sh:youtube-videos-search,2026-12-28
 sh:yq-ppt-master,2026-10-05
 sh:yt-dlp-download-skill,2026-10-03
@@ -2413,6 +2420,7 @@ sh:zhidudu-patent-competition,2026-11-29
 sh:zhidudu-patent-novelty,2026-11-20
 sh:zhidudu-technical-disclosure,2026-11-30
 sh:zhihu-articles-search,2026-12-29
+sh:zhihu-content-comments,2026-12-30
 sh:zhiliao-official-tender-assistant,2026-09-07
 sh:zhiming-comprehensive,2026-10-31
 sh:zhongcao-beauty-note-maker,2026-08-24

@@ -126,7 +126,7 @@ ch:blogwatcher,knowledge-management,0.48,0.69,0.02,0.03,0.02,,typesafe/jev-1.13-
 ch:blucli,life-service,0.57,0.7,0.03,0.03,0.02,,typesafe/jev-1.13-20260917,2026-10-13,418c460f50b7
 ch:bluebubbles,dev-programming,0.97,0.64,0.03,0.04,0.04,,typesafe/jev-1.13-20260917,2026-10-15,e0101e884aae
 ch:bluesky,content-creation,0.76,0.74,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,4bbbce006053
-ch:brainstorming,dev-programming,0.68,0.74,0.02,0.89,0.01,coercive,typesafe/jev-1.13-20260917,2026-09-23,7f060904c459
+ch:brainstorming,dev-programming,0.76,0.69,0.02,0.89,0.02,coercive,typesafe/jev-1.13-20260917,2026-12-30,0db8c36566ef
 ch:brainstorming-tazio,dev-programming,0.72,0.69,0.03,0.9,0.03,coercive,typesafe/jev-1.13-20260917,2026-09-23,cf3e0aa92af7
 ch:brave-api-search,knowledge-management,1,0.85,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-04,3143bad1fc85
 ch:brave-search,knowledge-management,1,0.85,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,61315472e792
@@ -156,7 +156,7 @@ ch:cfo,business-ops,0.72,0.71,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09
 ch:chargebee,business-ops,0.54,0.79,0.02,0.07,0.03,,typesafe/jev-1.13-20260917,2026-09-23,916afdea1a89
 ch:chart-image,data-analysis,0.98,0.78,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-11-11,443e04a85646
 ch:china-stock-analysis,data-analysis,0.87,0.69,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,a07e533a12a2
-ch:chinese-official-writing,office-efficiency,0.98,0.81,0.02,0.05,0.01,,typesafe/jev-1.13-20260917,2026-12-29,91c88bc16d45
+ch:chinese-official-writing,office-efficiency,0.99,0.82,0.03,0.1,0.02,,typesafe/jev-1.13-20260917,2026-12-30,106f93bf77a9
 ch:cinematic-script-writer,content-creation,0.98,0.74,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,1de10fdea3a3
 ch:claim-verifier,content-creation,0.68,0.77,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-10,a2c046b8e757
 ch:claude-code,dev-programming,0.57,0.81,0.02,0.05,0.03,,typesafe/jev-1.13-20260917,2026-10-08,a446cb17170e
@@ -175,7 +175,7 @@ ch:clawdhub,ai-agent,0.94,0.73,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-0
 ch:clawdvault,dev-programming,0.49,0.27,0.02,0.04,0.06,,typesafe/jev-1.13-20260917,2026-09-23,bc5c0a77fd04
 ch:clawflows,ai-agent,0.74,0.52,0.02,0.04,0.04,,typesafe/jev-1.13-20260917,2026-10-01,2d0e1a8064d7
 ch:clawops,ai-agent,0.97,0.5,0.02,0.04,0.03,,typesafe/jev-1.13-20260917,2026-09-23,bd3976a2b54d
-ch:clawquest-agent-mine-openclaw,,0.34,0.71,0.02,0.04,0.21,,typesafe/jev-1.13-20260917,2026-09-23,a4d739133f97
+ch:clawquest-agent-mine-openclaw,it-ops-security,0.61,0.67,0.02,0.04,0.13,,typesafe/jev-1.13-20260917,2026-12-30,f58625f41fa7
 ch:clawsec,it-ops-security,0.71,0.61,0.02,0.04,0.12,,typesafe/jev-1.13-20260917,2026-11-29,c09ec57db88a
 ch:clawsec-suite,it-ops-security,0.9,0.64,0.02,0.05,0.23,,typesafe/jev-1.13-20260917,2026-10-07,102d58f67b84
 ch:clawvault,ai-agent,1,0.67,0.02,0.04,0.03,,typesafe/jev-1.13-20260917,2026-10-02,f79e0bd6495f
@@ -210,7 +210,7 @@ ch:context-optimizer,ai-agent,0.87,0.66,0.02,0.05,0.02,,typesafe/jev-1.13-202609
 ch:context7,knowledge-management,0.87,0.76,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-30,8fd8b6854451
 ch:conventional-commits,dev-programming,1,0.81,0.02,0.05,0.01,,typesafe/jev-1.13-20260917,2026-09-26,0e009a334264
 ch:copywriter,content-creation,1,0.74,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-11-01,7d11004ce555
-ch:copywriting,content-creation,1,0.88,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-29,3f82f369f5ce
+ch:copywriting,content-creation,1,0.69,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-30,fa6a8e9203f0
 ch:cournot,data-analysis,0.66,0.4,0.03,0.04,0.07,,typesafe/jev-1.13-20260917,2026-11-06,2dbadf9ac0fb
 ch:crawl4ai-skill,knowledge-management,0.91,0.82,0.02,0.05,0.1,,typesafe/jev-1.13-20260917,2026-09-23,7c9ad4035cc5
 ch:creative-thought-partner,other,0.46,0.57,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,858f7f42d75d
@@ -235,7 +235,6 @@ ch:daily-digest,knowledge-management,0.71,0.78,0.03,0.04,0.02,,typesafe/jev-1.13
 ch:daily-news,knowledge-management,1,0.68,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,3d903293f5a6
 ch:daily-report,business-ops,0.99,0.7,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,a7e43c48dea2
 ch:daily-trending,knowledge-management,0.82,0.81,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,6683043fc77a
-ch:danube,ai-agent,0.9,0.6,0.02,0.06,0.03,,typesafe/jev-1.13-20260917,2026-10-24,f7362ca17430
 ch:data-analysis,data-analysis,1,0.73,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-09-23,4c82ec709b3f
 ch:data-analyst-pro,data-analysis,1,0.75,0.02,0.08,0.02,,typesafe/jev-1.13-20260917,2026-10-01,6789b786de59
 ch:database-operations,dev-programming,0.58,0.76,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-10-18,a0f9877ab3dd
@@ -278,11 +277,13 @@ ch:dlazy-jimeng-t2i,design-media,1,0.66,0.02,0.04,0.02,,typesafe/jev-1.13-202609
 ch:dlazy-kling-image-o1,design-media,1,0.66,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-28,e270c38459e7
 ch:dlazy-kling-v3,design-media,1,0.66,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-18,99e9c640d354
 ch:dlazy-pixverse-c1,design-media,1,0.44,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-29,281d2c0956b5
+ch:dlazy-seedream-5-0-lite,design-media,1,0.73,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-30,35176023187d
 ch:dlazy-suno-music,design-media,1,0.67,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-26,bc88474a86b7
 ch:dlazy-superres,design-media,1,0.79,0.02,0.03,0.01,,typesafe/jev-1.13-20260917,2026-12-24,c1f9e87b55d8
 ch:dlazy-text-spoken-script,content-creation,0.99,0.64,0.02,0.15,0.02,,typesafe/jev-1.13-20260917,2026-12-16,f2b905307366
 ch:dlazy-video-generate,design-media,1,0.83,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-12-18,132d4dce223c
 ch:dlazy-vidu-audio-clone,design-media,1,0.59,0.02,0.04,0.15,,typesafe/jev-1.13-20260917,2026-12-29,46ac9a5842a6
+ch:dlazy-viduq2-i2v,design-media,1,0.65,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-30,d4dc2bed5877
 ch:dlazy-viduq2-t2i,design-media,1,0.69,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-20,aebd130e2cd1
 ch:docker,it-ops-security,0.99,0.81,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,846dd5040dc3
 ch:docker-compose,it-ops-security,0.97,0.62,0.02,0.03,0.01,,typesafe/jev-1.13-20260917,2026-09-23,f8091d9ba846
@@ -370,7 +371,7 @@ ch:food-order,life-service,1,0.79,0.02,0.05,0.03,,typesafe/jev-1.13-20260917,202
 ch:free-ride,dev-programming,0.46,0.82,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-11-19,805be1639f16
 ch:frontend,dev-programming,1,0.53,0.02,0.03,0.01,,typesafe/jev-1.13-20260917,2026-11-19,8c16d856cedd
 ch:frontend-design-3,dev-programming,0.58,0.79,0.02,0.06,0.01,,typesafe/jev-1.13-20260917,2026-09-23,2a2bf4b25685
-ch:frontend-design-pro,design-media,0.79,0.85,0.02,0.06,0.01,,typesafe/jev-1.13-20260917,2026-09-23,23e449905cbf
+ch:frontend-design-pro,design-media,0.93,0.86,0.02,0.06,0.01,,typesafe/jev-1.13-20260917,2026-12-30,4dec0a2660f4
 ch:fundamental-stock-analysis,data-analysis,0.94,0.73,0.03,0.05,0.02,,typesafe/jev-1.13-20260917,2026-10-04,471049243224
 ch:g0atbot-tiktok-carousel,design-media,0.83,0.63,0.02,0.05,0.14,,typesafe/jev-1.13-20260917,2026-09-23,690418ebfd37
 ch:ga4-analytics,data-analysis,0.87,0.78,0.02,0.04,0.03,,typesafe/jev-1.13-20260917,2026-11-29,88eaebfdbf75
@@ -607,7 +608,7 @@ ch:ollama-local,ai-agent,0.71,0.8,0.03,0.05,0.02,,typesafe/jev-1.13-20260917,202
 ch:one-drive,office-efficiency,0.87,0.88,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-09-23,94cd5cea478e
 ch:onedrive-files,office-efficiency,0.94,0.86,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-09-23,aa4e2c876514
 ch:ontology,ai-agent,0.8,0.86,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,892d0c040f56
-ch:openai-image-gen,design-media,1,0.75,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,48e232d46532
+ch:openai-image-gen,design-media,1,0.74,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-12-30,ca34e8dfd9d1
 ch:openai-tts,design-media,0.98,0.83,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,6c032921f86e
 ch:openai-whisper,design-media,0.75,0.81,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,0844658dad36
 ch:openai-whisper-api,design-media,0.76,0.83,0.03,0.03,0.02,,typesafe/jev-1.13-20260917,2026-11-24,e2215e6af338
@@ -812,7 +813,7 @@ ch:stock-info-explorer,data-analysis,1,0.83,0.03,0.04,0.02,,typesafe/jev-1.13-20
 ch:stock-market-pro,data-analysis,1,0.88,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-09-23,f3e7694e9073
 ch:stock-monitor,data-analysis,0.95,0.75,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-14,dede52a4da18
 ch:stock-monitor-skill,data-analysis,0.98,0.52,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,ac1946295659
-ch:stock-price-query,data-analysis,0.93,0.83,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,f129ab779532
+ch:stock-price-query,data-analysis,0.93,0.8,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-30,378d13181937
 ch:stock-research-engine,data-analysis,0.64,0.79,0.02,0.08,0.02,,typesafe/jev-1.13-20260917,2026-10-29,629cbc16f24e
 ch:stock-watcher,data-analysis,0.98,0.8,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,fc02b26c8b3a
 ch:stocks,data-analysis,0.98,0.74,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-11-06,370645bf7125
@@ -867,7 +868,6 @@ ch:todoist,office-efficiency,1,0.75,0.02,0.03,0.01,,typesafe/jev-1.13-20260917,2
 ch:todoist-api,office-efficiency,0.95,0.89,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,876f45523d35
 ch:token-optimizer,ai-agent,0.55,0.32,0.02,0.13,0.06,,typesafe/jev-1.13-20260917,2026-11-02,9302c8ac5036
 ch:topic-monitor,knowledge-management,0.83,0.63,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-02,4f4eb001fefe
-ch:torchmarket,professional,0.5,0.21,0.02,0.05,0.06,,typesafe/jev-1.13-20260917,2026-09-23,0646f3abb606
 ch:trading,data-analysis,0.86,0.54,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,a74fabff5b44
 ch:trading-coach,data-analysis,0.96,0.75,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,5deb84b053f9
 ch:transcript,knowledge-management,0.63,0.66,0.03,0.19,0.05,,typesafe/jev-1.13-20260917,2026-09-23,01315b279f85
@@ -1212,7 +1212,6 @@ sh:excerpo,knowledge-management,1,0.65,0.02,0.04,0.02,,typesafe/jev-1.13-2026091
 sh:expert-team,data-analysis,0.99,0.86,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-12-09,81c944f2f63f
 sh:explosive-cover-generator-gzh,design-media,1,0.68,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,7af695dfb757
 sh:fanqiexiaoshuoxiezuo,content-creation,1,0.81,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-09-23,241d065ee81a
-sh:fengyupentest,it-ops-security,0.98,0.71,0.02,0.05,0.2,,typesafe/jev-1.13-20260917,2026-09-23,cd172a026aac
 sh:find-cnki-literature,knowledge-management,0.51,0.73,0.03,0.07,0.02,,typesafe/jev-1.13-20260917,2026-11-08,839d1a6dc6a6
 sh:find-skill,ai-agent,0.93,0.55,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-24,9cb96b3b4dcc
 sh:find-skill-skillhub,knowledge-management,0.49,0.85,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,f21b8311621f
@@ -1251,7 +1250,7 @@ sh:gongwen-writting-2,office-efficiency,0.87,0.49,0.02,0.07,0.03,,typesafe/jev-1
 sh:gongwenformat-pro,office-efficiency,1,0.8,0.02,0.28,0.01,,typesafe/jev-1.13-20260917,2026-09-23,42f84a077b9f
 sh:gongwenxiezuo,office-efficiency,0.68,0.74,0.02,0.03,0.01,,typesafe/jev-1.13-20260917,2026-09-23,7655248353f7
 sh:gov-document-typesetting,office-efficiency,1,0.84,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,a14a77a0f8cf
-sh:gov-report-writing,office-efficiency,0.78,0.82,0.02,0.05,0.01,,typesafe/jev-1.13-20260917,2026-12-23,169739899849
+sh:gov-report-writing,office-efficiency,0.84,0.84,0.02,0.07,0.02,,typesafe/jev-1.13-20260917,2026-12-30,174cd8c23286
 sh:govwriter-pro,office-efficiency,0.61,0.8,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,0a2cdaf75c85
 sh:gpt-image-2-5-studio,design-media,1,0.66,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-22,89432660ab60
 sh:gpt-image2-pro,design-media,1,0.69,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-09-23,f7e38061188e
@@ -1548,6 +1547,7 @@ sh:skill-creater,ai-agent,0.98,0.76,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2
 sh:skill-creator,ai-agent,0.75,0.62,0.02,0.07,0.04,,typesafe/jev-1.13-20260917,2026-10-21,e110ec256ed7
 sh:skill-creator-2,ai-agent,0.99,0.77,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-28,8bb60bc2486b
 sh:skill-creator-agent,ai-agent,1,0.78,0.03,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-24,d972f5956959
+sh:skill-free-obra-superpowers,dev-programming,0.95,0.74,0.02,0.06,0.02,,typesafe/jev-1.13-20260917,2026-12-30,a1b9996ee80d
 sh:skill-free-op7418-humanizer-zh,content-creation,0.94,0.73,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-29,02c8b12e62d6
 sh:skill-improver,ai-agent,0.97,0.76,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-28,eea20a3b9881
 sh:skill-integrity-auditor,ai-agent,0.76,0.49,0.02,0.45,0.02,,typesafe/jev-1.13-20260917,2026-09-23,83acec269e08
@@ -1640,10 +1640,10 @@ sh:video-clip-assistant,design-media,1,0.75,0.02,0.04,0.01,,typesafe/jev-1.13-20
 sh:video-generation,design-media,1,0.79,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-09-23,7b41291defc2
 sh:video-generation-studio,design-media,1,0.75,0.02,0.05,0.01,,typesafe/jev-1.13-20260917,2026-11-02,7f9c69a75748
 sh:video-generator-seedance,design-media,1,0.84,0.02,0.03,0.02,,typesafe/jev-1.13-20260917,2026-10-14,d951af1b0da3
-sh:video-script-dissect,content-creation,0.82,0.82,0.02,0.04,0.03,,typesafe/jev-1.13-20260917,2026-12-27,423543e6101f
+sh:video-script-dissect,content-creation,0.81,0.81,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-12-30,9e453fe3ef4b
 sh:video-to-text-api,content-creation,0.57,0.78,0.02,0.08,0.02,,typesafe/jev-1.13-20260917,2026-12-14,9f6d4bb87a32
 sh:viral-video-teardown-remake,content-creation,0.77,0.79,0.02,0.06,0.1,,typesafe/jev-1.13-20260917,2026-11-29,63c8c32b91c1
-sh:visual-creation,design-media,1,0.61,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-11-13,0c02f1751549
+sh:visual-creation,design-media,1,0.85,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-30,763c9f738d48
 sh:voice-clone-series-studio,design-media,0.99,0.49,0.02,0.04,0.04,,typesafe/jev-1.13-20260917,2026-10-10,08f81a4c3a58
 sh:voice-cloning-studio,design-media,1,0.54,0.02,0.04,0.04,,typesafe/jev-1.13-20260917,2026-09-23,a6f53a51ed69
 sh:voiceover-narration-studio,design-media,1,0.6,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-29,fa468872e8f9
@@ -1667,13 +1667,16 @@ sh:web-hot,knowledge-management,0.87,0.77,0.02,0.03,0.02,,typesafe/jev-1.13-2026
 sh:web-search,office-efficiency,0.55,0.54,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-01,7a5a3aba141b
 sh:web-tools-guide,knowledge-management,0.49,0.84,0.03,0.78,0.03,,typesafe/jev-1.13-20260917,2026-09-23,85d984ae4bd8
 sh:wechat,it-ops-security,0.45,0.49,0.02,0.04,0.1,,typesafe/jev-1.13-20260917,2026-12-27,433a9564a0d3
+sh:wechat-account-articles,data-analysis,0.42,0.84,0.03,0.05,0.05,,typesafe/jev-1.13-20260917,2026-12-30,0157a70d9824
 sh:wechat-ai-publisher,content-creation,1,0.85,0.02,0.06,0.04,,typesafe/jev-1.13-20260917,2026-09-29,50f89d5ab160
+sh:wechat-article-detail,knowledge-management,0.99,0.85,0.04,0.05,0.05,,typesafe/jev-1.13-20260917,2026-12-30,f75f4b678320
 sh:wechat-article-extractor-skill,knowledge-management,0.67,0.8,0.02,0.04,0.04,,typesafe/jev-1.13-20260917,2026-09-23,b09653f28c0d
 sh:wechat-article-pro-plus,content-creation,1,0.83,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-11-22,00bd6fcbb10c
 sh:wechat-article-spider,dev-programming,0.63,0.65,0.03,0.03,0.18,,typesafe/jev-1.13-20260917,2026-09-23,82ff38644bf8
 sh:wechat-article-typeset,content-creation,0.89,0.6,0.03,0.04,0.01,,typesafe/jev-1.13-20260917,2026-09-23,c5871e3784ee
 sh:wechat-article-visual-pack,design-media,1,0.6,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-10-30,9005096bcc12
 sh:wechat-article-visual-story,content-creation,0.99,0.76,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-22,809eb48c47e9
+sh:wechat-articles-search,knowledge-management,0.99,0.85,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-30,65599910b0a9
 sh:wechat-channels-cover-maker,design-media,1,0.68,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-10-22,8e91d26f3882
 sh:wechat-channels-posts,data-analysis,0.54,0.85,0.02,0.05,0.07,,typesafe/jev-1.13-20260917,2026-12-29,41b8753cbea4
 sh:wechat-channels-product-video,design-media,0.99,0.64,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-10-22,d6ac181a3753
@@ -1741,6 +1744,7 @@ sh:xuanzang-skill,ai-agent,0.79,0.64,0.02,0.08,0.36,,typesafe/jev-1.13-20260917,
 sh:ydxc0511,office-efficiency,0.47,0.83,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-12-27,5a0e1be00c73
 sh:yjkj-self-improving-agent,ai-agent,1,0.77,0.02,0.05,0.02,,typesafe/jev-1.13-20260917,2026-12-15,c6a2cf55d69a
 sh:youtube-maxhub,data-analysis,0.98,0.86,0.02,0.11,0.05,,typesafe/jev-1.13-20260917,2026-12-26,79414cdf8e50
+sh:youtube-video-detail,knowledge-management,0.83,0.83,0.02,0.05,0.03,,typesafe/jev-1.13-20260917,2026-12-30,e68c1f1ec1b8
 sh:youtube-videos-search,knowledge-management,1,0.86,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-28,06b7405d1972
 sh:yq-ppt-master,office-efficiency,0.96,0.76,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-10-05,83a2a31f3e6d
 sh:yt-dlp-download-skill,design-media,0.66,0.83,0.03,0.04,0.09,,typesafe/jev-1.13-20260917,2026-10-03,074e078cc765
@@ -1760,6 +1764,7 @@ sh:zhidudu-patent-competition,data-analysis,0.65,0.6,0.02,0.06,0.04,,typesafe/je
 sh:zhidudu-patent-novelty,professional,0.93,0.68,0.02,0.05,0.05,,typesafe/jev-1.13-20260917,2026-11-20,1ceea437c221
 sh:zhidudu-technical-disclosure,professional,0.49,0.55,0.02,0.05,0.04,,typesafe/jev-1.13-20260917,2026-11-30,3f3cf476b06b
 sh:zhihu-articles-search,knowledge-management,1,0.87,0.02,0.04,0.02,,typesafe/jev-1.13-20260917,2026-12-29,df722a4765f6
+sh:zhihu-content-comments,data-analysis,0.61,0.87,0.02,0.05,0.06,,typesafe/jev-1.13-20260917,2026-12-30,8a3dac8b5352
 sh:zhiming-comprehensive,life-service,0.97,0.6,0.02,0.04,0.03,,typesafe/jev-1.13-20260917,2026-10-31,be95ee32b03d
 sh:zhongcao-carousel-maker,design-media,0.64,0.78,0.02,0.05,0.03,,typesafe/jev-1.13-20260917,2026-10-10,3728370810d1
 sh:zhongcao-cover-maker,design-media,1,0.64,0.02,0.04,0.01,,typesafe/jev-1.13-20260917,2026-10-22,66d81726aaa4

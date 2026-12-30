@@ -3,6 +3,7 @@ id,title,version,featured,publisher,trust
 @alipay/alipay-authenticate-wallet,alipay-authenticate-wallet,1.0.11-beta.1,false,alipay,official
 @alipay/alipay-payment-skill,alipay-payment-skill,0.0.1,false,alipay,official
 @aliyun/alibabacloud-ack-agent,alibabacloud-ack-agent,0.1.1,false,aliyun,official
+@aliyun/alibabacloud-cdn-high-frequency-issues,alibabacloud-cdn-high-frequency-issues,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-das-tools,alibabacloud-das-tools,0.1.0,false,aliyun,official
 @aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
 @aliyun/alibabacloud-ecs-app-deploy-and-site-build,alibabacloud-ecs-app-deploy-and-site-build,0.0.1,false,aliyun,official
@@ -550,6 +551,8 @@ id,title,version,featured,publisher,trust
 @nvidia/vss-query-analytics,vss-query-analytics,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-search-archive,vss-search-archive,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-summarize-video,vss-summarize-video,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
+@nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
+@nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @opensea/opensea-marketplace,OpenSea Skill,2.42.39,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
@@ -668,7 +671,6 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-boot-and-login-repair,alibabacloud-ecs-boot-and-login-repair,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-code-deploy,alibabacloud-ecs-code-deploy,1.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-compliance-and-filing-docs,alibabacloud-ecs-compliance-and-filing-docs,0.0.2,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-diagnose,alibabacloud-ecs-diagnose,0.0.6-beta.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-image,Alibabacloud Ecs Disaster Recovery Image,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disaster-recovery-snapshot,Alibabacloud Ecs Disaster Recovery Snapshot,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-disk-io-and-data-protection,alibabacloud-ecs-disk-io-and-data-protection,0.0.1,false,sdk-team,official
@@ -677,7 +679,6 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-health-inspection,Alibabacloud Ecs Health Inspection,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-install-extension,Alibabacloud Ecs Install Extension,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-instance-recommend,alibabacloud-ecs-instance-recommend,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-linux-os-troubleshooting,alibabacloud-ecs-linux-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-memory-oom-remediation,alibabacloud-ecs-memory-oom-remediation,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-os-config-and-lifecycle,alibabacloud-ecs-os-config-and-lifecycle,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-patch-management,Alibabacloud Ecs Patch Management,0.0.2,false,sdk-team,official
@@ -688,7 +689,6 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-ecs-server-migration-on-cloud,alibabacloud-ecs-server-migration-on-cloud,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-snapshot-and-backup,alibabacloud-ecs-snapshot-and-backup,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-ecs-vpc-publicnetwork-troubleshoot,alibabacloud-ecs-vpc-publicnetwork-troubleshoot,0.0.3,false,sdk-team,official
-@sdk-team/alibabacloud-ecs-windows-os-troubleshooting,alibabacloud-ecs-windows-os-troubleshooting,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-ehpc-instant-job-skill,Alibabacloud Ehpc Instant Job Skill,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-elasticsearch-agentic-es-guide,alibabacloud-elasticsearch-agentic-es-guide,0.0.1-beta.1,false,sdk-team,official
 @sdk-team/alibabacloud-elasticsearch-instance-diagnose,Alibabacloud Elasticsearch Instance Diagnose,0.0.1,false,sdk-team,official
@@ -882,7 +882,7 @@ id,title,version,featured,publisher,trust
 @sdk-team/alibabacloud-sls-query,Alibabacloud Sls Query,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sls-sdk-guidance,Alibabacloud Sls Sdk Guidance,0.0.1,false,sdk-team,official
 @sdk-team/alibabacloud-smartag-pilot,Alibabacloud Smartag Pilot,0.0.1,false,sdk-team,official
-@sdk-team/alibabacloud-smc-migration,alibabacloud-smc-migration,1.1.143,false,sdk-team,official
+@sdk-team/alibabacloud-smc-migration,alibabacloud-smc-migration,1.1.147,false,sdk-team,official
 @sdk-team/alibabacloud-sms-send-short-message,alibabacloud-sms-send-short-message,0.0.3,false,sdk-team,official
 @sdk-team/alibabacloud-solution-deploy,Alibabacloud Solution Deploy,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-sre-toolkit,Alibabacloud Sre Toolkit,0.0.1,false,sdk-team,official
