@@ -312,7 +312,9 @@ ch:dlazy-jimeng-i2v-first-tail,2026-12-24
 ch:dlazy-jimeng-t2i,2026-12-20
 ch:dlazy-kling-image-o1,2026-12-28
 ch:dlazy-kling-v3,2026-12-18
+ch:dlazy-kling-v3-omni,2026-12-31
 ch:dlazy-pixverse-c1,2026-12-29
+ch:dlazy-seedance-2-0,2026-12-31
 ch:dlazy-seedream-5-0-lite,2026-12-30
 ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
@@ -1145,11 +1147,13 @@ sh:ah-detail-me,2026-12-18
 sh:ah-stats,2026-11-12
 sh:ah-stats-me,2026-12-16
 sh:ai-audiobook-narration,2026-08-21
+sh:ai-auto-testing,2026-12-31
 sh:ai-bid-enterprise-customization,2026-11-24
 sh:ai-bid-saas-private-deployment,2026-11-24
 sh:ai-calls-china-phone,2026-09-03
 sh:ai-comic-drama-shot-maker,2026-10-25
 sh:ai-courseware-maker,2026-10-16
+sh:ai-flavor-checker,2026-12-31
 sh:ai-government-platform-construction-tender,2026-12-08
 sh:ai-headshot-studio,2026-10-31
 sh:ai-image-generation-studio,2026-09-11
@@ -1253,6 +1257,7 @@ sh:biaoshu-writer-smart-pro,2026-09-08
 sh:biaoshu-writer-swift,2026-09-11
 sh:biaoshuzhizuoshengchengshenchachachong,2026-09-03
 sh:bid-agent-data-interface-v2,2026-08-27
+sh:bid-assurance-matrix,2026-12-31
 sh:bid-bigdata-ai-search-qianlima,2026-08-18
 sh:bid-business-intelligence-assistant,2026-08-18
 sh:bid-calendar,2026-12-06
@@ -1303,6 +1308,7 @@ sh:chain-enterprise-bid-ai-generato,2026-08-18
 sh:change-guard,2026-11-20
 sh:chengxin,2026-09-15
 sh:chengzi-jingpinke-html,2026-10-31
+sh:cheso,2026-12-31
 sh:china-demand-mining,2026-08-16
 sh:chinese-novelist-skill,2026-08-16
 sh:chinese-official-writing,2026-08-16
@@ -1425,6 +1431,7 @@ sh:eastmoney-tools,2026-10-10
 sh:ecc-discipline,2026-12-12
 sh:ecommerce-copywriter,2026-08-16
 sh:ecommerce-detail-module-studio,2026-11-02
+sh:ecommerce-listing-image-kit,2026-12-31
 sh:ecommerce-listing-image-set,2026-08-21
 sh:ecommerce-price-comparison,2026-08-16
 sh:ecommerce-product-assets,2026-10-26
@@ -1522,6 +1529,7 @@ sh:gongwenxiezuo,2026-09-02
 sh:goods-procurement-bid-analysis-shibo,2026-08-18
 sh:goods-procurement-bid-analysis-shibo-aliyun,2026-08-18
 sh:gov-document-typesetting,2026-08-16
+sh:gov-document-workflow,2026-12-31
 sh:gov-report-writing,2026-09-23
 sh:govwriter-pro,2026-08-16
 sh:gpt-image-2-5-studio,2026-09-14
@@ -1771,6 +1779,7 @@ sh:mglc-wx-video-decomposer,2026-09-04
 sh:micro-lesson-maker,2026-10-16
 sh:microsoft-playwright-cli,2026-10-04
 sh:mindmap-generator-plus,2026-10-05
+sh:mindmap-workflow,2026-12-31
 sh:mineru,2026-08-29
 sh:miniapp-single-canvas-ui-group-generator-showapi,2026-09-29
 sh:minimax-h3-ai-video,2026-09-21
@@ -1836,6 +1845,7 @@ sh:paddleocr-text-recognition,2026-08-16
 sh:paid-course-producer,2026-11-14
 sh:paper-checker,2026-10-15
 sh:paper-deweight-fd,2026-09-05
+sh:paper-figure-audit,2026-12-31
 sh:paper-polisher-pro,2026-10-15
 sh:paper-polisherskill,2026-08-21
 sh:paperdown,2026-08-16
@@ -1886,6 +1896,8 @@ sh:pgy-note-search,2026-11-10
 sh:pgy-note-search-me,2026-12-20
 sh:photo-singing-video,2026-08-19
 sh:photovoltaic-project-procurement-radar-curated,2026-12-08
+sh:php-api-security-audit,2026-12-31
+sh:php-check,2026-12-31
 sh:pii-redact,2026-10-14
 sh:playwright-cli-openclaw,2026-08-16
 sh:playwright-cli-skills,2026-10-02
@@ -2185,6 +2197,7 @@ sh:tesseract-ocr,2026-08-16
 sh:test-patterns,2026-08-16
 sh:test2213,2026-10-07
 sh:testcase-generator,2026-10-06
+sh:thesis-full-workflow,2026-12-31
 sh:thesis-tutor,2026-08-16
 sh:thesis-writing-companion,2026-08-26
 sh:thesis-writing-gb2025,2026-12-29
@@ -2213,6 +2226,7 @@ sh:travel-cn,2026-08-16
 sh:travelassistant,2026-10-04
 sh:tshirt-design-showapi,2026-09-12
 sh:tt-harvest,2026-12-01
+sh:tt-harvest-pay,2026-12-31
 sh:tt-hot,2026-11-16
 sh:tt-hot-me,2026-12-16
 sh:tubescribe,2026-08-16
@@ -2224,6 +2238,8 @@ sh:ui-design-guide,2026-08-16
 sh:ui-new,2026-08-16
 sh:unclecheng-reduce-ai-perception,2026-08-16
 sh:unclecheng-reduce-ai-perception-v2,2026-08-16
+sh:uniapp-check,2026-12-31
+sh:uniapp-thinkphp-schema-to-crud,2026-12-31
 sh:universal-file-converter,2026-12-25
 sh:used-car-walkaround,2026-11-22
 sh:valuation-analysis,2026-08-16
@@ -2324,6 +2340,7 @@ sh:wedding-invitation-generation-showapi,2026-09-14
 sh:weibo,2026-11-17
 sh:weibo-engine,2026-12-02
 sh:weibo-post-comments,2026-12-28
+sh:weibo-trend-pay,2026-12-31
 sh:weixin-article-writer,2026-08-16
 sh:weixin-docs,2026-12-08
 sh:weixingongzhonghaochuangzuo,2026-09-09

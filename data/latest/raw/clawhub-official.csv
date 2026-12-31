@@ -8,9 +8,14 @@ id,title,version,featured,publisher,trust
 @aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
 @aliyun/alibabacloud-ecs-app-deploy-and-site-build,alibabacloud-ecs-app-deploy-and-site-build,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-ecs-diagnose-and-repair,alibabacloud-ecs-diagnose-and-repair,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-ecs-guestos-ops,alibabacloud-ecs-guestos-ops,1.0.0,false,aliyun,official
 @aliyun/alibabacloud-edr-alert-trace-openapi,alibabacloud-edr-alert-trace-openapi,0.1.1,false,aliyun,official
 @aliyun/alibabacloud-ehpc-cli-onboarding,alibabacloud-ehpc-cli-onboarding,0.0.1-beta.1,false,aliyun,official
+@aliyun/alibabacloud-sas-high-frequency-issues,alibabacloud-sas-high-frequency-issues,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-starops,alibabacloud-starops,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-swas-billing-and-lifecycle,alibabacloud-swas-billing-and-lifecycle,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-swas-connect-and-performance,alibabacloud-swas-connect-and-performance,0.0.1,false,aliyun,official
+@aliyun/alibabacloud-swas-instance-and-site-operations,alibabacloud-swas-instance-and-site-operations,0.0.1,false,aliyun,official
 @ant-intl/antom-integration,antom-integration,1.0.0,false,ant-intl,official
 @ant-intl/skill-alipayplus-ai-integration,skill-alipayplus-integration,1.0.1,false,ant-intl,official
 @antgroup/zeecu-device-skill,zeecu-device-skill,1.0.2,false,antgroup,official
@@ -387,9 +392,7 @@ id,title,version,featured,publisher,trust
 @nvidia/nemo-fabric-build-adapter,NVIDIA NeMo Fabric Adapter Builder,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-fabric-integrate,nemo-fabric-integrate,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-gym-reward-profiling,NeMo Gym Reward Profiling,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-mbridge-perf-activation-recompute,nemo-mbridge-perf-activation-recompute,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-perf-megatron-fsdp,nemo-mbridge-perf-megatron-fsdp,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/nemo-mbridge-perf-sequence-packing,nemo-mbridge-perf-sequence-packing,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-mbridge-recipe-recommender,nemo-mbridge-recipe-recommender,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-get-started,nemo-relay-get-started,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nemo-relay-install,nemo-relay-install,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -437,7 +440,6 @@ id,title,version,featured,publisher,trust
 @nvidia/nvshmem-select-remote-transport,nvshmem-select-remote-transport,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nvshmem-troubleshoot-and-report-bugs,nvshmem-troubleshoot-and-report-bugs,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/nvshmem-tune-performance,nvshmem-tune-performance,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/omniverse-cad-to-simready,CAD to SimReady,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/omniverse-content-services,omniverse-content-services,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/omniverse-realtime-viewer,omniverse-realtime-viewer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/omniverse-usd-performance-tuning,USD Performance Tuning,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -551,8 +553,6 @@ id,title,version,featured,publisher,trust
 @nvidia/vss-query-analytics,vss-query-analytics,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-search-archive,vss-search-archive,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-summarize-video,vss-summarize-video,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/warp-compile-time-optimizer,warp-compile-time-optimizer,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/warp-debug-gradients,warp-debug-gradients,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @opensea/opensea-marketplace,OpenSea Skill,2.42.39,false,opensea,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
