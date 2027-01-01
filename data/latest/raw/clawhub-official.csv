@@ -3,6 +3,7 @@ id,title,version,featured,publisher,trust
 @alipay/alipay-authenticate-wallet,alipay-authenticate-wallet,1.0.11-beta.1,false,alipay,official
 @alipay/alipay-payment-skill,alipay-payment-skill,0.0.1,false,alipay,official
 @aliyun/alibabacloud-ack-agent,alibabacloud-ack-agent,0.1.1,false,aliyun,official
+@aliyun/alibabacloud-cadt-manage,alibabacloud-cadt-manage,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-cdn-high-frequency-issues,alibabacloud-cdn-high-frequency-issues,0.0.1,false,aliyun,official
 @aliyun/alibabacloud-das-tools,alibabacloud-das-tools,0.1.0,false,aliyun,official
 @aliyun/alibabacloud-db-allowlist-audit,alibabacloud-db-allowlist-audit,0.0.2,false,aliyun,official
@@ -190,8 +191,6 @@ id,title,version,featured,publisher,trust
 @mvanhorn/xai,xAI,1.3.1,false,mvanhorn,official
 @nvidia/accelerated-computing-cudf,accelerated-computing-cudf,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/ambient-healthcare-agent-with-nemotron-voice-agent,ambient-healthcare-agent-with-nemotron-voice-agent,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/amc-run-rtsp-calibration,amc-run-rtsp-calibration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
-@nvidia/amc-run-sample-calibration,amc-run-sample-calibration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/amc-run-video-calibration,amc-run-video-calibration,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/bioir-bench-perf-oss,bench-perf-oss,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/bioir-make-data-pipeline,make-data-pipeline,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
@@ -554,6 +553,7 @@ id,title,version,featured,publisher,trust
 @nvidia/vss-search-archive,vss-search-archive,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @nvidia/vss-summarize-video,vss-summarize-video,f889e8524935fc52c1a6cd91b600c42d536fdde7,false,nvidia,official
 @opensea/opensea-marketplace,OpenSea Skill,2.42.39,false,opensea,official
+@openviking/literature-library,literature-library,0.1.0,false,openviking,official
 @sdk-team/alibabacloud-ack-cli,alibabacloud-ack-cli,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-actiontrail-diagnosis,alibabacloud-actiontrail-diagnosis,0.0.2,false,sdk-team,official
 @sdk-team/alibabacloud-aes-ack-pod-performance-profiling,Alibabacloud Aes Ack Pod Performance Profiling,0.0.1,false,sdk-team,official

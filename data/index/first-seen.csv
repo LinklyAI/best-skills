@@ -315,10 +315,13 @@ ch:dlazy-kling-v3,2026-12-18
 ch:dlazy-kling-v3-omni,2026-12-31
 ch:dlazy-pixverse-c1,2026-12-29
 ch:dlazy-seedance-2-0,2026-12-31
+ch:dlazy-seedream-4-5,2027-01-01
 ch:dlazy-seedream-5-0-lite,2026-12-30
 ch:dlazy-suno-music,2026-12-26
 ch:dlazy-superres,2026-12-24
 ch:dlazy-text-spoken-script,2026-12-16
+ch:dlazy-veo-3-1,2027-01-01
+ch:dlazy-veo-3-1-fast,2027-01-01
 ch:dlazy-video-generate,2026-12-18
 ch:dlazy-vidu-audio-clone,2026-12-29
 ch:dlazy-viduq2-i2v,2026-12-30
@@ -1855,6 +1858,7 @@ sh:parent-line-learning-difficulty,2026-12-11
 sh:parenting-expert,2026-09-17
 sh:parenting-expert-one,2026-12-23
 sh:patent-application-review,2026-12-08
+sh:patent-claim-chart,2027-01-01
 sh:patent-disclosure-i,2026-10-27
 sh:patent-disclosure-skill,2026-08-16
 sh:patent-drafting-cn,2026-08-16
