@@ -46,25 +46,25 @@
 
 <!-- RANKINGS:START -->
 
-> 마지막 업데이트: **2027-01-01** (UTC) · 각 목록의 Top 10 미리 보기 — 전체 Top 100은 CSV에서 확인하세요.
+> 마지막 업데이트: **2027-01-02** (UTC) · 각 목록의 Top 10 미리 보기 — 전체 Top 100은 CSV에서 확인하세요.
 
 <details open>
 <summary><b>🏆 Best 100 (설치 가치 점수)</b></summary>
 
 | # | Skill | 공급자 | WIS | 커버리지 |
 | --- | --- | --- | --- | --- |
-| 1 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 80.6 | C |
-| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | [vercel-labs](https://www.skills.sh/vercel-labs) | 78.7 | C |
-| 3 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 77.2 | C |
-| 4 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | [vercel-labs](https://www.skills.sh/vercel-labs) | 71.6 | C |
-| 5 | [vercel-react-best-practices](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | [vercel-labs](https://www.skills.sh/vercel-labs) | 70.9 | C |
-| 6 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | [remotion-dev](https://www.skills.sh/remotion-dev) | 69.5 | C |
+| 1 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | [vercel-labs](https://www.skills.sh/vercel-labs) | 78.8 | C |
+| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | [vercel-labs](https://www.skills.sh/vercel-labs) | 73.9 | C |
+| 3 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | [vercel-labs](https://www.skills.sh/vercel-labs) | 72.5 | C |
+| 4 | [vercel-react-best-practices](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | [vercel-labs](https://www.skills.sh/vercel-labs) | 72.1 | C |
+| 5 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | [remotion-dev](https://www.skills.sh/remotion-dev) | 70.4 | C |
+| 6 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | [anthropics](https://www.skills.sh/anthropics) | 69.4 | C |
 | 7 | [microsoft-foundry](https://www.skills.sh/microsoft/azure-skills/microsoft-foundry) +26 | [microsoft](https://www.skills.sh/microsoft) | 66.7 | C |
-| 8 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) +3 | [mattpocock](https://www.skills.sh/mattpocock) | 65.7 | C |
-| 9 | [supabase-postgres-best-practices](https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices) | [supabase](https://www.skills.sh/supabase) | 61.7 | C |
-| 10 | [triage](https://www.skills.sh/mattpocock/skills/triage) +7 | [mattpocock](https://www.skills.sh/mattpocock) | 61.5 | C |
+| 8 | [supabase-postgres-best-practices](https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices) | [supabase](https://www.skills.sh/supabase) | 61.7 | C |
+| 9 | [triage](https://www.skills.sh/mattpocock/skills/triage) +7 | [mattpocock](https://www.skills.sh/mattpocock) | 61.5 | C |
+| 10 | [vercel-composition-patterns](https://www.skills.sh/vercel-labs/agent-skills/vercel-composition-patterns) | [vercel-labs](https://www.skills.sh/vercel-labs) | 61.4 | C |
 
-➡️ 전체 목록: [best-100.csv](../data/2027-01-01/rankings/best-100.csv)
+➡️ 전체 목록: [best-100.csv](../data/2027-01-02/rankings/best-100.csv)
 
 </details>
 
@@ -73,18 +73,18 @@
 
 | # | Skill | skills.sh | ClawHub | SkillHub 중국 |
 | --- | --- | --- | --- | --- |
-| 1 | cic | — | — | 3,497,647 |
-| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,962,772 | — | — |
-| 3 | tencent-docs | — | — | 3,450,183 |
-| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,288,357 | — | — |
-| 5 | parenting-expert | — | — | 2,782,582 |
-| 6 | lingyi-wx-video-decomposer-plus | — | — | 2,656,708 |
-| 7 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 2,108,693 | — | — |
-| 8 | [self-improving-agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | — | 502,351 | 2,088,958 |
-| 9 | ima-skills | — | — | 2,612,455 |
-| 10 | beatra | — | — | 2,592,307 |
+| 1 | cic | — | — | 3,552,977 |
+| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,971,372 | — | — |
+| 3 | tencent-docs | — | — | 3,467,648 |
+| 4 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,291,002 | — | — |
+| 5 | parenting-expert | — | — | 2,786,503 |
+| 6 | lingyi-wx-video-decomposer-plus | — | — | 2,666,194 |
+| 7 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 2,116,524 | — | — |
+| 8 | [self-improving-agent](https://clawhub.ai/pskoett/skills/self-improving-agent) | — | 502,520 | 2,097,719 |
+| 9 | ima-skills | — | — | 2,638,748 |
+| 10 | beatra | — | — | 2,612,073 |
 
-➡️ 전체 목록: [top-installs.csv](../data/2027-01-01/rankings/top-installs.csv)
+➡️ 전체 목록: [top-installs.csv](../data/2027-01-02/rankings/top-installs.csv)
 
 </details>
 
@@ -93,18 +93,18 @@
 
 | # | Skill | 설치 수 | 주간 Δ% |
 | --- | --- | --- | --- |
-| 1 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,962,772 | -52.1 |
-| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,288,357 | -24.7 |
-| 3 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 2,108,693 | -5.6 |
-| 4 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | 1,791,721 | -20.2 |
-| 5 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) +3 | 1,512,344 | -26.3 |
-| 6 | [improve-codebase-architecture](https://www.skills.sh/mattpocock/skills/improve-codebase-architecture) +12 | 1,432,075 | -25.1 |
-| 7 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 1,318,543 | -19 |
-| 8 | [triage](https://www.skills.sh/mattpocock/skills/triage) +7 | 1,219,655 | -24.9 |
-| 9 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | 1,210,539 | -10.8 |
-| 10 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | 1,039,266 | -17.9 |
+| 1 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 4,971,372 | -52.1 |
+| 2 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 2,291,002 | -24.7 |
+| 3 | [hyperframes-cli](https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli) +5 | 2,116,524 | -5.6 |
+| 4 | [grill-me](https://www.skills.sh/mattpocock/skills/grill-me) +1 | 1,794,858 | -20.2 |
+| 5 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) +3 | 1,514,344 | -26.3 |
+| 6 | [improve-codebase-architecture](https://www.skills.sh/mattpocock/skills/improve-codebase-architecture) +12 | 1,433,973 | -25.1 |
+| 7 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 1,321,375 | -19 |
+| 8 | [triage](https://www.skills.sh/mattpocock/skills/triage) +7 | 1,221,226 | -24.9 |
+| 9 | [remotion-best-practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices) +13 | 1,216,798 | -10.8 |
+| 10 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | 1,041,281 | -17.9 |
 
-➡️ 전체 목록: [trending-7d.csv](../data/2027-01-01/rankings/trending-7d.csv)
+➡️ 전체 목록: [trending-7d.csv](../data/2027-01-02/rankings/trending-7d.csv)
 
 </details>
 
@@ -113,18 +113,18 @@
 
 | # | Skill | X | HN | Bluesky | GitHub |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 22 | 1 | 9 | 36 |
-| 2 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 73+ | 0 | 5 | 301 |
-| 3 | [frontend-design](https://www.skills.sh/anthropics/skills/frontend-design) | 73+ | 0 | 2 | 68 |
-| 4 | proactive-agent | 46 | 1 | 3 | 0 |
-| 5 | [grill-with-docs](https://www.skills.sh/mattpocock/skills/grill-with-docs) | 26 | 0 | 3 | 9 |
-| 6 | self-improving-agent | 40 | 0 | 2 | 1 |
-| 7 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | 0 | 29 | 260 | 204 |
-| 8 | [domain-modeling](https://www.skills.sh/mattpocock/skills/domain-modeling) | 2 | 0 | 1 | 20 |
-| 9 | self-improving | 0 | 2 | 40 | 6 |
-| 10 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | 18 | 0 | 0 | 9 |
+| 1 | [find-skills](https://www.skills.sh/vercel-labs/skills/find-skills) | 59+ | 0 | 4 | 335 |
+| 2 | proactive-agent | 14 | 1 | 3 | 0 |
+| 3 | [browser-use](https://www.skills.sh/browser-use/browser-use/browser-use) | — | 1 | 17 | 12 |
+| 4 | [code-review](https://www.skills.sh/mattpocock/skills/code-review) | 0 | 32 | 85 | 192 |
+| 5 | [setup-matt-pocock-skills](https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills) | 31 | 0 | 0 | 13 |
+| 6 | [domain-modeling](https://www.skills.sh/mattpocock/skills/domain-modeling) | 1 | 0 | 1 | 18 |
+| 7 | [web-design-guidelines](https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines) | 16 | 0 | 0 | 10 |
+| 8 | [agent-browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | 0 | 1 | 8 | 35 |
+| 9 | [vercel-react-best-practices](https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | 16 | 0 | 0 | 6 |
+| 10 | self-improving | 0 | 2 | 50 | 4 |
 
-➡️ 전체 목록: [social-buzz.csv](../data/2027-01-01/rankings/social-buzz.csv)
+➡️ 전체 목록: [social-buzz.csv](../data/2027-01-02/rankings/social-buzz.csv)
 
 </details>
 
@@ -133,18 +133,18 @@
 
 | # | Skill | 업데이트 | 버전 수 |
 | --- | --- | --- | --- |
-| 1 | ai-insurance-advisor | 2026-12-31 | 427 |
-| 2 | insurance-advisor-china | 2026-12-31 | 408 |
-| 3 | ai-era-career-planner | 2026-12-31 | 367 |
-| 4 | career-planner-china | 2026-12-31 | 358 |
-| 5 | shieldcortex | 2026-12-31 | 240 |
+| 1 | ai-insurance-advisor | 2027-01-01 | 429 |
+| 2 | insurance-advisor-china | 2027-01-01 | 410 |
+| 3 | ai-era-career-planner | 2027-01-01 | 369 |
+| 4 | career-planner-china | 2027-01-01 | 360 |
+| 5 | shieldcortex | 2027-01-01 | 242 |
 | 6 | [chinese-official-writing](https://clawhub.ai/gongyu0918-debug/skills/chinese-official-writing) | 2026-12-31 | 221 |
 | 7 | xrowgmbh-self-improvement | 2026-12-30 | 275 |
-| 8 | planning-with-files | 2026-12-31 | 52 |
-| 9 | neural-memory | 2026-12-30 | 62 |
-| 10 | easyeda-api | 2026-12-30 | 42 |
+| 8 | xrowgmbh-image-generation | 2026-12-30 | 237 |
+| 9 | planning-with-files | 2026-12-31 | 52 |
+| 10 | neural-memory | 2026-12-30 | 62 |
 
-➡️ 전체 목록: [most-active.csv](../data/2027-01-01/rankings/most-active.csv)
+➡️ 전체 목록: [most-active.csv](../data/2027-01-02/rankings/most-active.csv)
 
 </details>
 
@@ -164,7 +164,7 @@
 | 9 | [obsidian](https://clawhub.ai/steipete/skills/obsidian) | [steipete](https://clawhub.ai/steipete) | clawhub |
 | 10 | lingyi-wx-viral-script-generator | 零一裂变（深圳）科技有限公司 | skillhub |
 
-➡️ 전체 목록: [official-100.csv](../data/2027-01-01/rankings/official-100.csv)
+➡️ 전체 목록: [official-100.csv](../data/2027-01-02/rankings/official-100.csv)
 
 </details>
 
@@ -179,12 +179,12 @@
 | 4 | [skills.sh](https://www.skills.sh) | [anthropics](https://www.skills.sh/anthropics) | 605 | 1,942,412 |
 | 5 | [skills.sh](https://www.skills.sh) | [firebase](https://www.skills.sh/firebase) | 55 | 685,617 |
 | 6 | [skills.sh](https://www.skills.sh) | [firecrawl](https://www.skills.sh/firecrawl) | 286 | 482,310 |
-| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1464 | 455,253 |
+| 7 | [skills.sh](https://www.skills.sh) | [nvidia](https://www.skills.sh/nvidia) | 1464 | 455,700 |
 | 8 | [skills.sh](https://www.skills.sh) | [remotion-dev](https://www.skills.sh/remotion-dev) | 19 | 305,359 |
 | 9 | [skills.sh](https://www.skills.sh) | [flutter](https://www.skills.sh/flutter) | 88 | 286,211 |
 | 10 | [skills.sh](https://www.skills.sh) | [expo](https://www.skills.sh/expo) | 18 | 283,306 |
 
-➡️ 전체 목록: [official-vendors.csv](../data/2027-01-01/rankings/official-vendors.csv)
+➡️ 전체 목록: [official-vendors.csv](../data/2027-01-02/rankings/official-vendors.csv)
 
 </details>
 
@@ -193,18 +193,18 @@
 
 | # | 저장소 | Stars | 최근 푸시 |
 | --- | --- | --- | --- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 363,602 | 2026-12-28 |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 346,573 | 2026-12-31 |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | 228,288 | 2027-01-01 |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 223,235 | 2026-12-14 |
-| 5 | [anthropics/skills](https://github.com/anthropics/skills) | 214,052 | 2026-12-22 |
-| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 177,358 | 2026-12-29 |
-| 7 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 161,129 | 2026-12-31 |
-| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 135,930 | 2026-12-28 |
-| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 134,681 | 2027-01-01 |
-| 10 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 132,171 | 2026-12-31 |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 364,826 | 2026-12-28 |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | 346,996 | 2027-01-01 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | 229,902 | 2027-01-02 |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 223,862 | 2026-12-14 |
+| 5 | [anthropics/skills](https://github.com/anthropics/skills) | 214,291 | 2026-12-22 |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 177,973 | 2027-01-01 |
+| 7 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 161,203 | 2027-01-01 |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 136,291 | 2027-01-02 |
+| 9 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 135,118 | 2027-01-01 |
+| 10 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 132,256 | 2027-01-01 |
 
-➡️ 전체 목록: [top-repos.csv](../data/2027-01-01/rankings/top-repos.csv)
+➡️ 전체 목록: [top-repos.csv](../data/2027-01-02/rankings/top-repos.csv)
 
 </details>
 
@@ -213,18 +213,18 @@
 
 | # | Skill | 경과 일수 | 인기도 |
 | --- | --- | --- | --- |
-| 1 | dev-god | 19 | 0.976 |
-| 2 | aigccertspro | 16 | 0.972 |
-| 3 | aigcvid01 | 16 | 0.961 |
-| 4 | aigc-vcr-05-01 | 16 | 0.96 |
-| 5 | aigc-agt-01-01 | 16 | 0.956 |
-| 6 | aigc-agt-01-02 | 16 | 0.953 |
-| 7 | aigc-agt-01-03 | 16 | 0.951 |
-| 8 | dev-expert-pro | 19 | 0.948 |
-| 9 | aigc-agt-01-04 | 16 | 0.946 |
-| 10 | dev-expert-one | 11 | 0.945 |
+| 1 | dev-god | 20 | 0.976 |
+| 2 | aigccertspro | 17 | 0.973 |
+| 3 | aigcvid01 | 17 | 0.961 |
+| 4 | aigc-vcr-05-01 | 17 | 0.96 |
+| 5 | dev-expert-one | 12 | 0.958 |
+| 6 | aigc-agt-01-01 | 17 | 0.953 |
+| 7 | aigc-agt-01-02 | 17 | 0.952 |
+| 8 | aigc-agt-01-03 | 17 | 0.95 |
+| 9 | dev-expert-pro | 20 | 0.948 |
+| 10 | parenting-expert-one | 11 | 0.946 |
 
-➡️ 전체 목록: [rising-stars.csv](../data/2027-01-01/rankings/rising-stars.csv)
+➡️ 전체 목록: [rising-stars.csv](../data/2027-01-02/rankings/rising-stars.csv)
 
 </details>
 

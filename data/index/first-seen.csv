@@ -1283,8 +1283,10 @@ sh:bid-quick-search-engine,2026-08-18
 sh:bid-tender-master,2026-08-16
 sh:bidding-data-free,2026-09-21
 sh:bilibili,2026-11-19
+sh:bilibili-profile-posts,2027-01-02
 sh:bilibili-thumbnail-maker,2026-11-11
 sh:bilibili-video-storyboard,2026-11-06
+sh:bilibili-videos-search,2027-01-02
 sh:biomed-rd-procurement-intelligence-assistant,2026-09-09
 sh:book-to-skill,2026-10-01
 sh:brandgeo,2026-08-26
@@ -1862,7 +1864,9 @@ sh:patent-claim-chart,2027-01-01
 sh:patent-disclosure-i,2026-10-27
 sh:patent-disclosure-skill,2026-08-16
 sh:patent-drafting-cn,2026-08-16
+sh:patent-formal-check,2027-01-02
 sh:patent-fto-analysis,2026-12-13
+sh:patent-full-translate,2027-01-02
 sh:patent-infringement-leads,2026-12-15
 sh:patent-invalidity-search,2026-12-15
 sh:patent-novelty-i,2026-10-27
@@ -2293,7 +2297,9 @@ sh:web-search,2026-10-01
 sh:web-tools-guide,2026-08-16
 sh:wechat,2026-11-17
 sh:wechat-account-articles,2026-12-30
+sh:wechat-account-profile,2027-01-02
 sh:wechat-ai-publisher,2026-08-16
+sh:wechat-article-comments,2027-01-02
 sh:wechat-article-detail,2026-12-30
 sh:wechat-article-extractor-skill,2026-08-16
 sh:wechat-article-pro,2026-08-16
@@ -2301,6 +2307,7 @@ sh:wechat-article-pro-plus,2026-10-19
 sh:wechat-article-reader,2026-08-16
 sh:wechat-article-scraper,2026-08-16
 sh:wechat-article-spider,2026-08-16
+sh:wechat-article-stats,2027-01-02
 sh:wechat-article-typeset,2026-08-16
 sh:wechat-article-visual-pack,2026-10-30
 sh:wechat-article-visual-story,2026-10-18
@@ -2442,6 +2449,7 @@ sh:zhidudu-patent-novelty,2026-11-20
 sh:zhidudu-technical-disclosure,2026-11-30
 sh:zhihu-articles-search,2026-12-29
 sh:zhihu-content-comments,2026-12-30
+sh:zhihu-profile-detail,2027-01-02
 sh:zhiliao-official-tender-assistant,2026-09-07
 sh:zhiming-comprehensive,2026-10-31
 sh:zhongcao-beauty-note-maker,2026-08-24
